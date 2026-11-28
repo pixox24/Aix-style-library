@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0070",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "灰紫星空立方",
+  "description": "悬浮立方体构成的思绪分层：灰白侧脸上方，三个装着星空与人脸的立方体静静堆叠，冷峻得像一道谜题。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "几何",
+    "超现实",
+    "冷色调",
+    "低饱和",
+    "悬浮分层",
+    "冷峻星尘"
+  ],
+  "aliases": [
+    "悬浮几何分层",
+    "冷灰紫超现实",
+    "floating geometric layers"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以灰白背景与悬浮星空立方体表现思绪分层感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "细腻克制的数字绘画技法，笔触收敛而几何结构边缘挺拔"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和灰白冷底搭配深邃黑紫暗块与冷白高亮面，色调冷峻沉静"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "冷静柔和的侧向主光，利落勾勒切面明暗与冷调阴影"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "垂直悬浮堆叠构图，多组规整几何切块沿中轴错落排布"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "细腻平滑的哑光肌理，暗块内部点缀微细星尘颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "高饱和热烈暖色调与浮夸光效"
+    },
+    {
+      "id": "N02",
+      "text": "粗犷狂放的厚涂乱笔刷痕"
+    },
+    {
+      "id": "N03",
+      "text": "杂乱拥挤无秩序的构图堆砌"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "神秘题材"
+  ],
+  "weak_for": [
+    "轻快日常"
+  ],
+  "known_failures": [
+    "立方体内容需清晰可辨，避免糊成噪点。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0070.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0070.json"
+  },
+  "replacement_id": null
+}

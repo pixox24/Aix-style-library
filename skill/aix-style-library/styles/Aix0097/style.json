@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0097",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "光轨虚面",
+  "description": "暗色人物被红蓝白长曝光光轨包围，面部隐在设备和运动模糊中，速度、数据与虚拟现实融成一张动态肖像。",
+  "category": "graphic",
+  "tags": [
+    "高对比",
+    "暗调",
+    "撞色",
+    "霓虹",
+    "电影感",
+    "长曝光光轨",
+    "动态模糊"
+  ],
+  "aliases": [
+    "长曝光光轨风",
+    "红蓝动感拖影",
+    "motion light trails",
+    "long exposure graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深暗背景、红蓝白动态光轨和被遮挡的人物轮廓表现虚拟速度感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "数字视觉合成结合长曝光光轨特效，主体边缘融入高速运动模糊拖影"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深暗黑底衬托高饱和红、电蓝与高光纯白光轨，形成凌厉色彩节奏"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "流动光轨充当核心光源，以锋利局部轮廓光勾勒隐于暗处的主体边缘"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "主体稳居画面中心，多束长曝光光带沿水平或斜向高速切穿画面"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "丝滑拖影虚化叠加细微胶片颗粒与轻度数字噪点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "静态清晰无动态模糊的扁平插画"
+    },
+    {
+      "id": "N02",
+      "text": "明亮白底日常色调与田园柔和光影"
+    },
+    {
+      "id": "N03",
+      "text": "光轨过度密集完全覆盖主体可辨轮廓"
+    }
+  ],
+  "suitable_for": [
+    "音乐视觉",
+    "科技封面",
+    "动作海报"
+  ],
+  "weak_for": [
+    "古典静物",
+    "温馨室内"
+  ],
+  "known_failures": [
+    "光轨太多会覆盖主体，需保留至少一段完整的人物轮廓或设备边缘。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0097.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0097.json"
+  },
+  "replacement_id": null
+}

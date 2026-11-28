@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0033",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "深紫舞台特写",
+  "description": "舞台灯光下的音乐时刻：深紫与亮紫铺底，聚光灯式的硬边高光打在设备特写上，橙白点缀带动律动。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "扁平",
+    "高对比",
+    "硬光",
+    "暗调",
+    "深紫聚光"
+  ],
+  "aliases": [
+    "深紫聚光插画",
+    "紫橙硬光特写",
+    "deep purple spotlight",
+    "bold violet close-up art"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深紫底色与聚光灯硬边高光表现舞台音乐特写感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "扁平化现代数字插画，造型凝练、轮廓线圆润而具张力"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深靛紫与亮紫为主导色阶，点缀少量纯白与高明度亮橙提振节奏"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈定向聚光照明，形成高对比硬边光斑与干脆的暗部切面"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "斜向对角线局部特写构图，通过近距裁切放大视觉律动感"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "光滑干净的数字平面质感，无杂乱笔触与做旧颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "均匀明亮的日光平光与淡雅低对比配色"
+    },
+    {
+      "id": "N02",
+      "text": "写实摄影材质与琐碎细碎纹理"
+    }
+  ],
+  "suitable_for": [
+    "音乐主题",
+    "海报",
+    "封面"
+  ],
+  "weak_for": [
+    "自然风景"
+  ],
+  "known_failures": [
+    "设备细节过多时易出现结构错乱，需明确清单。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0033.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0033.json"
+  },
+  "replacement_id": null
+}

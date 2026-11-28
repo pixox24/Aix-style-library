@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0117",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "蓝黄喷思",
+  "description": "深蓝剪影顶部喷出蓝黄能量柱，硬边色块把安静站姿转化为灵感过热的垂直爆发。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "扁平",
+    "硬边",
+    "剪影",
+    "撞色",
+    "蓝黄能量",
+    "垂直喷发"
+  ],
+  "aliases": [
+    "蓝黄硬边爆发",
+    "双色能量海报",
+    "blue yellow burst",
+    "flat energy flare"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝剪影、蓝黄垂直能量喷发和硬边平涂表现灵感爆发。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "现代硬边矢量平涂，将爆发形态高度抽象为锐利跃动的双层几何锯齿色块"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深海蓝底色与更深剪影之上，亮电蓝与明黄形成极精炼的高对比冷暖撞色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "零复杂立体阴影，直接借由高明度纯亮色块自身传递耀眼发光感"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "静稳垂直中轴主体顶部向上垂直迸出修长能量色块，打破静态均衡"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "洁净纯粹平面色域叠加轻微细腻颗粒，保持干脆利落的现代印刷质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实三维火焰特效与真实烟尘质感"
+    },
+    {
+      "id": "N02",
+      "text": "多色杂乱霓虹渐变与低对比灰调"
+    },
+    {
+      "id": "N03",
+      "text": "爆发形体软塌模糊失去双层硬边节奏"
+    }
+  ],
+  "suitable_for": [
+    "创意海报",
+    "音乐视觉",
+    "灵感主题"
+  ],
+  "weak_for": [
+    "写实肖像",
+    "细节繁复的室内"
+  ],
+  "known_failures": [
+    "能量柱若变成普通火焰会失去抽象性，应保留蓝黄双层和硬边节奏。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0117.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0117.json"
+  },
+  "replacement_id": null
+}

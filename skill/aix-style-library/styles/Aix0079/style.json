@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0079",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "彩瀑桥上",
+  "description": "桥上小小骑行者穿过高饱和的垂直色彩流，明显厚涂笔触把红黄绿的光幕画成一场宏大的抽象自然奇观。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "撞色",
+    "剪影",
+    "肌理",
+    "高对比",
+    "垂直色流",
+    "红黄绿"
+  ],
+  "aliases": [
+    "垂直色流厚涂",
+    "绚丽光幕剪影",
+    "vertical color cascade"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以高饱和垂直色彩流、深色桥面剪影和明显厚涂笔触表现人与奇观关系的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "奔放垂直走向的厚涂油画感笔触，宽幅色带边缘保留强烈手绘流动感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高饱和红、黄、绿绚丽色流与深暗剪影前景形成极端明度反差"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "背景绚丽色流呈现炽烈自发光感，前景主体整体压暗作剪影处理"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "粗细交替的垂直堆叠刷痕叠合微细暗部颗粒"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "水平延伸的前景基线横切宏大垂直光幕，构建稳定而宏阔的十字张力结构"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "灰暗浑浊无色彩焦点的沉闷背景"
+    },
+    {
+      "id": "N02",
+      "text": "精细锐利的写实摄影质感"
+    },
+    {
+      "id": "N03",
+      "text": "凌乱多方向笔触破坏垂直流瀑气势"
+    }
+  ],
+  "suitable_for": [
+    "音乐视觉",
+    "奇幻海报",
+    "概念封面"
+  ],
+  "weak_for": [
+    "信息图表",
+    "极简图标"
+  ],
+  "known_failures": [
+    "色带颜色过多时会失去单一瀑布方向，应保留明显的垂直流势。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0079.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0079.json"
+  },
+  "replacement_id": null
+}

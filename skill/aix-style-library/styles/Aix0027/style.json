@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0027",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "糖果色夸张透视",
+  "description": "波普式的荒诞透视：糖果色硬边块面与夸张的低角度透视，把日常场景变成荒诞而幽默的超现实画面。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "矢量",
+    "撞色",
+    "透视",
+    "硬边",
+    "糖果色",
+    "波普"
+  ],
+  "aliases": [
+    "波普夸张透视",
+    "糖果色波普插画",
+    "candy pop perspective",
+    "exaggerated low-angle vector"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以糖果色硬边块面与夸张低角度透视表现荒诞日常感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬边矢量平涂插画，造型简洁夸张，具波普艺术装饰感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高饱和粉、绿、黄、蓝糖果色块大胆碰撞，明度明快鲜亮"
+    },
+    {
+      "id": "F03",
+      "axis": "composition",
+      "tier": "support",
+      "text": "低角度极端透视变形，前景元素剧烈放大并形成强烈近大远小张力"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈硬边直射高光照明，投射轮廓锐利、无羽化的纯色几何阴影"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "平整干净的矢量哑光数字表面，无噪点与笔触杂质"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实柔和光影与复杂表面材质"
+    },
+    {
+      "id": "N02",
+      "text": "低饱和灰暗沉闷色调与做旧颗粒"
+    }
+  ],
+  "suitable_for": [
+    "潮流海报",
+    "社媒配图",
+    "品牌插画"
+  ],
+  "weak_for": [
+    "严肃叙事"
+  ],
+  "known_failures": [
+    "透视过度时空间关系易乱，需保持单一消失点。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0027.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0027.json"
+  },
+  "replacement_id": null
+}

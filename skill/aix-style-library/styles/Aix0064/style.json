@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0064",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "紫蓝阶梯巨眼",
+  "description": "无限阶梯上的巨眼：淡黄天光下，蓝紫色的楼梯结构层层上升，侧壁睁开亮蓝色的眼睛，眩晕感如迷宫梦境。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "几何",
+    "透视",
+    "梦幻",
+    "超现实",
+    "蓝紫淡黄",
+    "无限迷宫"
+  ],
+  "aliases": [
+    "几何迷宫梦境",
+    "蓝紫透视超现实",
+    "violet geometric labyrinth"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以蓝紫几何阶梯与亮蓝眼睛表现迷宫梦境感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "细腻数字平涂结合严谨几何透视线，结构边界清晰挺拔"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "冷调蓝紫几何色阶配淡黄高明度大底，以高饱和亮蓝作局部锐利点缀"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "明晰锐利的硬边几何投影，强化多切面空间立体层次"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "重复递进的几何迷宫构图，以强烈透视纵深制造空间眩晕感"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净利落的平滑数字色面配轻薄顺滑渐层"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "松散凌乱的有机曲线破坏几何秩序"
+    },
+    {
+      "id": "N02",
+      "text": "晦暗污浊的重暗黑压抑色调"
+    },
+    {
+      "id": "N03",
+      "text": "粗糙厚重刷痕掩盖透视结构边界"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "品牌视觉"
+  ],
+  "weak_for": [
+    "写实题材"
+  ],
+  "known_failures": [
+    "几何结构复杂时透视易崩，需单一视点。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0064.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0064.json"
+  },
+  "replacement_id": null
+}

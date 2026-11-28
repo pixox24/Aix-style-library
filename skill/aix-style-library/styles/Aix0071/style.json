@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0071",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "冷蓝折阶孤行",
+  "description": "冷蓝灰的超现实阶梯向上折返，粗颗粒厚涂与枯枝剪影把孤独压缩成一条陡峭的视觉路径。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "冷色调",
+    "颗粒",
+    "孤独",
+    "超现实",
+    "折返引导",
+    "深蓝灰"
+  ],
+  "aliases": [
+    "冷蓝颗粒厚涂",
+    "迷途超现实厚涂",
+    "cold blue textured impasto"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以冷蓝灰折返阶梯、粗颗粒笔触和孤独垂直路径表现超现实迷途感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "粗颗粒感数字厚涂，色块边界保留不规则手绘粗粝笔触"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深蓝灰与沉郁紫蓝冷色主导全局，局部以清冷微光点亮边沿"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "低照度阴郁漫射光，有限冷光集中勾勒结构转折边缘"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "粗砺矿物感粗糙颗粒叠合稀疏微弱星尘斑点"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "折返递进的几何路径构图，构建强烈向上的纵向视觉引导线"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "光滑平整的商业矢量插画质感"
+    },
+    {
+      "id": "N02",
+      "text": "明亮糖果色与温暖欢快多光源"
+    },
+    {
+      "id": "N03",
+      "text": "写实精致的建筑照片式透视细节"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "轻快日常",
+    "写实建筑图"
+  ],
+  "known_failures": [
+    "阶梯层级过多时透视会断裂，需保持单一折返方向。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0071.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0071.json"
+  },
+  "replacement_id": null
+}

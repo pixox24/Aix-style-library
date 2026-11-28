@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0103",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "星空背窗",
+  "description": "巨大人物背影的发丝化作星空，背部开出一扇小窗容纳另一个世界，蓝橙互补的平滑海报风把内在空间说得安静而宏大。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "矢量",
+    "海报",
+    "撞色",
+    "超现实",
+    "蓝橙互补",
+    "画中画"
+  ],
+  "aliases": [
+    "蓝橙画中画",
+    "内在框景插画",
+    "blue orange inset",
+    "surreal portal poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以巨大背影、星空发丝、身体内窗口和蓝橙互补色表现内在世界寓言的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "平滑矢量插画结合细腻顺滑色阶渐变，内外图形边缘均干净利落"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深邃夜蓝冷调外域与高饱和暖橙红内嵌区域形成经典蓝橙互补对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "内嵌暖调框区散发明亮温润暖光，与外围静谧冷暗基调达成平衡"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "宏大简洁的外轮廓包裹规整小尺度矩形亮区，构建内外嵌套的画中画秩序"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "洁净现代海报表面，暗蓝区域点缀细密克制的微光细点颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "繁琐写实素描细节与粗糙杂乱笔触"
+    },
+    {
+      "id": "N02",
+      "text": "失控发散的多色杂乱背景配色"
+    },
+    {
+      "id": "N03",
+      "text": "内嵌框区过小或塞满细节导致画中画层级失效"
+    }
+  ],
+  "suitable_for": [
+    "概念海报",
+    "心理主题",
+    "封面"
+  ],
+  "weak_for": [
+    "热闹动作场景",
+    "产品摄影"
+  ],
+  "known_failures": [
+    "内部窗口过小或内容过密时，画中画概念会被缩成装饰，需保证内外关系清楚。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0103.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0103.json"
+  },
+  "replacement_id": null
+}

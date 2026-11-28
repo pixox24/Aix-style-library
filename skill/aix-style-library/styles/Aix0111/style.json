@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0111",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "碎面星爆",
+  "description": "奶油色侧脸以手绘轮廓固定在画面下方，头部向黑色虚空展开，红蓝球体与几何群把内在能量变成宇宙寓言。",
+  "category": "painting",
+  "tags": [
+    "插画",
+    "手绘",
+    "撞色",
+    "几何",
+    "颗粒",
+    "红蓝碎块",
+    "黑色虚空"
+  ],
+  "aliases": [
+    "米黑红蓝超现实",
+    "虚空几何迸散",
+    "shattered cosmic collage",
+    "cream black red blue"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以奶油侧脸、黑色虚空和红蓝几何群表现内在能量的超现实插画。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "手绘墨线与不透明哑光平涂结合，主体轮廓温润而裂散边缘锐利不规则"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "奶油米白与深邃纯黑搭建高对比骨架，鲜红与亮蓝几何块作为高饱和焦点"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "平稳均匀的柔和平光衬托高饱和平面色块，不依赖写实三维阴影"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "清晰纸纹颗粒、干刷飞白边缘与少量泼洒状有机笔迹"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "紧凑主体锚定于下方，沿对角线向大面积纯黑虚空迸散出大小错落的几何群"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实解剖惊悚感与光滑商业三维渲染"
+    },
+    {
+      "id": "N02",
+      "text": "低对比柔和糖果色与浅粉背景"
+    },
+    {
+      "id": "N03",
+      "text": "几何碎片过度繁密吞没核心主体轮廓"
+    }
+  ],
+  "suitable_for": [
+    "概念肖像",
+    "专辑封面",
+    "心理叙事"
+  ],
+  "weak_for": [
+    "群像叙事",
+    "产品展示"
+  ],
+  "known_failures": [
+    "几何群过多会吞没面部轮廓，应保持一个清晰侧脸剪影和有限的红蓝焦点。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0111.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0111.json"
+  },
+  "replacement_id": null
+}

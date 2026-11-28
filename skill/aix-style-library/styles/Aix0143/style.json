@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0143",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "青光圆场",
+  "description": "深蓝空间中人物被圆形青色聚光灯圈住，极简几何切割把舞台中心的孤独变成冷静图标。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "极简",
+    "几何",
+    "冷色调",
+    "孤独",
+    "圆形聚光",
+    "深蓝青光"
+  ],
+  "aliases": [
+    "深蓝青色圆形聚光",
+    "极简冷调几何海报",
+    "cyan circular spotlight",
+    "deep blue minimal graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝空间、圆形青色聚光和单一人物表现舞台中心的孤独。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简矢量几何平涂，圆形亮区边界利落干脆，中心主体造型高度凝练如符号"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深蓝暗底、冷静青色光场与低明度灰白主体构成低彩度清冷色阶"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "单一精准圆形聚光切分明暗，摒弃多光源、烟雾散射及复杂光效叠加"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "规整圆形亮区切开大面积矩形冷暗负空间，微小主体居于圆心放大孤立张力"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "平整洁净色面辅以极轻细腻颗粒，保持图标级冷静克制感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "浓郁戏剧性烟雾与强烈体积光束"
+    },
+    {
+      "id": "N02",
+      "text": "繁复写实环境布景与杂乱道具"
+    },
+    {
+      "id": "N03",
+      "text": "聚光区退化为惨白硬圈丢失青蓝冷调氛围"
+    }
+  ],
+  "suitable_for": [
+    "音乐封面",
+    "演讲主题",
+    "极简海报"
+  ],
+  "weak_for": [
+    "自然摄影",
+    "热闹群像"
+  ],
+  "known_failures": [
+    "圆形光场若变成普通白圈会失去氛围，应保留青色冷光和暗空间比例。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0143.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0143.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0017",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑白负空间",
+  "description": "黑白负空间图形：密集黑色剪影围合出中心白色负形，黑区内部布满精细白色线稿，木刻版画式的信息密度与巧思。",
+  "category": "graphic",
+  "tags": [
+    "黑白",
+    "版画",
+    "剪影",
+    "线稿",
+    "高对比",
+    "负空间",
+    "图底反转"
+  ],
+  "aliases": [
+    "负形构图",
+    "图底反转版画",
+    "negative space graphic",
+    "figure-ground woodcut"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑色剪影围合出中心白色负形、黑区内部布满白色线稿表现版画式巧思的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "高对比剪影结合精细反白线稿，呈现木刻与蚀刻版画式图形语言"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "纯粹黑白双色构成，彻底摒弃中间灰度过渡与彩色"
+    },
+    {
+      "id": "F03",
+      "axis": "composition",
+      "tier": "core",
+      "text": "图底反转负空间构图，密集黑色块面围合的中心留白构成可识别的负形轮廓"
+    },
+    {
+      "id": "F04",
+      "axis": "line",
+      "tier": "support",
+      "text": "黑色块面内部满布精细规整的白色反白线稿与排线纹理，形成高信息密度"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "support",
+      "text": "边缘锐利洁净无噪点，呈现高精度版画印刷品的完成度"
+    },
+    {
+      "id": "F06",
+      "axis": "lighting",
+      "tier": "accent",
+      "text": "无写实渐变光影，空间与明暗完全由黑白正负块面承担"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "灰度渐变过渡与彩色元素"
+    },
+    {
+      "id": "N02",
+      "text": "照片写实质感与柔和模糊笔触"
+    },
+    {
+      "id": "N03",
+      "text": "低对比灰调与松散凌乱草图线"
+    }
+  ],
+  "suitable_for": [
+    "海报",
+    "品牌图形",
+    "包装",
+    "文化视觉"
+  ],
+  "weak_for": [
+    "写实照片",
+    "彩色插画"
+  ],
+  "known_failures": [
+    "负形目标轮廓不明确时易读性差；需要文字时须另行指定，无附加细节空间。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0017.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.3.0/Aix0017.json"
+  },
+  "replacement_id": null
+}

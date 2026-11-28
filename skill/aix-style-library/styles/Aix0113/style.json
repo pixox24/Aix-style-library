@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0113",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑白回环",
+  "description": "人物双手托起一个黑白无限回环，极简单色几何把理性姿态与无法逃脱的思维循环压成冷峻符号。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "几何",
+    "黑白",
+    "极简",
+    "硬边",
+    "无限回环",
+    "符号化"
+  ],
+  "aliases": [
+    "黑白极简几何",
+    "单色循环符号",
+    "monochrome loop",
+    "minimal black white loop"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑白回环几何、极简留白和托举动作表现思维循环的概念海报。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "精准硬边矢量几何与流畅数学曲线构建极简平面符号，彻底剔除照片质感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "纯黑、纯白与中性灰三阶清晰分明，严禁引入任何彩色干扰"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "绝对均匀平光，完全依靠明度对比与图形前后遮挡表现几何穿插"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "中心稳态对称布局，连续闭环带状结构与清晰内部负空间构成视觉回环"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "洁净锐利的数字平面表面，局部可保留极细微版印颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "复杂多彩渐变与高饱和商业配色"
+    },
+    {
+      "id": "N02",
+      "text": "写实金属高光反射与厚重三维阴影"
+    },
+    {
+      "id": "N03",
+      "text": "回环线条被杂物截断破坏完整闭环感"
+    }
+  ],
+  "suitable_for": [
+    "哲思海报",
+    "编辑插画",
+    "品牌概念"
+  ],
+  "weak_for": [
+    "自然风光",
+    "热闹群像"
+  ],
+  "known_failures": [
+    "回环若被其他物件遮断会失去无尽感，应保留完整轮廓和明确内孔。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0113.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0113.json"
+  },
+  "replacement_id": null
+}

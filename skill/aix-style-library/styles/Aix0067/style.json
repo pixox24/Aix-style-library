@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0067",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "青绿红调噤声",
+  "description": "噤声的手势与红块遮面：青绿背景里，黑衣人的脸被一块红色矩形封住，手指抵唇，噪点颗粒像旧海报般不安。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "海报",
+    "复古",
+    "高对比",
+    "颗粒",
+    "青绿鲜红",
+    "几何遮挡"
+  ],
+  "aliases": [
+    "青绿红复古海报",
+    "噪点遮挡印刷风",
+    "teal red vintage poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以青绿背景与红色遮面块表现噤声神秘感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "复古印刷海报式平涂结合强烈粗颗粒质感，平面张力突出"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和青绿大底配浓重纯黑主体与高饱和鲜红几何色块撞色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "硬朗侧向主光配合厚重块面暗影，明暗对比锐利沉重"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "浓郁旧印刷品粗糙颗粒与细密磨损噪点"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "居中紧凑近景构图，以醒目几何红块形成局部遮断与视觉锁定"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "光滑洁净的现代数码柔渐变"
+    },
+    {
+      "id": "N02",
+      "text": "柔美甜系马卡龙配色"
+    },
+    {
+      "id": "N03",
+      "text": "松散柔和的无影平光照明"
+    }
+  ],
+  "suitable_for": [
+    "概念海报",
+    "封面",
+    "神秘题材"
+  ],
+  "weak_for": [
+    "明快题材"
+  ],
+  "known_failures": [
+    "红色遮挡块位置需精准对齐面部。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0067.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0067.json"
+  },
+  "replacement_id": null
+}

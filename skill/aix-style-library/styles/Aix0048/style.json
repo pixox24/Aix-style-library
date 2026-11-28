@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0048",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "蓝红烟雾巨影",
+  "description": "吐出的烟雾化作巨大化身：宝蓝底色上一团猩红的烟雾长成骇人的轮廓，粗犷线稿与强对比光影充满迷幻张力。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "漫画",
+    "高对比",
+    "撞色",
+    "颗粒",
+    "宝蓝猩红",
+    "迷幻张力"
+  ],
+  "aliases": [
+    "宝蓝猩红美漫",
+    "蓝红迷幻插画",
+    "cobalt crimson comic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以宝蓝底色与猩红烟雾轮廓表现迷幻张力的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "美漫式粗犷表现力线稿结合颗粒感平涂色块"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深邃宝蓝大底与炽烈猩红形成极端高对比双色撞色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强戏剧性明暗切分，猩红高饱和区域边缘自带柔化光晕"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "斜向对角升腾构图，动态弥散形体向画面上方剧烈延展"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "明显手绘笔触肌理与复古粗颗粒噪点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "柔和淡雅的粉彩低对比配色"
+    },
+    {
+      "id": "N02",
+      "text": "精细写实摄影与光滑商业渲染"
+    },
+    {
+      "id": "N03",
+      "text": "平稳呆板的均匀平光照明"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "音像视觉"
+  ],
+  "weak_for": [
+    "可爱题材"
+  ],
+  "known_failures": [
+    "烟雾形态过散时轮廓易失，需明确大轮廓。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0048.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0048.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0148",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "屋顶守望",
+  "description": "屋顶人物俯瞰深蓝城市，暖黄窗灯像零散信号，扁平夜景把守望和都市疏离放在同一片留白里。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "扁平",
+    "暗调",
+    "冷色调",
+    "留白",
+    "深蓝暖点",
+    "层叠剪影"
+  ],
+  "aliases": [
+    "深蓝暖点扁平夜景",
+    "层叠剪影孤独插画",
+    "deep blue flat nocturne",
+    "blue silhouette warm dots"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝夜空、屋顶人物和零散暖黄窗灯表现守望与城市疏离。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "平涂叙事数字插画，远近空间提炼为层叠简化剪影与规整微小几何色块"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "大面积深蓝与蓝黑构建静谧冷调基底，极少量暖黄小色点作为呼吸节奏焦点"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "克制的夜间平光处理，暖色亮点仅以平涂小块呈现而不做写实光晕漫射"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "低位水平边界稳稳托住前景主体，中远景层叠暗面下沉并让出大面积深蓝留白"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "柔和微粒与干净平涂色面结合，局部极简几何细格增添精致秩序"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实夜景长曝光摄影与炫目灯光光污染"
+    },
+    {
+      "id": "N02",
+      "text": "密密麻麻的暖色亮点铺满画面削弱孤独感"
+    },
+    {
+      "id": "N03",
+      "text": "繁琐微观写实细节破坏扁平概括节奏"
+    }
+  ],
+  "suitable_for": [
+    "城市封面",
+    "旅行叙事",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "复杂室内产品图",
+    "热烈庆典"
+  ],
+  "known_failures": [
+    "窗灯过多会削弱孤独，应控制亮点数量并保留人物与天空的比例。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0148.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0148.json"
+  },
+  "replacement_id": null
+}

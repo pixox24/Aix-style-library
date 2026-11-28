@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0101",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "电蓝双影门",
+  "description": "电光蓝背景中，一白一深蓝的两个身影背对背站在发光门框前，平滑几何与长投影把二元关系做得极简而庄严。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "几何",
+    "极简",
+    "高对比",
+    "冷色调",
+    "电光蓝",
+    "对称秩序"
+  ],
+  "aliases": [
+    "电蓝极简几何",
+    "电光蓝对称海报",
+    "electric blue minimal",
+    "cobalt symmetry graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以电光蓝单色背景、黑白双人物和发光矩形门框表现二元对立感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "平滑矢量或极简造型渲染，所有形态均高度概括为洁净利落的几何体块"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高饱和电光蓝铺满背景，强力反衬纯白与深海蓝二元双色主体"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "规整矩形柔光框面配方向统一的修长落影，赋予极简空间庄严纵深"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "严格中轴对称结构，双色主体背向对照并由柔和发光矩形框统合"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "洁净顺滑的哑光石膏或磨砂表面质感，零冗余杂纹"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "复杂写实环境细节与粗糙复古纹理"
+    },
+    {
+      "id": "N02",
+      "text": "多色杂乱霓虹装饰与花哨渐变"
+    },
+    {
+      "id": "N03",
+      "text": "构图失衡破坏中轴对称与二元秩序"
+    }
+  ],
+  "suitable_for": [
+    "概念海报",
+    "品牌视觉",
+    "封面"
+  ],
+  "weak_for": [
+    "复杂群像",
+    "自然写实"
+  ],
+  "known_failures": [
+    "对称关系稍有失控就会削弱双影主题，需保持门框和人物的几何平衡。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0101.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0101.json"
+  },
+  "replacement_id": null
+}

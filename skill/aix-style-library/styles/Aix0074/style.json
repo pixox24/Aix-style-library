@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0074",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "蓝米思想树",
+  "description": "米色背景上的人物由蓝色有机枝脉向上生长，圆润线条与双色平涂把思绪、根系和精神空间连成一棵静默的树。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "线稿",
+    "扁平",
+    "禅意",
+    "留白",
+    "蓝米双色",
+    "有机曲线"
+  ],
+  "aliases": [
+    "蓝米有机线描",
+    "禅意双色插画",
+    "blue beige organic line"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以米色留白、深蓝有机线条和向上生长的中心结构表现禅意精神空间的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "流畅线条插画结合干净平面填色，造型舒展温润"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "温润暖米色大底配沉静深蓝主体，以纯净留白作为呼吸间隙"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "圆润连贯的有机曲线勾勒主体与延展纹理，线条略带柔和粗细变化"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀通透的装饰性平光，不依赖戏剧性立体阴影"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "support",
+      "text": "沿中心纵轴向上生长发散的构图秩序，底部收束而顶部舒展开散"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净细腻的轻纸面哑光质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "冰冷写实的金属与玻璃三维材质"
+    },
+    {
+      "id": "N02",
+      "text": "高饱和刺眼多色与霓虹光效"
+    },
+    {
+      "id": "N03",
+      "text": "尖锐生硬的机械折线与厚重暗影"
+    }
+  ],
+  "suitable_for": [
+    "精神主题",
+    "概念插画",
+    "文化视觉"
+  ],
+  "weak_for": [
+    "动作场面",
+    "复杂城市全景"
+  ],
+  "known_failures": [
+    "枝脉过密时中心主体会被遮蔽，需保留清晰的外轮廓和呼吸空间。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0074.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0074.json"
+  },
+  "replacement_id": null
+}

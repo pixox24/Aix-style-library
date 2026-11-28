@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0157",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "蓝夜归途",
+  "description": "深蓝公路以一点透视通向远处淡蓝车灯，冷峻数字绘画把深夜驾驶变成一条孤独而有希望的回程线。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "冷色调",
+    "暗调",
+    "透视",
+    "电影感",
+    "一点透视",
+    "深蓝微光"
+  ],
+  "aliases": [
+    "深蓝一点透视夜画",
+    "冷峻孤寂纵深风",
+    "deep blue perspective painting",
+    "cold nocturnal vanishing point"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝夜路、一点透视和远方淡蓝灯光表现深夜驾驶的孤独归途。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "冷峻氛围数字绘画与精练几何透视线结合，远近空间导向清晰而不过度繁复"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深蓝与蓝黑占据绝对主调，仅于远端落点缀以极微弱的淡蓝亮光作冷色焦心"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "低照度冷暗氛围光配合克制远端微亮，严拒高饱和多色赛博霓虹侵扰"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "细腻空气颗粒、低位暗面柔滑反光笔触与轻柔空气朦胧过渡增强沉静纵深"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "严谨几何引导线沿一点透视持续收束至远方单一消失点，拉出强烈孤寂前移感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "喧嚣多色赛博霓虹与刺目强反光"
+    },
+    {
+      "id": "N02",
+      "text": "多处透视消失点混乱破坏纵深统一感"
+    },
+    {
+      "id": "N03",
+      "text": "明快暖色色调破坏深蓝孤寂氛围"
+    }
+  ],
+  "suitable_for": [
+    "旅行封面",
+    "音乐视觉",
+    "电影叙事"
+  ],
+  "weak_for": [
+    "明亮日常",
+    "静物产品图"
+  ],
+  "known_failures": [
+    "消失点不统一会破坏归途感，应让道路、路标和灯光共同指向远方。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0157.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0157.json"
+  },
+  "replacement_id": null
+}

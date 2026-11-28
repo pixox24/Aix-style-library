@@ -1,0 +1,4913 @@
+{
+  "schema_version": "1.0",
+  "library_version": "0.7.0",
+  "source_digest": "195b108fb1645ee6d7bd9f85ec6e68436fcd29ae7c692c5ee7bba1d0c93929c7",
+  "styles": [
+    {
+      "id": "Aix0001",
+      "version": "1.2.0",
+      "status": "active",
+      "name": "雾青胶片人像",
+      "description": "摄影式胶片表现，低饱和雾青底色配暖色局部对比，柔和侧逆光与细腻颗粒。",
+      "category": "photographic",
+      "tags": [
+        "摄影",
+        "胶片感",
+        "低饱和",
+        "柔光",
+        "人像",
+        "雾青"
+      ],
+      "aliases": [
+        "雾青胶片",
+        "胶片柔光摄影",
+        "misty cyan film",
+        "muted cyan analog photo"
+      ],
+      "thumbnail_path": "styles/Aix0001/thumbnail.webp",
+      "thumbnail_alt": "以低饱和雾青为底、暖色局部光与胶片颗粒表现的代表图。",
+      "content_hash": "948b4f73eaf377f6d265246f1354e7a1227f7227546f302b13cfe07d535c8a24",
+      "suitable_for": [
+        "人物",
+        "静物",
+        "城市街景"
+      ]
+    },
+    {
+      "id": "Aix0002",
+      "version": "1.2.0",
+      "status": "active",
+      "name": "柔光水彩绘本",
+      "description": "手绘水彩纸面表现，低饱和奶油色系与松弛铅笔轮廓，晕染柔和、光照通透。",
+      "category": "illustration",
+      "tags": [
+        "水彩",
+        "绘本",
+        "柔和",
+        "低饱和",
+        "手绘",
+        "奶油色"
+      ],
+      "aliases": [
+        "柔光水彩",
+        "奶油水彩插画",
+        "soft watercolor picture book",
+        "pastel watercolor illustration"
+      ],
+      "thumbnail_path": "styles/Aix0002/thumbnail.webp",
+      "thumbnail_alt": "以奶油色水彩晕染和松弛铅笔轮廓表现的代表图。",
+      "content_hash": "add927cbcbf53bb43a850a8454953e088d62d576d50521cfc074af9fbf882132",
+      "suitable_for": [
+        "儿童绘本",
+        "角色设定",
+        "自然场景"
+      ]
+    },
+    {
+      "id": "Aix0003",
+      "version": "1.2.0",
+      "status": "active",
+      "name": "扁平几何海报",
+      "description": "扁平色块海报构成，高对比限定色板与几何分割线，网格对齐、强留白、无立体阴影。",
+      "category": "graphic",
+      "tags": [
+        "扁平",
+        "几何",
+        "海报",
+        "高对比",
+        "色块",
+        "限定色板"
+      ],
+      "aliases": [
+        "扁平海报",
+        "几何色块海报",
+        "flat geometric poster",
+        "minimalist block graphic"
+      ],
+      "thumbnail_path": "styles/Aix0003/thumbnail.webp",
+      "thumbnail_alt": "以高对比色块、几何分割线与大面积留白表现的代表图。",
+      "content_hash": "d49c8b4a8e11b07870af579594603d8428dc6dcef83ec7ce73f8410ffc890b19",
+      "suitable_for": [
+        "海报",
+        "品牌图形",
+        "信息图"
+      ]
+    },
+    {
+      "id": "Aix0004",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "水墨写意",
+      "description": "中国水墨写意语言，墨色浓淡渗化与宣纸质感，大面积留白，笔意松弛而有气韵。",
+      "category": "painting",
+      "tags": [
+        "水墨",
+        "国风",
+        "留白",
+        "纸纹",
+        "手绘",
+        "写意",
+        "宣纸"
+      ],
+      "aliases": [
+        "水墨风",
+        "国风水墨",
+        "chinese ink wash painting",
+        "freehand ink wash"
+      ],
+      "thumbnail_path": "styles/Aix0004/thumbnail.webp",
+      "thumbnail_alt": "以墨色晕染、宣纸质感与大面积留白表现的代表图。",
+      "content_hash": "67640699334c3655de0e47b6042160b8bfe0d0b5638487b86cee4ec84edaace7",
+      "suitable_for": [
+        "山水",
+        "花鸟",
+        "写意场景"
+      ]
+    },
+    {
+      "id": "Aix0005",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "厚涂油画",
+      "description": "传统厚涂油画质感，堆叠可见的颜料笔触与亚麻画布纹理，色彩沉稳、光影由笔触塑造。",
+      "category": "painting",
+      "tags": [
+        "油画",
+        "厚涂",
+        "低饱和",
+        "肌理",
+        "暖色调",
+        "画布笔触"
+      ],
+      "aliases": [
+        "厚涂风",
+        "古典油画笔触",
+        "impasto oil painting",
+        "textured classic oil"
+      ],
+      "thumbnail_path": "styles/Aix0005/thumbnail.webp",
+      "thumbnail_alt": "以厚涂笔触、画布纹理与温暖室内光表现的代表图。",
+      "content_hash": "d4f8b8740af62e148a57796e2c4ae74bc7ef66c194a62cb27496f4266e45f10a",
+      "suitable_for": [
+        "静物",
+        "人物肖像",
+        "风景"
+      ]
+    },
+    {
+      "id": "Aix0006",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黏土定格",
+      "description": "定格动画黏土质感，圆润造型与柔和指痕，影棚柔光下如手工捏制的微缩世界。",
+      "category": "3d",
+      "tags": [
+        "3D",
+        "黏土",
+        "低饱和",
+        "柔光",
+        "肌理",
+        "定格动画",
+        "哑光"
+      ],
+      "aliases": [
+        "黏土动画",
+        "手捏黏土风",
+        "claymation",
+        "clay stop-motion"
+      ],
+      "thumbnail_path": "styles/Aix0006/thumbnail.webp",
+      "thumbnail_alt": "以黏土质感的圆润造型、指痕与柔光棚拍表现的代表图。",
+      "content_hash": "88bedb4080235a0a4622920e81e7824cce2279d8ae685380d29de9857661b6b9",
+      "suitable_for": [
+        "角色",
+        "产品展示",
+        "微缩场景"
+      ]
+    },
+    {
+      "id": "Aix0007",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "低多边形渲染",
+      "description": "低多边形三维渲染，几何切面构成形体，明暗在切面间分层，环境色纯净通透。",
+      "category": "3d",
+      "tags": [
+        "3D",
+        "低多边形",
+        "几何",
+        "极简",
+        "硬边",
+        "切面渲染"
+      ],
+      "aliases": [
+        "低模风",
+        "多边形切面渲染",
+        "low-poly",
+        "low poly render"
+      ],
+      "thumbnail_path": "styles/Aix0007/thumbnail.webp",
+      "thumbnail_alt": "以几何切面、纯净环境色与平行光表现的代表图。",
+      "content_hash": "b3b72460086d3a3fe0d7f49613f4bc03dd05a6d330aff1a2ffc6ca20aade6619",
+      "suitable_for": [
+        "风景概念",
+        "图标插画",
+        "产品概念"
+      ]
+    },
+    {
+      "id": "Aix0008",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "霓虹雨夜街拍",
+      "description": "雨夜街头摄影，湿润路面反射霓虹招牌光，青品对比色与夜景颗粒，电影感氛围。",
+      "category": "photographic",
+      "tags": [
+        "摄影",
+        "霓虹",
+        "赛博朋克",
+        "电影感",
+        "夜拍",
+        "雨夜反光",
+        "青品撞色"
+      ],
+      "aliases": [
+        "霓虹夜景",
+        "赛博朋克街拍",
+        "neon rain photography",
+        "cyberpunk night photo"
+      ],
+      "thumbnail_path": "styles/Aix0008/thumbnail.webp",
+      "thumbnail_alt": "以雨夜霓虹光、湿地面反光与夜景颗粒表现的代表图。",
+      "content_hash": "35553ba74a2b737fdc81bd45312ac52b85f6090f294759848d83794fd827c07c",
+      "suitable_for": [
+        "城市夜景",
+        "人物氛围",
+        "商业空间"
+      ]
+    },
+    {
+      "id": "Aix0009",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "墨线装饰插画",
+      "description": "精细墨线插画，装饰性排线与留白呼吸感，黑白灰为主、一处低饱和色点缀。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "线稿",
+        "黑白",
+        "排线",
+        "留白",
+        "墨线装饰"
+      ],
+      "aliases": [
+        "装饰线稿",
+        "黑白线描",
+        "decorative ink line art",
+        "fine crosshatch ink"
+      ],
+      "thumbnail_path": "styles/Aix0009/thumbnail.webp",
+      "thumbnail_alt": "以精细墨线、装饰排线与留白表现的代表图。",
+      "content_hash": "1ed33ede53f659b9c049ae98616f238a982cf7b83d0c9b42bdc5bc2b76475345",
+      "suitable_for": [
+        "场景插画",
+        "出版物插画",
+        "概念图"
+      ]
+    },
+    {
+      "id": "Aix0010",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "复古丝网印刷",
+      "description": "复古丝网印刷海报，专色平涂与半调网点，轻微套印错位与纸张颗粒的印刷质感。",
+      "category": "graphic",
+      "tags": [
+        "丝网印刷",
+        "复古",
+        "海报",
+        "纸纹",
+        "色块",
+        "专色套印"
+      ],
+      "aliases": [
+        "丝网印海报",
+        "孔版印刷风",
+        "vintage screen print",
+        "risograph poster"
+      ],
+      "thumbnail_path": "styles/Aix0010/thumbnail.webp",
+      "thumbnail_alt": "以专色平涂、半调网点与套印错位表现的代表图。",
+      "content_hash": "b5afd48c7ad936d7f305f448d1aaab207985e2a1d2ed1fdec9cd07eb37d9e449",
+      "suitable_for": [
+        "海报",
+        "品牌图形",
+        "音乐周边"
+      ]
+    },
+    {
+      "id": "Aix0011",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "撞色黑色电影海报",
+      "description": "硬边矢量平涂的黑色电影海报气质：深砖红与芥末黄的垂直双色分割背景，主体呈深青近黑剪影并带亮黄受光面，干净利落的印刷质感。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "硬边",
+        "撞色",
+        "海报",
+        "复古",
+        "黑色电影"
+      ],
+      "aliases": [
+        "双色分割海报",
+        "硬边黑色电影",
+        "noir split-color poster",
+        "hard-edge noir graphic"
+      ],
+      "thumbnail_path": "styles/Aix0011/thumbnail.webp",
+      "thumbnail_alt": "以深砖红与芥末黄垂直分割背景、深青近黑主体配亮黄受光面表现硬边撞色海报气质的代表图。",
+      "content_hash": "de94d4fdf3487a383af81803d12d86871e76cf8b7e0fdd5a72cfd83595cfdde5",
+      "suitable_for": [
+        "海报",
+        "封面",
+        "角色视觉",
+        "品牌图形"
+      ]
+    },
+    {
+      "id": "Aix0012",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "朱日禅意",
+      "description": "日式极简禅意插画：米白墙面大面积留白，朱红大圆如日轮悬于一角，建筑与人物化作深色剪影，细密颗粒带出旧纸般的温润。",
+      "category": "illustration",
+      "tags": [
+        "日系",
+        "极简",
+        "剪影",
+        "留白",
+        "禅意",
+        "朱红圆点"
+      ],
+      "aliases": [
+        "日式红日极简",
+        "日系禅意剪影",
+        "vermilion sun minimal",
+        "japanese zen silhouette"
+      ],
+      "thumbnail_path": "styles/Aix0012/thumbnail.webp",
+      "thumbnail_alt": "以米白留白、朱红大圆与深色剪影建筑表现日式极简禅意氛围的代表图。",
+      "content_hash": "6177f019b19cd8bd039bdafe13fa38d6ae626a41fd5249bd411a9dd2c2f98b9b",
+      "suitable_for": [
+        "海报",
+        "封面",
+        "文化视觉",
+        "氛围插画"
+      ]
+    },
+    {
+      "id": "Aix0013",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "扁平都市街景",
+      "description": "现代都市扁平插画：冷蓝建筑群与暖橙红点缀形成互补撞色，硬边方向光影与几何切面，仰视透视拉开城市的高耸层次。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "扁平",
+        "矢量",
+        "透视",
+        "硬边",
+        "冷暖撞色"
+      ],
+      "aliases": [
+        "城市扁平插画",
+        "冷暖矢量透视",
+        "urban flat cityscape",
+        "vector perspective illustration"
+      ],
+      "thumbnail_path": "styles/Aix0013/thumbnail.webp",
+      "thumbnail_alt": "以冷蓝建筑群、暖橙红点缀与仰视透视表现现代都市扁平插画气质的代表图。",
+      "content_hash": "b25a3b952546edef6b71babdf20837692018ba21aebbc32b3220a9708e8a9d24",
+      "suitable_for": [
+        "城市主题海报",
+        "编辑插画",
+        "界面插图",
+        "导视插画"
+      ]
+    },
+    {
+      "id": "Aix0014",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑白超现实几何",
+      "description": "黑白灰超现实概念插画：手绘排线笔触与冷硬几何块面两种语言并置，硬朗光线切分形体，秩序与失重的张力在构图中对峙。",
+      "category": "illustration",
+      "tags": [
+        "黑白",
+        "超现实",
+        "几何",
+        "排线",
+        "高对比",
+        "概念艺术"
+      ],
+      "aliases": [
+        "灰阶超现实几何",
+        "黑白排线几何",
+        "grayscale surreal geometry",
+        "conceptual monochrome"
+      ],
+      "thumbnail_path": "styles/Aix0014/thumbnail.webp",
+      "thumbnail_alt": "以黑白灰排线形象与几何块面并置、硬朗光影切分表现超现实概念氛围的代表图。",
+      "content_hash": "fa927ac5d321d359ae0410311c549ae603a6dc48d0a717588d2ab26d4b054659",
+      "suitable_for": [
+        "概念海报",
+        "编辑插画",
+        "书籍封面"
+      ]
+    },
+    {
+      "id": "Aix0015",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "暗黑颗粒版画",
+      "description": "黑白颗粒版画海报：厚重噪点覆盖全幅，高对比明暗把主体推成孤亮剪影，垂直纵深构图从黑暗中牵出不安与坚定。",
+      "category": "graphic",
+      "tags": [
+        "黑白",
+        "颗粒",
+        "版画",
+        "海报",
+        "高对比",
+        "暗黑版画"
+      ],
+      "aliases": [
+        "颗粒版画海报",
+        "高反差黑白版画",
+        "grainy monochrome print",
+        "dark halftone poster"
+      ],
+      "thumbnail_path": "styles/Aix0015/thumbnail.webp",
+      "thumbnail_alt": "以高对比黑白剪影与通体颗粒噪点表现版画印刷质感的代表图。",
+      "content_hash": "e557d0b5039484f99852762b18b0365dd235a42668f0474d8005427d4eb56251",
+      "suitable_for": [
+        "海报",
+        "书籍封面",
+        "音乐视觉",
+        "文化主题"
+      ]
+    },
+    {
+      "id": "Aix0016",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "暗黑童话巨物",
+      "description": "暗黑童话插画：低饱和灰冷底色中，庞大主体以压倒性体量包围渺小角色，平光弱影与颗粒肌理铺开压抑而柔软的梦境感。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "低饱和",
+        "颗粒",
+        "超现实",
+        "暗调",
+        "暗黑童话",
+        "尺度反差"
+      ],
+      "aliases": [
+        "暗黑巨物插画",
+        "冷灰压迫童话",
+        "dark fairy tale illustration",
+        "monumental scale surreal"
+      ],
+      "thumbnail_path": "styles/Aix0016/thumbnail.webp",
+      "thumbnail_alt": "以低饱和冷灰底色、巨大形体与渺小角色的极端对比表现暗黑童话氛围的代表图。",
+      "content_hash": "d63eef8c4db6675be629d6d213353c0903f7bf509eb3c624c6d3354612d99969",
+      "suitable_for": [
+        "叙事插画",
+        "封面",
+        "概念设定",
+        "情绪视觉"
+      ]
+    },
+    {
+      "id": "Aix0017",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑白负空间",
+      "description": "黑白负空间图形：密集黑色剪影围合出中心白色负形，黑区内部布满精细白色线稿，木刻版画式的信息密度与巧思。",
+      "category": "graphic",
+      "tags": [
+        "黑白",
+        "版画",
+        "剪影",
+        "线稿",
+        "高对比",
+        "负空间",
+        "图底反转"
+      ],
+      "aliases": [
+        "负形构图",
+        "图底反转版画",
+        "negative space graphic",
+        "figure-ground woodcut"
+      ],
+      "thumbnail_path": "styles/Aix0017/thumbnail.webp",
+      "thumbnail_alt": "以黑色剪影围合出中心白色负形、黑区内部布满白色线稿表现版画式巧思的代表图。",
+      "content_hash": "13ba9a1acb15390184d0e900744c7a6bc0ff823f41ad9106e9a6edce361748c0",
+      "suitable_for": [
+        "海报",
+        "品牌图形",
+        "包装",
+        "文化视觉"
+      ]
+    },
+    {
+      "id": "Aix0018",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "图腾奇幻厚涂",
+      "description": "奇幻图腾厚涂插画：橙红暖色与深海军蓝强撞色，底光聚光托起剪影主角，背景满铺图腾纹样，干刷颗粒带出古老质感。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "撞色",
+        "版画",
+        "颗粒",
+        "肌理",
+        "奇幻图腾",
+        "底光"
+      ],
+      "aliases": [
+        "部落图腾奇幻",
+        "撞色图腾厚涂",
+        "totem fantasy painting",
+        "tribal impasto art"
+      ],
+      "thumbnail_path": "styles/Aix0018/thumbnail.webp",
+      "thumbnail_alt": "以橙红与深蓝撞色、底光聚光与满构图图腾纹样表现奇幻厚涂气质的代表图。",
+      "content_hash": "acf0a5c693ade961977c5b767fc5e6926e7c8c1caee57ef1588dd5bc0378a4ee",
+      "suitable_for": [
+        "奇幻题材",
+        "游戏概念",
+        "封面",
+        "海报"
+      ]
+    },
+    {
+      "id": "Aix0019",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "粉黑环形剪影",
+      "description": "扁平剪影图形：珊瑚粉底色上纯黑剪影围成环列，白色发光点如眸，手臂放射展开，仪式感与不安在极简中并置。",
+      "category": "graphic",
+      "tags": [
+        "扁平",
+        "矢量",
+        "剪影",
+        "高对比",
+        "极简",
+        "环形构图",
+        "珊瑚粉"
+      ],
+      "aliases": [
+        "环形剪影图形",
+        "珊瑚粉黑剪影",
+        "ritual ring silhouette",
+        "radial flat graphic"
+      ],
+      "thumbnail_path": "styles/Aix0019/thumbnail.webp",
+      "thumbnail_alt": "以珊瑚粉底色上纯黑环形剪影与白色发光点表现仪式感平面图形的代表图。",
+      "content_hash": "78870e82e1115393ff879ac337c63dc904f4a9bcb284e0545619e8f0809b4fef",
+      "suitable_for": [
+        "海报",
+        "专辑封面",
+        "图形艺术",
+        "文化视觉"
+      ]
+    },
+    {
+      "id": "Aix0020",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "表里分割叙事",
+      "description": "上下分割的双世界叙事插画：上半灰调宁静、下半暗底赤红翻涌，喷枪粉彩般的颗粒质感托住哥特式的隐喻与张力。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "颗粒",
+        "哥特",
+        "高对比",
+        "粉彩",
+        "分割构图",
+        "珊瑚红"
+      ],
+      "aliases": [
+        "上下分割叙事",
+        "哥特红灰双界",
+        "dual split narrative",
+        "gothic split illustration"
+      ],
+      "thumbnail_path": "styles/Aix0020/thumbnail.webp",
+      "thumbnail_alt": "以灰调上层世界与暗底赤红下层世界水平分割对比表现哥特叙事氛围的代表图。",
+      "content_hash": "0f17bc818ef93d188b0f3f8f33b1d77138b64cb6678f17ccfff852c10113679a",
+      "suitable_for": [
+        "叙事插画",
+        "海报",
+        "书籍封面",
+        "概念艺术"
+      ]
+    },
+    {
+      "id": "Aix0021",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "雨夜倒影巨物",
+      "description": "雨夜街头的上下倒影构图：硬边平涂色块配合粗颗粒噪点，靛蓝青灰的冷调中点缀橙黄暖色，水面映出比现实更巨大的影子。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "颗粒",
+        "冷色调",
+        "硬边",
+        "复古",
+        "倒影构图",
+        "靛蓝"
+      ],
+      "aliases": [
+        "雨夜倒影",
+        "靛蓝颗粒倒影",
+        "rainy reflection illustration",
+        "grainy indigo mirror"
+      ],
+      "thumbnail_path": "styles/Aix0021/thumbnail.webp",
+      "thumbnail_alt": "以雨夜积水倒影与巨大影子表现冷蓝颗粒质感的代表图。",
+      "content_hash": "0756433f49eb63c1a611250c0d9ed413e0cf787fb94b023b8805718813f4cc60",
+      "suitable_for": [
+        "海报",
+        "封面",
+        "氛围插画"
+      ]
+    },
+    {
+      "id": "Aix0022",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "暖木深夜",
+      "description": "90 年代动画美术质感的深夜居家场景：暖木色基调里透出一抹冷蓝屏幕光，手绘厚涂笔触塑造慵懒而静谧的日常温度。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "厚涂",
+        "暖色调",
+        "手绘",
+        "复古",
+        "冷暖微光",
+        "90s动画"
+      ],
+      "aliases": [
+        "暖光深夜",
+        "90s动画厚涂",
+        "cozy warm impasto",
+        "retro anime gouache"
+      ],
+      "thumbnail_path": "styles/Aix0022/thumbnail.webp",
+      "thumbnail_alt": "以暖木色基调与冷蓝屏幕光表现深夜居家氛围的代表图。",
+      "content_hash": "cddbee5c93629532c2924d6e8cef529ae84e7ad052243417bfe8815d3add22d3",
+      "suitable_for": [
+        "日常插画",
+        "氛围图",
+        "故事分镜"
+      ]
+    },
+    {
+      "id": "Aix0023",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "冷蓝暖光独坐",
+      "description": "侧面视角的静谧独处时刻：灰蓝色调被一束暖黄侧光切开，颗粒噪点平涂让孤独带上温柔的复古印刷气息。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "颗粒",
+        "孤独",
+        "冷色调",
+        "硬边",
+        "冷暖侧光"
+      ],
+      "aliases": [
+        "冷蓝暖光",
+        "斜光颗粒插画",
+        "solitude warm beam",
+        "blue-amber grainy flat"
+      ],
+      "thumbnail_path": "styles/Aix0023/thumbnail.webp",
+      "thumbnail_alt": "以灰蓝冷调与暖黄侧光对比表现独处静谧氛围的代表图。",
+      "content_hash": "d5bfe1e7c5a9780bc51df74e9353792ffd2b1d179a57f15f514fdde17cc082b0",
+      "suitable_for": [
+        "氛围插画",
+        "音乐封面",
+        "海报"
+      ]
+    },
+    {
+      "id": "Aix0024",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "美漫动感瞬间",
+      "description": "美式漫画式的高光时刻：厚涂笔触与硬边块面结合，深蓝底色衬托黑白高对比的动势，对角线凝固力量与速度。",
+      "category": "illustration",
+      "tags": [
+        "漫画",
+        "厚涂",
+        "高对比",
+        "硬光",
+        "冷色调",
+        "美漫动势"
+      ],
+      "aliases": [
+        "美漫动势",
+        "高反差美漫厚涂",
+        "american comic motion",
+        "dynamic bold impasto"
+      ],
+      "thumbnail_path": "styles/Aix0024/thumbnail.webp",
+      "thumbnail_alt": "以深蓝底色与黑白高对比动势表现美漫力量感的代表图。",
+      "content_hash": "54c54c3a6aa2b308e9543c0a27c9f566c413e3feddadb15b98a1f0198de0d21e",
+      "suitable_for": [
+        "运动海报",
+        "漫画封面",
+        "游戏视觉"
+      ]
+    },
+    {
+      "id": "Aix0025",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "粉蓝流体共生",
+      "description": "超现实的人体与海洋流体共生：青蓝色调中缠绕粉色流体，圆润硬边平涂与极简背景，梦幻而静谧。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "矢量",
+        "超现实",
+        "梦幻",
+        "扁平",
+        "粉蓝流体"
+      ],
+      "aliases": [
+        "流体共生",
+        "粉蓝超现实平涂",
+        "fluid surreal vector",
+        "pastel cyan-pink organic"
+      ],
+      "thumbnail_path": "styles/Aix0025/thumbnail.webp",
+      "thumbnail_alt": "以青蓝主体与缠绕的粉色流体表现超现实共生意象的代表图。",
+      "content_hash": "238d3f5950093ef8f968cdf7f45143656fd3be238e2e24816f813baa67c8d621",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "品牌视觉"
+      ]
+    },
+    {
+      "id": "Aix0026",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "墨绿红线海报",
+      "description": "做旧海报质感的墨绿与鲜红撞色：垂直色条分割画面，黑白主体在高对比中显得冷峻，粗颗粒磨出印刷品的年代感。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "撞色",
+        "高对比",
+        "颗粒",
+        "复古",
+        "墨绿鲜红"
+      ],
+      "aliases": [
+        "墨绿鲜红",
+        "红线分割海报",
+        "deep green red-line poster",
+        "distressed split poster"
+      ],
+      "thumbnail_path": "styles/Aix0026/thumbnail.webp",
+      "thumbnail_alt": "以墨绿背景与鲜红竖条分割、黑白主体高对比表现做旧海报质感的代表图。",
+      "content_hash": "53afd15a245c2abd982956e155d1fec9b1b3dd30084b45943d2426f403631b13",
+      "suitable_for": [
+        "海报",
+        "封面",
+        "文化主题"
+      ]
+    },
+    {
+      "id": "Aix0027",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "糖果色夸张透视",
+      "description": "波普式的荒诞透视：糖果色硬边块面与夸张的低角度透视，把日常场景变成荒诞而幽默的超现实画面。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "矢量",
+        "撞色",
+        "透视",
+        "硬边",
+        "糖果色",
+        "波普"
+      ],
+      "aliases": [
+        "波普夸张透视",
+        "糖果色波普插画",
+        "candy pop perspective",
+        "exaggerated low-angle vector"
+      ],
+      "thumbnail_path": "styles/Aix0027/thumbnail.webp",
+      "thumbnail_alt": "以糖果色硬边块面与夸张低角度透视表现荒诞日常感的代表图。",
+      "content_hash": "a0bfb38f18a410dc0059bc96da871bc18297096ca741a5b7ce08195a0c6dc31f",
+      "suitable_for": [
+        "潮流海报",
+        "社媒配图",
+        "品牌插画"
+      ]
+    },
+    {
+      "id": "Aix0028",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "荧光绿霓虹夜行",
+      "description": "霓虹夜色里的独行：黑色夜景中荧光绿与紫罗兰的光带铺向远方，雾气与地面反光拉出强纵深。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "霓虹",
+        "暗调",
+        "透视",
+        "赛博朋克",
+        "荧光绿",
+        "雾光"
+      ],
+      "aliases": [
+        "荧光绿霓虹",
+        "霓虹雾光透视",
+        "neon green mist walk",
+        "violet-lime night glow"
+      ],
+      "thumbnail_path": "styles/Aix0028/thumbnail.webp",
+      "thumbnail_alt": "以黑底荧光绿与紫色光带铺陈纵深夜景的代表图。",
+      "content_hash": "be32671c9432f73122e6069c13e191ecafaf4a7feae8b0569f6b3c42e6f9fdc4",
+      "suitable_for": [
+        "夜景海报",
+        "音乐视觉",
+        "科幻题材"
+      ]
+    },
+    {
+      "id": "Aix0029",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "紫蓝鱼眼透视",
+      "description": "3D 渲染式的鱼眼透视：紫蓝渐变里夸张的透视把前景推向极致，金属与路面质感写实又冷峻。",
+      "category": "3d",
+      "tags": [
+        "3D",
+        "透视",
+        "冷色调",
+        "逆光",
+        "剪影",
+        "鱼眼镜头",
+        "紫蓝渐变"
+      ],
+      "aliases": [
+        "鱼眼3D渲染",
+        "紫蓝鱼眼渲染",
+        "fisheye 3d render",
+        "purple-blue wide angle"
+      ],
+      "thumbnail_path": "styles/Aix0029/thumbnail.webp",
+      "thumbnail_alt": "以紫蓝渐变与鱼眼式夸张透视表现 3D 渲染质感的代表图。",
+      "content_hash": "a77a54b25a514cd095452daebd34c8adb9a462e1797e538b5da6424450122cdd",
+      "suitable_for": [
+        "概念视觉",
+        "运动海报",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0030",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "紫红渐变剪影",
+      "description": "框住一扇窗的温柔：室内深紫的暗与窗外洋红至橙色的渐变天光形成剪影，安静得像一张电影截图。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "剪影",
+        "矢量",
+        "逆光",
+        "极简",
+        "紫红渐变",
+        "框式构图"
+      ],
+      "aliases": [
+        "紫红剪影插画",
+        "渐变框式剪影",
+        "magenta gradient silhouette",
+        "framed backlight vector"
+      ],
+      "thumbnail_path": "styles/Aix0030/thumbnail.webp",
+      "thumbnail_alt": "以窗框分割深紫室内与洋红渐变天光表现剪影静谧感的代表图。",
+      "content_hash": "47068d5f9be470839b3cb5d0380e392e7cfe9101468d2b7cc9c2cf5811b0f997",
+      "suitable_for": [
+        "封面",
+        "氛围插画",
+        "社媒配图"
+      ]
+    },
+    {
+      "id": "Aix0031",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "暖橙市井街景",
+      "description": "市井生活的暖橙时刻：硬边手绘色块堆叠出密集街区，高饱和冷暖对比与概括性平光让拥挤也有温度。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "暖色调",
+        "硬边",
+        "透视",
+        "色块",
+        "暖橙叠层"
+      ],
+      "aliases": [
+        "暖橙硬边插画",
+        "层叠透视色块",
+        "warm orange block perspective",
+        "layered warm flat art"
+      ],
+      "thumbnail_path": "styles/Aix0031/thumbnail.webp",
+      "thumbnail_alt": "以暖橙色块与浅蓝天空对比、层叠街区透视表现市井温度的代表图。",
+      "content_hash": "076ed6233a485b77d1a6a512a807d63221994c93c31f808808bb803568a8c92c",
+      "suitable_for": [
+        "城市题材",
+        "编辑插画",
+        "海报"
+      ]
+    },
+    {
+      "id": "Aix0032",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "蓝白巨物透视",
+      "description": "双色极限的巨物感：米白背景上深蓝剪影，对角线与夸张比例制造压迫感，纯平光无渐变的矢量海报语言。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "矢量",
+        "透视",
+        "极简",
+        "剪影",
+        "蓝白双色",
+        "巨物比例"
+      ],
+      "aliases": [
+        "蓝白双色透视",
+        "深蓝米白极简",
+        "two-tone indigo giant",
+        "minimal blue-white perspective"
+      ],
+      "thumbnail_path": "styles/Aix0032/thumbnail.webp",
+      "thumbnail_alt": "以米白背景与深蓝剪影的夸张大比例表现双色极简海报感的代表图。",
+      "content_hash": "e44e47f5f149338db318595a300276c99d7d955b2320cd20754002dd1316e681",
+      "suitable_for": [
+        "海报",
+        "品牌视觉",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0033",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "深紫舞台特写",
+      "description": "舞台灯光下的音乐时刻：深紫与亮紫铺底，聚光灯式的硬边高光打在设备特写上，橙白点缀带动律动。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "扁平",
+        "高对比",
+        "硬光",
+        "暗调",
+        "深紫聚光"
+      ],
+      "aliases": [
+        "深紫聚光插画",
+        "紫橙硬光特写",
+        "deep purple spotlight",
+        "bold violet close-up art"
+      ],
+      "thumbnail_path": "styles/Aix0033/thumbnail.webp",
+      "thumbnail_alt": "以深紫底色与聚光灯硬边高光表现舞台音乐特写感的代表图。",
+      "content_hash": "8300625fb84e6ba79c3cd39877ce7975e0ed9829ea4ef14ba1ab3f45a02422f9",
+      "suitable_for": [
+        "音乐主题",
+        "海报",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0034",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "红蓝淹没时刻",
+      "description": "被工作淹没的红色时刻：大面积鲜红背景里的深蓝与米白主体，屏幕冷光照亮脸庞，压迫感直白而有力。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "厚涂",
+        "撞色",
+        "高对比",
+        "肌理",
+        "红蓝压迫"
+      ],
+      "aliases": [
+        "红蓝压迫厚涂",
+        "赤红撞色插画",
+        "crimson-blue overwhelmed",
+        "intense red-indigo impasto"
+      ],
+      "thumbnail_path": "styles/Aix0034/thumbnail.webp",
+      "thumbnail_alt": "以鲜红背景与深蓝主体的强对比表现被淹没感的代表图。",
+      "content_hash": "510148805631be224544fc8498f4bfbab4dfc64726547bdf24ccadd8877dc37d",
+      "suitable_for": [
+        "情绪海报",
+        "社媒配图",
+        "编辑插画"
+      ]
+    },
+    {
+      "id": "Aix0035",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "青绿水下涂鸦",
+      "description": "水下的涂鸦空间：青绿色调里丁达尔光束自顶部倾泻，朦胧湿画质感让人与涂鸦墙一同漂浮。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "梦幻",
+        "柔光",
+        "冷色调",
+        "肌理",
+        "青绿光束",
+        "湿画法"
+      ],
+      "aliases": [
+        "青绿湿画光束",
+        "丁达尔青绿插画",
+        "teal Tyndall wet-paint",
+        "emerald mist light beams"
+      ],
+      "thumbnail_path": "styles/Aix0035/thumbnail.webp",
+      "thumbnail_alt": "以青绿色调与顶部体积光束表现水下涂鸦漂浮感的代表图。",
+      "content_hash": "8b78531a19988ba2caaf6b1027ec3265235a4c5a68bb76de4bbbce13bea96409",
+      "suitable_for": [
+        "氛围插画",
+        "封面",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0036",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "暗青漩涡升沉",
+      "description": "深渊漩涡中的坠落与浮升：粗犷大笔触与暗调背景衬托青蓝高光，中心轴对称构图里，被漩涡包裹的形体若沉若浮。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "暗调",
+        "厚涂",
+        "颗粒",
+        "冷色调",
+        "漩涡对称",
+        "粗笔触"
+      ],
+      "aliases": [
+        "深渊漩涡",
+        "暗青对称笔触",
+        "abyssal cyan vortex",
+        "dark swirling impasto"
+      ],
+      "thumbnail_path": "styles/Aix0036/thumbnail.webp",
+      "thumbnail_alt": "以暗调粗笔触与青蓝高光表现漩涡中升沉意象的代表图。",
+      "content_hash": "003d117f731afa35434693b3365b2a8fc06c857973b976b1a472c0988a36e88e",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0037",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "星空门户仰望",
+      "description": "仰望星空门户：美漫式清晰线稿与渐变天空结合，土黄大地之上，深蓝的三角门户敞开一道星际裂隙。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "漫画",
+        "线稿",
+        "排线",
+        "透视",
+        "美漫科幻",
+        "蓝赭对比"
+      ],
+      "aliases": [
+        "美漫科幻线稿",
+        "蓝赭仰视漫绘",
+        "sci-fi comic line art",
+        "monumental geometric comic"
+      ],
+      "thumbnail_path": "styles/Aix0037/thumbnail.webp",
+      "thumbnail_alt": "以美漫线稿与深蓝三角门户表现仰望星际裂隙感的代表图。",
+      "content_hash": "17b5bf9366f3a273291c9e0072acbd704238ae59ceacf8da482af8712618278b",
+      "suitable_for": [
+        "科幻插画",
+        "封面",
+        "海报"
+      ]
+    },
+    {
+      "id": "Aix0038",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "荧光绿牵引光",
+      "description": "复古科幻漫画的奇想时刻：深蓝夜空被一束荧光绿牵引光劈开，颗粒噪点与手绘线稿让想象带着老漫画的粗粝。",
+      "category": "illustration",
+      "tags": [
+        "漫画",
+        "线稿",
+        "复古",
+        "颗粒",
+        "撞色",
+        "荧光绿光束",
+        "复古科幻"
+      ],
+      "aliases": [
+        "复古科幻光束",
+        "荧光绿老漫画",
+        "retro sci-fi green beam",
+        "grainy comic tractor beam"
+      ],
+      "thumbnail_path": "styles/Aix0038/thumbnail.webp",
+      "thumbnail_alt": "以深蓝夜空与荧光绿牵引光束表现复古科幻感的代表图。",
+      "content_hash": "8169dc88c5d6a5402e00ae9d9a914d7f3dfbd894439430322b1ff498ac24cb62",
+      "suitable_for": [
+        "科幻漫画",
+        "海报",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0039",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "灰调镜前自拍",
+      "description": "低饱和灰调下的镜前瞬间：赛璐璐平涂结合轻微噪点纸张质感，硬边光影与镜面反射把日常自拍变成安静的漫画分镜。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "赛璐璐",
+        "低饱和",
+        "纸纹",
+        "克制",
+        "灰调分镜",
+        "框中框"
+      ],
+      "aliases": [
+        "低饱和赛璐璐",
+        "灰调漫画分镜",
+        "muted cel-shaded frame",
+        "desaturated grey manga"
+      ],
+      "thumbnail_path": "styles/Aix0039/thumbnail.webp",
+      "thumbnail_alt": "以低饱和灰调与镜面反射表现安静日常分镜感的代表图。",
+      "content_hash": "b95842f30c15cd05d147558d2fc4f00869ab1cbd5504d05b0ba7e9d38f0b30a3",
+      "suitable_for": [
+        "日常插画",
+        "漫画分镜",
+        "社媒配图"
+      ]
+    },
+    {
+      "id": "Aix0040",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "红绿俯视群像",
+      "description": "俯视人群中的孤独坐标：红绿对比的厚涂笔触铺满画面，密集人海的中心留出一块安静的空白。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "厚涂",
+        "撞色",
+        "孤独",
+        "肌理",
+        "红绿对比",
+        "正俯视"
+      ],
+      "aliases": [
+        "红绿厚涂俯视",
+        "孤独中心俯视",
+        "red-green top-down impasto",
+        "isolated center overhead"
+      ],
+      "thumbnail_path": "styles/Aix0040/thumbnail.webp",
+      "thumbnail_alt": "以红绿厚涂笔触与俯视群像表现孤独感的代表图。",
+      "content_hash": "a4a018b3166d845e4bed79781131690ed78075debf7e419815ab1a84bb20ce8d",
+      "suitable_for": [
+        "叙事插画",
+        "编辑插画",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0041",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "粉紫剪影海报",
+      "description": "鲑鱼粉渐变到深紫的海报式黄昏：人物与城市设施化作深色剪影，大面积留白给渐变做主，安静而有电影感。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "矢量",
+        "剪影",
+        "留白",
+        "电影感",
+        "粉紫渐变"
+      ],
+      "aliases": [
+        "粉紫黄昏海报",
+        "剪影渐变风",
+        "dusk silhouette poster"
+      ],
+      "thumbnail_path": "styles/Aix0041/thumbnail.webp",
+      "thumbnail_alt": "以鲑鱼粉至深紫渐变天色与暗色剪影表现电影感海报的代表图。",
+      "content_hash": "482a4c0e5feb8f33e9fb2cd48089e7cee9e99b414bf65e0c1f2886ba55d2ca18",
+      "suitable_for": [
+        "海报",
+        "封面",
+        "氛围视觉"
+      ]
+    },
+    {
+      "id": "Aix0042",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "蓝紫夜读时光",
+      "description": "Lo-Fi 式的深夜室内：蓝紫冷调里一盏暖黄台灯，硬朗线稿配赛璐璐平涂，织物质感与堆叠的杂物把夜拉得很慢。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "赛璐璐",
+        "线稿",
+        "冷色调",
+        "复古",
+        "Lo-Fi",
+        "蓝紫暖光"
+      ],
+      "aliases": [
+        "夜读时光",
+        "Lo-Fi 深夜风",
+        "lofi night illustration"
+      ],
+      "thumbnail_path": "styles/Aix0042/thumbnail.webp",
+      "thumbnail_alt": "以蓝紫冷调与暖黄台灯表现 Lo-Fi 深夜室内氛围的代表图。",
+      "content_hash": "7ccff7df9768113720f22172a57e89c4d745be95d762a02be02dd52655cf6875",
+      "suitable_for": [
+        "日常插画",
+        "氛围图",
+        "音乐封面"
+      ]
+    },
+    {
+      "id": "Aix0043",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "粉紫潮流特写",
+      "description": "Y2K 式的潮流特写：粗黑轮廓线与高饱和粉紫撞色，亮黄亮蓝点缀，低角度仰视把自信与活力拉满。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "漫画",
+        "赛璐璐",
+        "撞色",
+        "硬边",
+        "Y2K",
+        "粉紫潮流"
+      ],
+      "aliases": [
+        "潮流撞色漫画",
+        "高饱和潮酷风",
+        "y2k pop illustration"
+      ],
+      "thumbnail_path": "styles/Aix0043/thumbnail.webp",
+      "thumbnail_alt": "以粗黑轮廓线与粉紫撞色表现 Y2K 潮流感的代表图。",
+      "content_hash": "ee8fade4418d8d1273f571eb0af8b7541fcd57501d2dd57a6acfa1025b32e1f9",
+      "suitable_for": [
+        "潮流海报",
+        "杂志内页",
+        "社媒配图"
+      ]
+    },
+    {
+      "id": "Aix0044",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "深蓝孤甲留白",
+      "description": "纯蓝底色上的孤甲背影：厚涂笔触与手绘排线结合，大面积留白把孤独推向史诗感，仿佛远征前的静默。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "留白",
+        "排线",
+        "孤独",
+        "纸纹",
+        "纯蓝底",
+        "史诗感"
+      ],
+      "aliases": [
+        "蓝底厚涂留白",
+        "孤寂史诗画风",
+        "cobalt minimalist impasto"
+      ],
+      "thumbnail_path": "styles/Aix0044/thumbnail.webp",
+      "thumbnail_alt": "以纯蓝底色大面积留白与厚涂盔甲背影表现史诗孤独感的代表图。",
+      "content_hash": "a060ebb6869bbdeca5d69f23143ab65cb031901d2515c0eb50baf98fa882482e",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "海报"
+      ]
+    },
+    {
+      "id": "Aix0045",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "暗夜屏幕微光",
+      "description": "深夜失眠的微光时刻：深灰黑底上只有屏幕的暖白照亮四周，粗糙纸张噪点让孤独有了颗粒的触感。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "暗调",
+        "孤独",
+        "颗粒",
+        "纸纹",
+        "微光照明"
+      ],
+      "aliases": [
+        "暗夜微光插画",
+        "颗粒孤寂暗调",
+        "dark screen glow"
+      ],
+      "thumbnail_path": "styles/Aix0045/thumbnail.webp",
+      "thumbnail_alt": "以深灰黑底与单一屏幕微光表现深夜孤独感的代表图。",
+      "content_hash": "836017d58e663fb0908c88eebbf6f4a37ff30c52210193f1beb89c0b106a7f6c",
+      "suitable_for": [
+        "氛围插画",
+        "情绪视觉",
+        "社媒配图"
+      ]
+    },
+    {
+      "id": "Aix0046",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "紫蓝月夜相依",
+      "description": "月夜下的相依剪影：紫蓝夜色中一轮巨大的暖黄月亮，边缘光勾勒轮廓，日系赛璐璐的柔光把浪漫推向高潮。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "赛璐璐",
+        "剪影",
+        "逆光",
+        "日系",
+        "紫蓝夜色",
+        "浪漫"
+      ],
+      "aliases": [
+        "月夜剪影插画",
+        "紫蓝逆光日系",
+        "moonlit cel silhouette"
+      ],
+      "thumbnail_path": "styles/Aix0046/thumbnail.webp",
+      "thumbnail_alt": "以紫蓝夜色与巨大暖黄月亮衬托剪影轮廓的代表图。",
+      "content_hash": "1303dd34cf9afb2ae5925e2d8471211ac89da06151df99c1fb30e5f9cfdac251",
+      "suitable_for": [
+        "情感场景",
+        "封面",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0047",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "数字故障头部",
+      "description": "数字时代的故障肖像：3D 渲染的冷调场景里，头部异化为一块弹出错误提示的屏幕，孤独与迷失感扑面而来。",
+      "category": "3d",
+      "tags": [
+        "3D",
+        "故障艺术",
+        "冷色调",
+        "孤独",
+        "暗调",
+        "自发光",
+        "数字异化"
+      ],
+      "aliases": [
+        "冷调故障 3D",
+        "数字异化三维",
+        "3d glitch surreal"
+      ],
+      "thumbnail_path": "styles/Aix0047/thumbnail.webp",
+      "thumbnail_alt": "以 3D 渲染冷调场景与屏幕化头部表现数字迷失感的代表图。",
+      "content_hash": "6443c6b03ffc7f5dc1c21dbb20f4c3c5c9453c3a5155c2ce38e4fa7a5c3e9bc8",
+      "suitable_for": [
+        "概念视觉",
+        "封面",
+        "海报"
+      ]
+    },
+    {
+      "id": "Aix0048",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "蓝红烟雾巨影",
+      "description": "吐出的烟雾化作巨大化身：宝蓝底色上一团猩红的烟雾长成骇人的轮廓，粗犷线稿与强对比光影充满迷幻张力。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "漫画",
+        "高对比",
+        "撞色",
+        "颗粒",
+        "宝蓝猩红",
+        "迷幻张力"
+      ],
+      "aliases": [
+        "宝蓝猩红美漫",
+        "蓝红迷幻插画",
+        "cobalt crimson comic"
+      ],
+      "thumbnail_path": "styles/Aix0048/thumbnail.webp",
+      "thumbnail_alt": "以宝蓝底色与猩红烟雾轮廓表现迷幻张力的代表图。",
+      "content_hash": "9d5d1e8b9f8603c69dd1aa5b122321fbc5796f9d372232c40b80e824fef725a1",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "音像视觉"
+      ]
+    },
+    {
+      "id": "Aix0049",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "橙调负空间",
+      "description": "负空间的双重影像：橙色渐变的暮色里，悬崖的轮廓同时是一张巨大侧脸，剪影与留白互相成就的极简巧思。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "矢量",
+        "剪影",
+        "极简",
+        "暖色调",
+        "负空间",
+        "双重影像"
+      ],
+      "aliases": [
+        "双重轮廓海报",
+        "橙调剪影极简",
+        "orange negative space"
+      ],
+      "thumbnail_path": "styles/Aix0049/thumbnail.webp",
+      "thumbnail_alt": "以橙色渐变与剪影轮廓构成双重影像巧思的代表图。",
+      "content_hash": "17c31c7ee938260f01eca753c64448a21dbc1cb1ff1f65c1d781d98b21770517",
+      "suitable_for": [
+        "海报",
+        "封面",
+        "品牌视觉"
+      ]
+    },
+    {
+      "id": "Aix0050",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "粉蓝晨光慵懒",
+      "description": "晨光里的慵懒时刻：淡粉与浅蓝的柔和配色，漫射光落在床单的褶皱上，日系清新插画把松弛感画得很轻。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "日系",
+        "粉彩",
+        "柔光",
+        "柔和",
+        "粉蓝配色",
+        "清新治愈"
+      ],
+      "aliases": [
+        "清新粉蓝日系",
+        "慵懒柔光插画",
+        "pastel morning glow"
+      ],
+      "thumbnail_path": "styles/Aix0050/thumbnail.webp",
+      "thumbnail_alt": "以淡粉浅蓝柔光与织物褶皱表现清晨慵懒感的代表图。",
+      "content_hash": "5b7b782d518ed8923b861d0954c1cc40ede8e4c35754edf841010c9b667457e8",
+      "suitable_for": [
+        "日常插画",
+        "社媒配图",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0051",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "界面巨大超现实",
+      "description": "日常界面被巨大化：视频进度条成了可以趴上去的地面，硬边平涂与对角构图把疲惫变成超现实的一幕。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "扁平",
+        "硬边",
+        "超现实",
+        "几何",
+        "尺度反差",
+        "蓝红白"
+      ],
+      "aliases": [
+        "巨物平面超现实",
+        "蓝红硬边平涂",
+        "surreal giant flat"
+      ],
+      "thumbnail_path": "styles/Aix0051/thumbnail.webp",
+      "thumbnail_alt": "以巨大化界面元素与硬边平涂表现日常超现实感的代表图。",
+      "content_hash": "699867a16ecb652f3742ea8ed2d9786866e7ad394609fcdf27adb8d475ddbe58",
+      "suitable_for": [
+        "概念插画",
+        "社媒配图",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0052",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "深蓝夜半手机",
+      "description": "夜半的桌面剧场：深蓝暗调里一只手伸向发光的手机，植物盆栽静静陪着一场无人知晓的失眠。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "硬边",
+        "暗调",
+        "冷色调",
+        "孤独",
+        "局部粉光"
+      ],
+      "aliases": [
+        "深蓝局部粉光",
+        "深夜特写插画",
+        "midnight blue glow"
+      ],
+      "thumbnail_path": "styles/Aix0052/thumbnail.webp",
+      "thumbnail_alt": "以深蓝暗调与手机局部光表现夜半失眠感的代表图。",
+      "content_hash": "b34388a78cfdedd00b7161d6a8b97c8efed8508c99631d6e843718d4880437cd",
+      "suitable_for": [
+        "氛围插画",
+        "社媒配图",
+        "故事分镜"
+      ]
+    },
+    {
+      "id": "Aix0053",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "浅绿日常侧影",
+      "description": "浅绿瓷砖背景上的日常侧影：干净线稿与赛璐璐硬边阴影，把一个发呆的瞬间画得像漫画里被按下的暂停键。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "漫画",
+        "赛璐璐",
+        "线稿",
+        "硬边",
+        "浅绿清新",
+        "日常感"
+      ],
+      "aliases": [
+        "浅绿赛璐璐漫画",
+        "清新日常定格",
+        "mint cel comic"
+      ],
+      "thumbnail_path": "styles/Aix0053/thumbnail.webp",
+      "thumbnail_alt": "以浅绿背景与赛璐璐硬边上色表现日常侧影感的代表图。",
+      "content_hash": "c670a2fa55421a579daf828613879d0c77fed3544ece93aee6569cbbfb3d3f2c",
+      "suitable_for": [
+        "日常漫画",
+        "故事分镜",
+        "社媒配图"
+      ]
+    },
+    {
+      "id": "Aix0054",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "深蓝粉未眠",
+      "description": "午夜未眠的一角：深蓝底上一只手搭在桌边，手机屏幕的粉色光照亮指尖，硬边平涂把失眠画得干净利落。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "硬边",
+        "暗调",
+        "色块",
+        "高对比",
+        "蓝粉冷暖",
+        "单点微光"
+      ],
+      "aliases": [
+        "蓝粉硬边平涂",
+        "未眠暗调插画",
+        "sleepless blue pink"
+      ],
+      "thumbnail_path": "styles/Aix0054/thumbnail.webp",
+      "thumbnail_alt": "以深蓝底色与屏幕粉光表现未眠深夜感的代表图。",
+      "content_hash": "3b650858020f1564136223237fca37cb05175977ef4905d0d48b9d97bcce1c07",
+      "suitable_for": [
+        "氛围插画",
+        "故事分镜",
+        "社媒配图"
+      ]
+    },
+    {
+      "id": "Aix0055",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "荧光绿夏夜",
+      "description": "夏夜的室内一角：深蓝夜景里荧光绿的侧光扫过发呆的人，乱房间里风扇还在转，赛璐璐平涂把闷热与颓感一起定格。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "赛璐璐",
+        "暗调",
+        "撞色",
+        "硬光",
+        "荧光绿",
+        "迷离夜色"
+      ],
+      "aliases": [
+        "荧光绿赛璐璐",
+        "绿光暗夜插画",
+        "neon green night cel"
+      ],
+      "thumbnail_path": "styles/Aix0055/thumbnail.webp",
+      "thumbnail_alt": "以深蓝夜景与荧光绿侧光表现夏夜室内氛围的代表图。",
+      "content_hash": "9b9a90fddb73150e85506ec66abea3d8791ce0bbd2e585cf799c95e9565a2175",
+      "suitable_for": [
+        "氛围插画",
+        "社媒配图",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0056",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "暗调花朵遮面",
+      "description": "花朵遮住面孔的暗调人像：冷蓝灰的质感里，黑色身影手捧一束橙红花朵，颗粒与柔焦让画面像一帧旧胶片。",
+      "category": "photographic",
+      "tags": [
+        "摄影",
+        "胶片感",
+        "暗调",
+        "逆光",
+        "颗粒",
+        "冷蓝橙红",
+        "柔焦"
+      ],
+      "aliases": [
+        "暗调胶片摄影",
+        "柔焦剪影人像",
+        "moody film silhouette"
+      ],
+      "thumbnail_path": "styles/Aix0056/thumbnail.webp",
+      "thumbnail_alt": "以冷蓝灰背景与橙红花朵对比表现暗调遮面人像的代表图。",
+      "content_hash": "05a0f33df46ad9729e20aa7a246a8a318407606393b23f075ed680a36108f24a",
+      "suitable_for": [
+        "情绪视觉",
+        "封面",
+        "叙事摄影"
+      ]
+    },
+    {
+      "id": "Aix0057",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "红黑机械分割",
+      "description": "被一分为二的面孔：鲜红与深黑各占半边，机械匣遮住左眼，漫画纸张纹理与分裂构图带着复古印刷的不安。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "漫画",
+        "高对比",
+        "纸纹",
+        "复古",
+        "红黑分割",
+        "对半构图"
+      ],
+      "aliases": [
+        "红黑对半漫画",
+        "复古分裂海报风",
+        "red black split comic"
+      ],
+      "thumbnail_path": "styles/Aix0057/thumbnail.webp",
+      "thumbnail_alt": "以红黑对半分割与机械元素表现分裂肖像感的代表图。",
+      "content_hash": "18248689cabc789d74df50810c15f12ef374d9c84039f6f0c8d4474b5688a353",
+      "suitable_for": [
+        "概念肖像",
+        "封面",
+        "海报"
+      ]
+    },
+    {
+      "id": "Aix0058",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "粉紫灵体环绕",
+      "description": "神圣而诡异的光环时刻：深蓝底色中，粉紫发光的多张面孔像开屏一样在背后展开，中心的身影合十静立。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "厚涂",
+        "暗调",
+        "梦幻",
+        "柔光",
+        "粉紫辉光",
+        "环绕对称"
+      ],
+      "aliases": [
+        "粉紫光环厚涂",
+        "神秘自发光插画",
+        "violet aura impasto"
+      ],
+      "thumbnail_path": "styles/Aix0058/thumbnail.webp",
+      "thumbnail_alt": "以深蓝底色与粉紫自发光面孔环绕表现神秘感的代表图。",
+      "content_hash": "10ab180b692b4930f36014c296a1fa6223bedad5284c627efcad8b7077d94527",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0059",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑白蝶化升腾",
+      "description": "黑白版画中的蝶化升腾：锁链束缚的坐姿之上，头部化为一群飞散的蝴蝶，繁复排线带着哥特式的静穆。",
+      "category": "illustration",
+      "tags": [
+        "版画",
+        "黑白",
+        "排线",
+        "高对比",
+        "哥特",
+        "墨水线稿",
+        "升腾动势"
+      ],
+      "aliases": [
+        "黑白排线版画",
+        "哥特墨水蚀刻",
+        "monochrome ink engraving"
+      ],
+      "thumbnail_path": "styles/Aix0059/thumbnail.webp",
+      "thumbnail_alt": "以黑白排线版画质感与飞散蝶群表现升腾意象的代表图。",
+      "content_hash": "0c4f9bfa0331e3ed0e8f9a73647e8679db024a4bb8ff9951aa295c0a744c860e",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "文化主题"
+      ]
+    },
+    {
+      "id": "Aix0060",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "青色思绪线条",
+      "description": "思绪具象为发光的线团：深色人群背景前，一团青色乱线勾勒出头部轮廓，孤独又躁动的数字时代画像。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "线稿",
+        "暗调",
+        "霓虹",
+        "孤独",
+        "发光线团",
+        "荧光青"
+      ],
+      "aliases": [
+        "青色发光线团",
+        "暗调光轨插画",
+        "cyan glowing scribbles"
+      ],
+      "thumbnail_path": "styles/Aix0060/thumbnail.webp",
+      "thumbnail_alt": "以深色背景与青色发光线条表现思绪具象化的代表图。",
+      "content_hash": "6dcda85ad1a49db39756ea621486cf3ac3d564935621f59195cc36f096993513",
+      "suitable_for": [
+        "概念视觉",
+        "封面",
+        "情绪插画"
+      ]
+    },
+    {
+      "id": "Aix0061",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "蓝白飞鸟升空",
+      "description": "思绪化鸟的静谧释放：天蓝底色中，仰头的人上身渐渐消散为白色飞鸟与流线，轻盈而向上的解离感。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "矢量",
+        "冷色调",
+        "明亮",
+        "留白",
+        "蓝白配色",
+        "解离升腾"
+      ],
+      "aliases": [
+        "蓝白流线解离",
+        "轻盈升腾插画",
+        "sky blue dissolve"
+      ],
+      "thumbnail_path": "styles/Aix0061/thumbnail.webp",
+      "thumbnail_alt": "以天蓝底色与白色飞鸟流线表现升空解离感的代表图。",
+      "content_hash": "05d50418c6400ded54672958314eac57f109f4fcf6ec768ea2d81901ffd1cfa1",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0062",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "芥末黄面具喷涌",
+      "description": "头部的喷涌生长：芥末黄底色前，黑色制服侧影的头顶像树冠一样涌出灰白人脸，垂直向上的张力带着压抑的爆发。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "矢量",
+        "扁平",
+        "高对比",
+        "硬边",
+        "芥末黄",
+        "向上喷涌"
+      ],
+      "aliases": [
+        "芥末黄硬边插画",
+        "黄黑爆发图形",
+        "mustard burst graphic"
+      ],
+      "thumbnail_path": "styles/Aix0062/thumbnail.webp",
+      "thumbnail_alt": "以芥末黄底色与头顶喷涌的面具群表现爆发张力的代表图。",
+      "content_hash": "1e1cca576d4f11267001101562ba4bcee0316f897a7ca797175c3883a417a716",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "海报"
+      ]
+    },
+    {
+      "id": "Aix0063",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑红丝网之眼",
+      "description": "黑底上的红与白：一块红色矩形中一只眼睛淌下白色长泪，丝网印刷的粗糙颗粒把恐惧浓缩到极简。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "丝网印刷",
+        "黑白红",
+        "极简",
+        "颗粒",
+        "几何切割"
+      ],
+      "aliases": [
+        "黑红极简丝网",
+        "三色版画海报",
+        "red black screenprint"
+      ],
+      "thumbnail_path": "styles/Aix0063/thumbnail.webp",
+      "thumbnail_alt": "以黑红白三色与丝网颗粒表现极简恐惧感的代表图。",
+      "content_hash": "aa7ec49faef60887a422ce44b619d4007a6b22105066b638bc79e571071d090d",
+      "suitable_for": [
+        "概念海报",
+        "封面",
+        "音像视觉"
+      ]
+    },
+    {
+      "id": "Aix0064",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "紫蓝阶梯巨眼",
+      "description": "无限阶梯上的巨眼：淡黄天光下，蓝紫色的楼梯结构层层上升，侧壁睁开亮蓝色的眼睛，眩晕感如迷宫梦境。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "几何",
+        "透视",
+        "梦幻",
+        "超现实",
+        "蓝紫淡黄",
+        "无限迷宫"
+      ],
+      "aliases": [
+        "几何迷宫梦境",
+        "蓝紫透视超现实",
+        "violet geometric labyrinth"
+      ],
+      "thumbnail_path": "styles/Aix0064/thumbnail.webp",
+      "thumbnail_alt": "以蓝紫几何阶梯与亮蓝眼睛表现迷宫梦境感的代表图。",
+      "content_hash": "033d4faa361f0a64c1e52ab4bc3e20ce2a9fde24e3cc128f8120cc4558d8c798",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "品牌视觉"
+      ]
+    },
+    {
+      "id": "Aix0065",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "灰绿几何之门",
+      "description": "无首之人的静默坐姿：灰绿天空下，深色制服的身影坐在门框状结构上，颈部是一团空洞的黑，安静而虚无。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "扁平",
+        "几何",
+        "低饱和",
+        "克制",
+        "灰绿冷粉",
+        "虚无静默"
+      ],
+      "aliases": [
+        "灰绿极简框架",
+        "冷淡几何静默风",
+        "muted geometric void"
+      ],
+      "thumbnail_path": "styles/Aix0065/thumbnail.webp",
+      "thumbnail_alt": "以灰绿天空与门框结构衬托无首静默身影的代表图。",
+      "content_hash": "899a6cb38fdf6feff896229a0dc8379e7412a31a56315b14c28dd48f931bb4a3",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "情绪视觉"
+      ]
+    },
+    {
+      "id": "Aix0066",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "深蓝星云环绕",
+      "description": "双手围绕的星云头部：深靛蓝底上，发光的双手托着一团星空般的头部，光点与掌心的辉光让神秘带着温度。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "暗调",
+        "冷色调",
+        "梦幻",
+        "柔光",
+        "深蓝荧光",
+        "星尘辉光"
+      ],
+      "aliases": [
+        "深蓝星尘辉光",
+        "荧光环绕梦幻风",
+        "indigo nebula glow"
+      ],
+      "thumbnail_path": "styles/Aix0066/thumbnail.webp",
+      "thumbnail_alt": "以深靛蓝底与自发光星云头部表现梦幻神秘感的代表图。",
+      "content_hash": "2ecdab554833ade5822396da2a213031c8d895f98d5780a82c9004f6ee1a76fd",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0067",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "青绿红调噤声",
+      "description": "噤声的手势与红块遮面：青绿背景里，黑衣人的脸被一块红色矩形封住，手指抵唇，噪点颗粒像旧海报般不安。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "海报",
+        "复古",
+        "高对比",
+        "颗粒",
+        "青绿鲜红",
+        "几何遮挡"
+      ],
+      "aliases": [
+        "青绿红复古海报",
+        "噪点遮挡印刷风",
+        "teal red vintage poster"
+      ],
+      "thumbnail_path": "styles/Aix0067/thumbnail.webp",
+      "thumbnail_alt": "以青绿背景与红色遮面块表现噤声神秘感的代表图。",
+      "content_hash": "dc7429b141a3b3427c2a551c6c58023cc61ccf63a37a6f08106ffeb762511ca7",
+      "suitable_for": [
+        "概念海报",
+        "封面",
+        "神秘题材"
+      ]
+    },
+    {
+      "id": "Aix0068",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑红核心崩裂",
+      "description": "黑洞与心脏的崩裂时刻：墨黑人形被猩红的光环穿过，胸口的红光与翻涌的白色烟雾宣告毁灭般的炽烈。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "水墨",
+        "黑白红",
+        "高对比",
+        "暗调",
+        "喷溅肌理",
+        "核心爆发"
+      ],
+      "aliases": [
+        "黑红喷溅水墨",
+        "高能爆发插画",
+        "crimson ink burst"
+      ],
+      "thumbnail_path": "styles/Aix0068/thumbnail.webp",
+      "thumbnail_alt": "以墨黑、猩红与乳白喷溅表现核心崩裂感的代表图。",
+      "content_hash": "4151fa6337088c55919be45297d5e48ddd67ff97d1003729d24b8e1e3e2aa725",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "音像视觉"
+      ]
+    },
+    {
+      "id": "Aix0069",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "灰白无面手眼",
+      "description": "手与眼的超现实触碰：浅灰背景前，黑色剪影被几只白色的手轻轻遮捧，手背睁着眼睛，荒诞而克制。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "超现实",
+        "低饱和",
+        "克制",
+        "留白",
+        "灰白青调",
+        "荒诞诗意"
+      ],
+      "aliases": [
+        "灰白克制超现实",
+        "清冷概念插画",
+        "muted surreal contrast"
+      ],
+      "thumbnail_path": "styles/Aix0069/thumbnail.webp",
+      "thumbnail_alt": "以浅灰背景与覆眼白手表现超现实克制感的代表图。",
+      "content_hash": "755e6ef88de665003448c0cc7b60299d8e831d910e4651ef89a9306d001eb26b",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "品牌视觉"
+      ]
+    },
+    {
+      "id": "Aix0070",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "灰紫星空立方",
+      "description": "悬浮立方体构成的思绪分层：灰白侧脸上方，三个装着星空与人脸的立方体静静堆叠，冷峻得像一道谜题。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "几何",
+        "超现实",
+        "冷色调",
+        "低饱和",
+        "悬浮分层",
+        "冷峻星尘"
+      ],
+      "aliases": [
+        "悬浮几何分层",
+        "冷灰紫超现实",
+        "floating geometric layers"
+      ],
+      "thumbnail_path": "styles/Aix0070/thumbnail.webp",
+      "thumbnail_alt": "以灰白背景与悬浮星空立方体表现思绪分层感的代表图。",
+      "content_hash": "29572f8d2dd7fc71e4bf2dfb5ccdc15d9d6da5b0949c2e1523ccbce2220501c7",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "神秘题材"
+      ]
+    },
+    {
+      "id": "Aix0071",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "冷蓝折阶孤行",
+      "description": "冷蓝灰的超现实阶梯向上折返，粗颗粒厚涂与枯枝剪影把孤独压缩成一条陡峭的视觉路径。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "冷色调",
+        "颗粒",
+        "孤独",
+        "超现实",
+        "折返引导",
+        "深蓝灰"
+      ],
+      "aliases": [
+        "冷蓝颗粒厚涂",
+        "迷途超现实厚涂",
+        "cold blue textured impasto"
+      ],
+      "thumbnail_path": "styles/Aix0071/thumbnail.webp",
+      "thumbnail_alt": "以冷蓝灰折返阶梯、粗颗粒笔触和孤独垂直路径表现超现实迷途感的代表图。",
+      "content_hash": "f660fd6bc2808cb112c1fc97d6e876993a1941ef06e6fc16f8a57a23217a4923",
+      "suitable_for": [
+        "概念插画",
+        "封面",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0072",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "紫涡藏面",
+      "description": "黑白极简人物被垂直切开，面部藏进紫色漩涡与星点，锐利色块把身份隐匿做成一张冷峻海报。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "矢量",
+        "黑白",
+        "极简",
+        "色块",
+        "紫色锚点",
+        "垂直分割"
+      ],
+      "aliases": [
+        "黑白紫极简海报",
+        "正负形切割风",
+        "monochrome violet poster"
+      ],
+      "thumbnail_path": "styles/Aix0072/thumbnail.webp",
+      "thumbnail_alt": "以黑白垂直分割、局部紫色漩涡和锐利平面色块表现身份隐匿感的代表图。",
+      "content_hash": "1295ae28b4a6772f7839cd098929712fd3ab02732e4bfa4f32490e6c30e21cc7",
+      "suitable_for": [
+        "概念海报",
+        "封面",
+        "品牌视觉"
+      ]
+    },
+    {
+      "id": "Aix0073",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "红柱滴落边界",
+      "description": "米色留白中一根鲜红高柱向下滴落，极简平涂与异常尺度把孤独、危险和世界尽头压成一条竖直符号。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "矢量",
+        "扁平",
+        "极简",
+        "留白",
+        "米红配色",
+        "滴落形变"
+      ],
+      "aliases": [
+        "米红极简海报",
+        "垂直滴落图形",
+        "minimalist red drip"
+      ],
+      "thumbnail_path": "styles/Aix0073/thumbnail.webp",
+      "thumbnail_alt": "以米色留白、鲜红垂直几何体和滴落形变表现极简边界寓言的代表图。",
+      "content_hash": "2c0594cbf8a0c361dab28bc10ab7d7b12ef254dd9b470b34b1f9d1d53ee91ce7",
+      "suitable_for": [
+        "极简海报",
+        "概念插画",
+        "编辑视觉"
+      ]
+    },
+    {
+      "id": "Aix0074",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "蓝米思想树",
+      "description": "米色背景上的人物由蓝色有机枝脉向上生长，圆润线条与双色平涂把思绪、根系和精神空间连成一棵静默的树。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "线稿",
+        "扁平",
+        "禅意",
+        "留白",
+        "蓝米双色",
+        "有机曲线"
+      ],
+      "aliases": [
+        "蓝米有机线描",
+        "禅意双色插画",
+        "blue beige organic line"
+      ],
+      "thumbnail_path": "styles/Aix0074/thumbnail.webp",
+      "thumbnail_alt": "以米色留白、深蓝有机线条和向上生长的中心结构表现禅意精神空间的代表图。",
+      "content_hash": "2e745121a0d6f2a94f99256eee5d98c4ecaebddb6c2932c193e452c60804f666",
+      "suitable_for": [
+        "精神主题",
+        "概念插画",
+        "文化视觉"
+      ]
+    },
+    {
+      "id": "Aix0075",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "酒红蝶化绷带",
+      "description": "酒红暗底上，白色布带和黑蝶从中心人物周围向上散开，柔和厚涂与哥特式象征构成束缚到蜕变的叙事。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "暗调",
+        "哥特",
+        "柔和",
+        "胶片感",
+        "酒红黑白",
+        "升腾飘散"
+      ],
+      "aliases": [
+        "酒红哥特厚涂",
+        "暗黑浪漫蜕变风",
+        "burgundy gothic painting"
+      ],
+      "thumbnail_path": "styles/Aix0075/thumbnail.webp",
+      "thumbnail_alt": "以酒红暗背景、黑白主体和向上散开的布带黑蝶表现哥特式蜕变感的代表图。",
+      "content_hash": "2791320723e95e824bc22fc6fa505f63f8685e62a88305901b23eae3d408fdae",
+      "suitable_for": [
+        "暗黑浪漫",
+        "封面",
+        "叙事插画"
+      ]
+    },
+    {
+      "id": "Aix0076",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "巨手托屋",
+      "description": "灰绿水面上，一只被橙光照亮的巨手托起倾斜房屋，厚涂概念艺术用巨物与微小人物制造童话般的不安。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "暗调",
+        "超现实",
+        "肌理",
+        "冷色调",
+        "尺度反差",
+        "灰绿橙光"
+      ],
+      "aliases": [
+        "灰绿橙光厚涂",
+        "暗黑童话概念画",
+        "colossal scale concept art"
+      ],
+      "thumbnail_path": "styles/Aix0076/thumbnail.webp",
+      "thumbnail_alt": "以灰绿阴郁环境、橙光巨物和微小人类尺度反差表现童话不安感的代表图。",
+      "content_hash": "eda45c427f7ae7b199ba1b6375b7b71bdb320e35ee725cc5678fe6c22a09e1c2",
+      "suitable_for": [
+        "概念艺术",
+        "奇幻封面",
+        "叙事场景"
+      ]
+    },
+    {
+      "id": "Aix0077",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "赤拱无尽廊",
+      "description": "深红与黑色重复拱门层层套叠，极少量白色灯光引导一个微小身影穿过几何迷宫，压迫感来自重复而非细节。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "矢量",
+        "几何",
+        "透视",
+        "高对比",
+        "深红纯黑",
+        "无尽重复"
+      ],
+      "aliases": [
+        "深红几何迷宫",
+        "赤黑透视长廊",
+        "crimson endless perspective"
+      ],
+      "thumbnail_path": "styles/Aix0077/thumbnail.webp",
+      "thumbnail_alt": "以深红黑色重复拱形结构和微小灯光人物表现无尽几何廊道的代表图。",
+      "content_hash": "310217ee20ce44ded175a45a109f1b96a60f4cd733ab1d78174c30f28586a241",
+      "suitable_for": [
+        "建筑概念",
+        "海报",
+        "悬疑场景"
+      ]
+    },
+    {
+      "id": "Aix0078",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "墨线三面",
+      "description": "米色纸面上用粗黑墨线勾出散开的枝发和衣袍，三块红白几何面具成为平整色块，粗粝东方水墨与波普符号相撞。",
+      "category": "graphic",
+      "tags": [
+        "水墨",
+        "国风",
+        "海报",
+        "黑白红",
+        "纸纹",
+        "东方波普",
+        "枯湿墨线"
+      ],
+      "aliases": [
+        "水墨波普海报",
+        "红白墨线国风",
+        "eastern ink pop graphic"
+      ],
+      "thumbnail_path": "styles/Aix0078/thumbnail.webp",
+      "thumbnail_alt": "以米色纸面、粗黑水墨线和红白几何色块表现东方写意与波普冲突的代表图。",
+      "content_hash": "a97fb3891c831ff67ad8a8059ccc3a35fab0c40ff4e25b48f1999c93b93fd659",
+      "suitable_for": [
+        "文化海报",
+        "概念肖像",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0079",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "彩瀑桥上",
+      "description": "桥上小小骑行者穿过高饱和的垂直色彩流，明显厚涂笔触把红黄绿的光幕画成一场宏大的抽象自然奇观。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "撞色",
+        "剪影",
+        "肌理",
+        "高对比",
+        "垂直色流",
+        "红黄绿"
+      ],
+      "aliases": [
+        "垂直色流厚涂",
+        "绚丽光幕剪影",
+        "vertical color cascade"
+      ],
+      "thumbnail_path": "styles/Aix0079/thumbnail.webp",
+      "thumbnail_alt": "以高饱和垂直色彩流、深色桥面剪影和明显厚涂笔触表现人与奇观关系的代表图。",
+      "content_hash": "400773ac27f7d6a9fb34ab69239151926f33b02ebfbbd55889601dcd563df091",
+      "suitable_for": [
+        "音乐视觉",
+        "奇幻海报",
+        "概念封面"
+      ]
+    },
+    {
+      "id": "Aix0080",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "暗室希望光",
+      "description": "深灰暗室里一束金色光柱从高处落下，粗糙墙面和光中浮现的开放景象，把希望做成象征主义海报的唯一叙事。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "暗调",
+        "高对比",
+        "硬光",
+        "电影感",
+        "金色光柱",
+        "象征主义"
+      ],
+      "aliases": [
+        "金色光柱海报",
+        "暗室象征主义",
+        "golden light beam poster"
+      ],
+      "thumbnail_path": "styles/Aix0080/thumbnail.webp",
+      "thumbnail_alt": "以极暗空间、单一金色光柱和光中开放意象表现象征主义希望海报的代表图。",
+      "content_hash": "f6a54e113eacd535ab24db6e36dd38852d1d69996abf80100313421111aa9122",
+      "suitable_for": [
+        "公益概念海报",
+        "叙事插画",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0081",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "冷蓝阴影巨物",
+      "description": "冷蓝灰动画式场景中，微小人物面对被灯光实体化的巨大阴影，清晰线稿与少量红色焦点制造心理恐惧。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "赛璐璐",
+        "线稿",
+        "冷色调",
+        "硬边",
+        "红点聚焦",
+        "压迫感"
+      ],
+      "aliases": [
+        "阴影巨物",
+        "冷蓝赛璐璐",
+        "cold blue shadow",
+        "looming shadow cel"
+      ],
+      "thumbnail_path": "styles/Aix0081/thumbnail.webp",
+      "thumbnail_alt": "以冷蓝灰赛璐璐画法、微小人物与实体化巨大阴影表现心理压迫感的代表图。",
+      "content_hash": "231c2839c083f55c03ce0fdb482003095be8c13b4e47a8ff80571a6a23cff201",
+      "suitable_for": [
+        "动画分镜",
+        "心理概念",
+        "恐怖海报"
+      ]
+    },
+    {
+      "id": "Aix0082",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "荒原心火",
+      "description": "深蓝黑荒原里，一个孤独身影走向远方橙红发光体，粗犷厚涂、裂纹地面和单一暖光构成末世般的神秘朝圣。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "暗调",
+        "冷色调",
+        "孤独",
+        "肌理",
+        "冷暖对撞",
+        "末世微光"
+      ],
+      "aliases": [
+        "荒原微光",
+        "末世冷暖厚涂",
+        "wasteland ember",
+        "lone ember painting"
+      ],
+      "thumbnail_path": "styles/Aix0082/thumbnail.webp",
+      "thumbnail_alt": "以深蓝荒原、中心橙红光源和粗犷厚涂笔触表现末世孤独感的代表图。",
+      "content_hash": "5e00ec093c46e9485e15cace879863547abf087e2be745b194586962a85bb8a4",
+      "suitable_for": [
+        "概念艺术",
+        "科幻封面",
+        "叙事场景"
+      ]
+    },
+    {
+      "id": "Aix0083",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "红蓝全息巨像",
+      "description": "红蓝交错的废墟场景中，半透明全息巨像高耸于低矮残骸之上，精细环境与自发光数字材质形成反乌托邦奇观。",
+      "category": "3d",
+      "tags": [
+        "3D",
+        "撞色",
+        "高对比",
+        "暗调",
+        "电影感",
+        "全息投影",
+        "自发光"
+      ],
+      "aliases": [
+        "红蓝全息",
+        "全息巨物渲染",
+        "holographic colossus",
+        "red blue hologram 3d"
+      ],
+      "thumbnail_path": "styles/Aix0083/thumbnail.webp",
+      "thumbnail_alt": "以红蓝高饱和光源、半透明巨大投影与粗粝废墟环境表现反乌托邦科幻感的代表图。",
+      "content_hash": "2af16a72cd55252b9bd4e025ab607ec734b5c60194f6708472eab0ecaad64831",
+      "suitable_for": [
+        "科幻概念",
+        "游戏场景",
+        "电影海报"
+      ]
+    },
+    {
+      "id": "Aix0084",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "青绿旧科幻",
+      "description": "青绿色统一色调的复古未来室内，旧式设备和窗外城市被清晰线稿框进画中画，冷静、疏离又带一点怀旧。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "线稿",
+        "复古",
+        "冷色调",
+        "克制",
+        "复古未来",
+        "画中画"
+      ],
+      "aliases": [
+        "青绿复古未来",
+        "冷青动画背景",
+        "teal retro future",
+        "retro scifi cel"
+      ],
+      "thumbnail_path": "styles/Aix0084/thumbnail.webp",
+      "thumbnail_alt": "以青绿统一色调、旧科技设备和窗框画中画表现复古未来主义的代表图。",
+      "content_hash": "bce1de75db1ddc0e7afe9aadd7e7d455b8eb515bd4a2c3c10e04d15569a84360",
+      "suitable_for": [
+        "科幻分镜",
+        "封面",
+        "概念室内"
+      ]
+    },
+    {
+      "id": "Aix0085",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "冷灰叠面",
+      "description": "低饱和冷灰肖像中，多层面孔彼此叠压并轻微扭曲，细腻线条和柔和漫射光把身份异化处理得克制而不喧闹。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "低饱和",
+        "冷色调",
+        "柔光",
+        "超现实",
+        "叠层重影",
+        "疏离感"
+      ],
+      "aliases": [
+        "冷灰叠影",
+        "低饱和重影插画",
+        "layered cold grey",
+        "surreal echo illustration"
+      ],
+      "thumbnail_path": "styles/Aix0085/thumbnail.webp",
+      "thumbnail_alt": "以低饱和冷灰、重复叠层轮廓和柔和漫射光表现身份异化的代表图。",
+      "content_hash": "ad5f73c15c5b6ffcdb7bb0f65647ebbae0c2b0aa2bd984c9c7caca401c10e2f2",
+      "suitable_for": [
+        "概念肖像",
+        "心理主题",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0086",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "橙黑眼流",
+      "description": "橙红底色上，一条黑色流体穿过几何台阶并嵌入重复白眼，纯平色块把凝视与压迫转成大胆的超现实图形。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "扁平",
+        "高对比",
+        "撞色",
+        "硬边",
+        "橙黑流体",
+        "平面超现实"
+      ],
+      "aliases": [
+        "橙黑流体海报",
+        "黑橙超现实图形",
+        "orange black flow",
+        "bold flat surreal"
+      ],
+      "thumbnail_path": "styles/Aix0086/thumbnail.webp",
+      "thumbnail_alt": "以橙红大底、黑色S形流体和重复白色圆眼表现高对比超现实图形的代表图。",
+      "content_hash": "06cbf40faf5a0058d5eeaab35075c19445b0ef047644e8d069f68823b86ba21f",
+      "suitable_for": [
+        "概念海报",
+        "封面",
+        "品牌实验视觉"
+      ]
+    },
+    {
+      "id": "Aix0087",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "赤壁万眼",
+      "description": "鲜红有机纹理铺满画面，密集蓝灰眼睛形成被凝视的墙，中央的深色剪影成为唯一安静锚点。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "高对比",
+        "剪影",
+        "肌理",
+        "超现实",
+        "密集纹样",
+        "赤红底色"
+      ],
+      "aliases": [
+        "赤红密集纹样",
+        "红黑剪影海报",
+        "crimson pattern wall",
+        "dense gaze graphic"
+      ],
+      "thumbnail_path": "styles/Aix0087/thumbnail.webp",
+      "thumbnail_alt": "以鲜红满版有机纹理、重复蓝灰眼睛和中央暗色剪影表现密集凝视感的代表图。",
+      "content_hash": "8785169833b6664a0bfe512825c717f35a5ff636adbbaaf944e9530ec79da551",
+      "suitable_for": [
+        "心理海报",
+        "暗黑封面",
+        "概念插画"
+      ]
+    },
+    {
+      "id": "Aix0088",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "灰蓝流线解构",
+      "description": "灰与淡蓝的双色分区中，侧面人物被流畅线条拆解为烟、水和眼形，轻盈的解构感取代了厚重异化。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "线稿",
+        "冷色调",
+        "极简",
+        "柔和",
+        "双色分区",
+        "流线解构"
+      ],
+      "aliases": [
+        "灰蓝流线",
+        "双色解构图形",
+        "flowing deconstruction",
+        "duotone line flow"
+      ],
+      "thumbnail_path": "styles/Aix0088/thumbnail.webp",
+      "thumbnail_alt": "以灰蓝双色分割、流畅抽象线条和侧面轮廓解构表现轻盈心理空间的代表图。",
+      "content_hash": "b57a18b94169b06702be0b0803297f0af6d0802dd966890d2c97a697aa15613e",
+      "suitable_for": [
+        "概念肖像",
+        "编辑插画",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0089",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "蓝黑光影格",
+      "description": "蓝黑光影实验被收进网格小格：剪影、逆光和发光纹理彼此并置，像一组冷静的神秘视觉样本。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "单色",
+        "冷色调",
+        "剪影",
+        "逆光",
+        "网格分格",
+        "光影实验"
+      ],
+      "aliases": [
+        "蓝黑网格光影",
+        "冷调光影样本",
+        "blue shadow grid",
+        "monochrome light grid"
+      ],
+      "thumbnail_path": "styles/Aix0089/thumbnail.webp",
+      "thumbnail_alt": "以蓝黑冷色、网格分镜和极端剪影光效表现神秘光影实验的代表图。",
+      "content_hash": "7ab9e0dfca232a1e93aed52922d271c938c9d052c4188f98f8541ce9588eec9b",
+      "suitable_for": [
+        "视觉研究",
+        "封面",
+        "概念板"
+      ]
+    },
+    {
+      "id": "Aix0090",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑场冷几何",
+      "description": "纯黑空间里，冷蓝灰几何体被一束精准聚光切出轮廓，像高科技博物馆的静物研究，克制而神秘。",
+      "category": "3d",
+      "tags": [
+        "3D",
+        "几何",
+        "极简",
+        "暗调",
+        "留白",
+        "精准聚光",
+        "冷峻展陈"
+      ],
+      "aliases": [
+        "黑场几何",
+        "黑色极简展陈",
+        "cold geometry spotlight",
+        "dark minimal 3d"
+      ],
+      "thumbnail_path": "styles/Aix0090/thumbnail.webp",
+      "thumbnail_alt": "以纯黑背景、冷蓝灰几何体和单一精准聚光表现极简展陈感的代表图。",
+      "content_hash": "8964d66bf493dc62340a56e911f13469effecd580da17807273490ca9dc0f8b7",
+      "suitable_for": [
+        "品牌概念",
+        "科技封面",
+        "展览视觉"
+      ]
+    },
+    {
+      "id": "Aix0091",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "光爆无面",
+      "description": "深色剪影的面部被彩色光束从内部爆开，锐利平面与过曝色谱把思想释放压缩成一个极简而有力的符号。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "剪影",
+        "高对比",
+        "极简",
+        "暗调",
+        "光谱爆发",
+        "能量束"
+      ],
+      "aliases": [
+        "光谱剪影爆发",
+        "彩光极简剪影",
+        "spectrum burst silhouette",
+        "prism light graphic"
+      ],
+      "thumbnail_path": "styles/Aix0091/thumbnail.webp",
+      "thumbnail_alt": "以深色剪影、面部彩色光爆和极简背景表现能量释放概念的代表图。",
+      "content_hash": "7c32c68fe78b856d4d3d9252244207250f3a7bafb6baa4e4c6b00d4c4510e68e",
+      "suitable_for": [
+        "概念海报",
+        "封面",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0092",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "深蓝巨手",
+      "description": "深蓝单色空间中，流畅的巨大半透明手与小型人物和白色工具互动，圆润曲线和高光材质带来寓言式科技感。",
+      "category": "3d",
+      "tags": [
+        "3D",
+        "单色",
+        "冷色调",
+        "超现实",
+        "极简",
+        "半透明材质",
+        "尺度反差"
+      ],
+      "aliases": [
+        "蓝调尺度寓言",
+        "深蓝半透明三维",
+        "deep blue translucent 3d",
+        "monochrome scale fable"
+      ],
+      "thumbnail_path": "styles/Aix0092/thumbnail.webp",
+      "thumbnail_alt": "以深蓝单色环境、半透明巨手、白色工具和小人尺度反差表现科技寓言感的代表图。",
+      "content_hash": "9059326c133c57bedd6792036a12851c5ad24b05169e9bad9f540c0f7830ecf9",
+      "suitable_for": [
+        "科技概念",
+        "品牌视觉",
+        "游戏封面"
+      ]
+    },
+    {
+      "id": "Aix0093",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "彩烟思绪",
+      "description": "暗色背景里，人物头顶的彩色烟雾向上流动成梦境，细腻厚涂把蓝黄橙紫混合成有体积的想象力。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "暗调",
+        "梦幻",
+        "超现实",
+        "撞色",
+        "彩色气雾",
+        "流动体积"
+      ],
+      "aliases": [
+        "暗底彩雾厚涂",
+        "梦境彩流绘画",
+        "colored mist painting",
+        "luminous vapor art"
+      ],
+      "thumbnail_path": "styles/Aix0093/thumbnail.webp",
+      "thumbnail_alt": "以暗色背景、人物上方流动彩烟和细腻厚涂体积感表现思绪具象化的代表图。",
+      "content_hash": "1d2beca4bfa6bf96512adcafa33c261f21b66598cdf8df6f9e3aa30c5ee1ef4b",
+      "suitable_for": [
+        "概念封面",
+        "音乐视觉",
+        "梦境插画"
+      ]
+    },
+    {
+      "id": "Aix0094",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "冷蓝剪影留白",
+      "description": "冷蓝渐变背景上，一个优雅的深色侧影被大量留白托住，边缘锐利、人物极简，像高端杂志的神秘封面。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "剪影",
+        "留白",
+        "极简",
+        "冷色调",
+        "冷蓝渐变",
+        "优雅轮廓"
+      ],
+      "aliases": [
+        "极简冷蓝侧影",
+        "留白剪影海报",
+        "minimal blue silhouette",
+        "editorial negative space"
+      ],
+      "thumbnail_path": "styles/Aix0094/thumbnail.webp",
+      "thumbnail_alt": "以冷蓝渐变、大面积留白和锐利深色侧影表现高端极简版式的代表图。",
+      "content_hash": "fb11215928dcabcc048ceaaa7e4c70e337ffa7b2be9d07f6bf9271671de87e59",
+      "suitable_for": [
+        "杂志封面",
+        "品牌视觉",
+        "极简海报"
+      ]
+    },
+    {
+      "id": "Aix0095",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "星尘祈手",
+      "description": "黑色空间里一只由星尘构成的手向上伸出，强烈顶光穿过指缝，粒子、光束和手势共同制造神圣连接感。",
+      "category": "3d",
+      "tags": [
+        "3D",
+        "暗调",
+        "逆光",
+        "高对比",
+        "颗粒",
+        "发光粒子",
+        "体积光柱"
+      ],
+      "aliases": [
+        "粒子光束三维",
+        "黑底微光粒子",
+        "stardust particle 3d",
+        "divine light beam"
+      ],
+      "thumbnail_path": "styles/Aix0095/thumbnail.webp",
+      "thumbnail_alt": "以黑色背景、星尘化手部和穿过指缝的强光表现神圣宇宙连接感的代表图。",
+      "content_hash": "e77dedf245bfedf8ac379449616143bee25f3068f4c3b6b1f9388b59cc0cca4f",
+      "suitable_for": [
+        "科幻封面",
+        "精神主题",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0096",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "彩虹放射虫洞",
+      "description": "黑色中心向外喷射彩虹色碎片和光流，一个微小人物站在原点，狂野厚涂把穿越时空变成放射式奇观。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "撞色",
+        "高对比",
+        "透视",
+        "暗调",
+        "彩虹放射",
+        "能量爆发"
+      ],
+      "aliases": [
+        "彩光放射厚涂",
+        "炫彩爆发透视",
+        "rainbow radial burst",
+        "chromatic vortex painting"
+      ],
+      "thumbnail_path": "styles/Aix0096/thumbnail.webp",
+      "thumbnail_alt": "以黑色中心、彩虹放射光流和微小人物尺度对比表现穿越奇观的代表图。",
+      "content_hash": "82a7d9285c0f58a742b1aadd7f0ebe5f1d2235c2777b8c5fd4a2bf7979b5b1ca",
+      "suitable_for": [
+        "科幻海报",
+        "音乐视觉",
+        "概念封面"
+      ]
+    },
+    {
+      "id": "Aix0097",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "光轨虚面",
+      "description": "暗色人物被红蓝白长曝光光轨包围，面部隐在设备和运动模糊中，速度、数据与虚拟现实融成一张动态肖像。",
+      "category": "graphic",
+      "tags": [
+        "高对比",
+        "暗调",
+        "撞色",
+        "霓虹",
+        "电影感",
+        "长曝光光轨",
+        "动态模糊"
+      ],
+      "aliases": [
+        "长曝光光轨风",
+        "红蓝动感拖影",
+        "motion light trails",
+        "long exposure graphic"
+      ],
+      "thumbnail_path": "styles/Aix0097/thumbnail.webp",
+      "thumbnail_alt": "以深暗背景、红蓝白动态光轨和被遮挡的人物轮廓表现虚拟速度感的代表图。",
+      "content_hash": "d2894d1a82fbfddeb4aff2d872424a817417807bc07a8c99771c2cfbfa68532e",
+      "suitable_for": [
+        "音乐视觉",
+        "科技封面",
+        "动作海报"
+      ]
+    },
+    {
+      "id": "Aix0098",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "蓝紫数字消融",
+      "description": "屏幕前的人物边缘被蓝紫轮廓光和粒子逐渐溶解，暗室、电脑白光与数字消融共同讲述进入虚拟世界的瞬间。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "暗调",
+        "冷色调",
+        "颗粒",
+        "超现实",
+        "边缘消融",
+        "蓝紫轮廓光"
+      ],
+      "aliases": [
+        "蓝紫粒子消融",
+        "冷光边缘消散",
+        "digital dissolve art",
+        "blue violet particle edge"
+      ],
+      "thumbnail_path": "styles/Aix0098/thumbnail.webp",
+      "thumbnail_alt": "以暗室屏幕光、蓝紫轮廓光和粒子化边缘表现人物进入数字世界的代表图。",
+      "content_hash": "6282284dffba6e3d59324603d498dc9d91fac60712b4065a4bd3c7978b9b1009",
+      "suitable_for": [
+        "科技封面",
+        "音乐视觉",
+        "概念分镜"
+      ]
+    },
+    {
+      "id": "Aix0099",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "白立方匿名",
+      "description": "低饱和灰背景中，黑色高领人物的头部被纯白立方体替代，柔和冷光与精确几何阴影把匿名感做成冷峻雕塑。",
+      "category": "3d",
+      "tags": [
+        "3D",
+        "几何",
+        "低饱和",
+        "极简",
+        "冷色调",
+        "冷峻雕塑",
+        "几何置换"
+      ],
+      "aliases": [
+        "冷峻几何雕塑",
+        "黑白极简三维",
+        "minimal cold sculpture",
+        "geometric monolith 3d"
+      ],
+      "thumbnail_path": "styles/Aix0099/thumbnail.webp",
+      "thumbnail_alt": "以低饱和灰背景、黑色衣物、白色立方体头部和柔和冷光表现匿名雕塑感的代表图。",
+      "content_hash": "f3906521b5f01cbaf3c0d538d38b90bd1d98e5c4469c936ecac12e8f583bcff2",
+      "suitable_for": [
+        "概念肖像",
+        "品牌概念",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0100",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "雾蓝双影",
+      "description": "雾蓝青绿色空间里，人物与墙上巨大模糊影子保持距离，柔和喷枪和水彩般渐层把孤独画成安静的灵魂回声。",
+      "category": "painting",
+      "tags": [
+        "水彩",
+        "低饱和",
+        "冷色调",
+        "柔和",
+        "孤独",
+        "雾化双影",
+        "柔焦渐层"
+      ],
+      "aliases": [
+        "雾蓝柔焦双影",
+        "冷青雾感晕染",
+        "misty double shadow",
+        "foggy teal watercolor"
+      ],
+      "thumbnail_path": "styles/Aix0100/thumbnail.webp",
+      "thumbnail_alt": "以雾蓝青绿色、柔焦人物和巨大模糊影子表现内省孤独感的代表图。",
+      "content_hash": "525cc3d765458a050d43ef196016574fabbd24fe5312fd90ddc10e60fb75b603",
+      "suitable_for": [
+        "情绪插画",
+        "音乐封面",
+        "叙事概念"
+      ]
+    },
+    {
+      "id": "Aix0101",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "电蓝双影门",
+      "description": "电光蓝背景中，一白一深蓝的两个身影背对背站在发光门框前，平滑几何与长投影把二元关系做得极简而庄严。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "几何",
+        "极简",
+        "高对比",
+        "冷色调",
+        "电光蓝",
+        "对称秩序"
+      ],
+      "aliases": [
+        "电蓝极简几何",
+        "电光蓝对称海报",
+        "electric blue minimal",
+        "cobalt symmetry graphic"
+      ],
+      "thumbnail_path": "styles/Aix0101/thumbnail.webp",
+      "thumbnail_alt": "以电光蓝单色背景、黑白双人物和发光矩形门框表现二元对立感的代表图。",
+      "content_hash": "68c15f5bd621e71f490372294e9fcc59f011f5faa64471ca04e6b50caba6e8c0",
+      "suitable_for": [
+        "概念海报",
+        "品牌视觉",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0102",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "故障饮影",
+      "description": "淡蓝背景上的人物剪影被像素错位和通道分离切碎，数字故障边缘把普通饮料瞬间变成冷静而不安的科技肖像。",
+      "category": "graphic",
+      "tags": [
+        "故障艺术",
+        "像素",
+        "剪影",
+        "冷色调",
+        "高对比",
+        "通道分离",
+        "水平切片"
+      ],
+      "aliases": [
+        "蓝白故障剪影",
+        "冷调像素错位",
+        "glitch silhouette",
+        "chromatic slice art"
+      ],
+      "thumbnail_path": "styles/Aix0102/thumbnail.webp",
+      "thumbnail_alt": "以冷蓝白背景、黑色剪影和像素错位边缘表现数字故障不安感的代表图。",
+      "content_hash": "f42c731c87efdb87b0933b18480df72f8da2b88e7211b5025ff720eaefd36c96",
+      "suitable_for": [
+        "科技封面",
+        "实验海报",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0103",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "星空背窗",
+      "description": "巨大人物背影的发丝化作星空，背部开出一扇小窗容纳另一个世界，蓝橙互补的平滑海报风把内在空间说得安静而宏大。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "矢量",
+        "海报",
+        "撞色",
+        "超现实",
+        "蓝橙互补",
+        "画中画"
+      ],
+      "aliases": [
+        "蓝橙画中画",
+        "内在框景插画",
+        "blue orange inset",
+        "surreal portal poster"
+      ],
+      "thumbnail_path": "styles/Aix0103/thumbnail.webp",
+      "thumbnail_alt": "以巨大背影、星空发丝、身体内窗口和蓝橙互补色表现内在世界寓言的代表图。",
+      "content_hash": "4b983c6861dd91c949c752017e6cb6cc51f9e0f7731cdc8e43a659aa10fd1f59",
+      "suitable_for": [
+        "概念海报",
+        "心理主题",
+        "封面"
+      ]
+    },
+    {
+      "id": "Aix0104",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "淡紫侧影",
+      "description": "淡紫蓝留白中，一个西装女性侧影以纯黑轮廓站立，极少的唇部亮点和干净边缘让人物气质成为全部叙事。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "剪影",
+        "极简",
+        "留白",
+        "粉彩",
+        "淡紫底调",
+        "单点暖色"
+      ],
+      "aliases": [
+        "淡紫极简剪影",
+        "高冷留白海报",
+        "lavender silhouette",
+        "minimal pastel poster"
+      ],
+      "thumbnail_path": "styles/Aix0104/thumbnail.webp",
+      "thumbnail_alt": "以淡紫留白、锐利黑色侧影和单一微亮色点表现高冷极简人物海报的代表图。",
+      "content_hash": "865ff03399c652a1b63b3fcfb7dfde9682f4c0507210577d273b29933dc93c20",
+      "suitable_for": [
+        "人物海报",
+        "时尚封面",
+        "极简品牌视觉"
+      ]
+    },
+    {
+      "id": "Aix0105",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "赤潮漩涡头",
+      "description": "赤红背景与黄绿色几何纹理卷成漩涡，人物头部被黑色烟团替代，粗线条表现主义把焦虑变成可见的气流。",
+      "category": "painting",
+      "tags": [
+        "手绘",
+        "线稿",
+        "高对比",
+        "撞色",
+        "肌理",
+        "表现主义",
+        "粉笔质感"
+      ],
+      "aliases": [
+        "赤潮漩涡",
+        "赤红表现主义",
+        "red vortex expressionism",
+        "crimson chalk swirl"
+      ],
+      "thumbnail_path": "styles/Aix0105/thumbnail.webp",
+      "thumbnail_alt": "以赤红漩涡纹理、黑烟化头部和粗犷线条表现表现主义焦虑感的代表图。",
+      "content_hash": "0f68498188ac937431dea459af6fc250c8bad1a5b7ac59cb363c573ced93ca73",
+      "suitable_for": [
+        "心理海报",
+        "音乐封面",
+        "表现主义插画"
+      ]
+    },
+    {
+      "id": "Aix0106",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "硬光颓影",
+      "description": "低饱和蓝灰天空与土黄服装下，人物靠墙留下硬朗投影，大面积留白和近似剧照的硬光把颓废感变得克制。",
+      "category": "photographic",
+      "tags": [
+        "摄影",
+        "电影感",
+        "硬光",
+        "低饱和",
+        "留白",
+        "剧照感",
+        "锐利投影"
+      ],
+      "aliases": [
+        "硬光电影剧照",
+        "低饱和硬影摄影",
+        "hard light still",
+        "stark shadow photography"
+      ],
+      "thumbnail_path": "styles/Aix0106/thumbnail.webp",
+      "thumbnail_alt": "以低饱和蓝灰环境、硬光墙面投影和大面积留白表现电影剧照式孤独感的代表图。",
+      "content_hash": "bbfe615cdd2f391cefea8b1437bedf04fab6c3d3cb55a56fc37a85f6392e32da",
+      "suitable_for": [
+        "电影概念图",
+        "编辑摄影",
+        "情绪海报"
+      ]
+    },
+    {
+      "id": "Aix0107",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑白波纹远行",
+      "description": "黑白线条从中心向远方展开成同心波纹，小小剪影站在波谷之间，木刻般密度与留白构成无限迷惘。",
+      "category": "graphic",
+      "tags": [
+        "版画",
+        "线稿",
+        "黑白",
+        "排线",
+        "透视",
+        "同心波纹",
+        "木刻感"
+      ],
+      "aliases": [
+        "黑白木刻波纹",
+        "同心线稿版画",
+        "black white ripples",
+        "woodcut wave lines"
+      ],
+      "thumbnail_path": "styles/Aix0107/thumbnail.webp",
+      "thumbnail_alt": "以纯黑白同心波纹、微小剪影和木刻线条密度表现无限远行感的代表图。",
+      "content_hash": "e4648ea55657db8e1f7abe860d6b7af7b61b4bf8607698672a51b4dce07b963c",
+      "suitable_for": [
+        "版画海报",
+        "文化封面",
+        "概念插画"
+      ]
+    },
+    {
+      "id": "Aix0108",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "青烟黑洞",
+      "description": "灰色空间里，人物头部化为黑洞，青绿色烟雾和流体绕身上升，柔和渲染与地面倒影让异化具有冷静的物理感。",
+      "category": "3d",
+      "tags": [
+        "3D",
+        "超现实",
+        "冷色调",
+        "低饱和",
+        "暗调",
+        "青绿流雾",
+        "冷静异化"
+      ],
+      "aliases": [
+        "青绿流体三维",
+        "灰场青雾渲染",
+        "teal smoke void",
+        "calm surreal 3d"
+      ],
+      "thumbnail_path": "styles/Aix0108/thumbnail.webp",
+      "thumbnail_alt": "以灰色空间、黑洞化头部和青绿色发光流体表现冷静超现实异化的代表图。",
+      "content_hash": "1bcefe5de702e4a4b5347c6c3bccbe6074a47be5ba541a695008d000c0f26bc6",
+      "suitable_for": [
+        "概念肖像",
+        "科幻封面",
+        "情绪视觉"
+      ]
+    },
+    {
+      "id": "Aix0109",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑口凝视",
+      "description": "黑白灰高对比中，蜷缩人物被巨大的嘴形或黑洞弧线包围，无数眼睛和牙齿把焦虑组织成清晰的心理恐怖构图。",
+      "category": "graphic",
+      "tags": [
+        "插画",
+        "线稿",
+        "黑白",
+        "高对比",
+        "哥特",
+        "包围构图",
+        "心理压迫"
+      ],
+      "aliases": [
+        "黑白暗黑包围",
+        "高对比心理线稿",
+        "monochrome dark encirclement",
+        "high contrast dark graphic"
+      ],
+      "thumbnail_path": "styles/Aix0109/thumbnail.webp",
+      "thumbnail_alt": "以黑白灰高对比、巨口弧线和密集眼睛包围微小人物表现心理压迫的代表图。",
+      "content_hash": "a24113e13ce55e46c0a6c485796e6c5052d44840b362ba449a82c022229148d8",
+      "suitable_for": [
+        "暗黑封面",
+        "心理主题",
+        "概念海报"
+      ]
+    },
+    {
+      "id": "Aix0110",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "灰烟失面",
+      "description": "低饱和灰蓝厚涂人物的头部化成蓬松黑烟，手部停在颈侧，明显笔触与柔和戏剧光把忧郁和自我消散凝成肖像。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "低饱和",
+        "暗调",
+        "冷色调",
+        "哥特",
+        "暗黑浪漫",
+        "雾团笔触"
+      ],
+      "aliases": [
+        "暗黑灰蓝厚涂",
+        "忧郁雾感厚涂",
+        "dark painterly mist",
+        "melancholic impasto"
+      ],
+      "thumbnail_path": "styles/Aix0110/thumbnail.webp",
+      "thumbnail_alt": "以低饱和灰蓝、蓬松黑烟头部和明显厚涂笔触表现忧郁异化肖像的代表图。",
+      "content_hash": "864792995fb9165a8c91b17e7834152b4d4b6655964a2b607c3709bbc8d85118",
+      "suitable_for": [
+        "暗黑肖像",
+        "概念封面",
+        "情绪插画"
+      ]
+    },
+    {
+      "id": "Aix0111",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "碎面星爆",
+      "description": "奶油色侧脸以手绘轮廓固定在画面下方，头部向黑色虚空展开，红蓝球体与几何群把内在能量变成宇宙寓言。",
+      "category": "painting",
+      "tags": [
+        "插画",
+        "手绘",
+        "撞色",
+        "几何",
+        "颗粒",
+        "红蓝碎块",
+        "黑色虚空"
+      ],
+      "aliases": [
+        "米黑红蓝超现实",
+        "虚空几何迸散",
+        "shattered cosmic collage",
+        "cream black red blue"
+      ],
+      "thumbnail_path": "styles/Aix0111/thumbnail.webp",
+      "thumbnail_alt": "以奶油侧脸、黑色虚空和红蓝几何群表现内在能量的超现实插画。",
+      "content_hash": "7055367cba1ab994faf2f56d2c087e73b6659bc3ff1c17ed1111d558c478ee2e",
+      "suitable_for": [
+        "概念肖像",
+        "专辑封面",
+        "心理叙事"
+      ]
+    },
+    {
+      "id": "Aix0112",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "蓝魇多首",
+      "description": "白衣人物的头部被深蓝多首烟雾占据，柔和晕染把平静外表和潜伏的多重意识压进一幅冷暗心理肖像。",
+      "category": "painting",
+      "tags": [
+        "水彩",
+        "低饱和",
+        "冷色调",
+        "柔和",
+        "超现实",
+        "深蓝晕染",
+        "雾化分叉"
+      ],
+      "aliases": [
+        "深蓝水彩晕染",
+        "冷暗雾影插画",
+        "deep blue wash surreal",
+        "indigo mist painting"
+      ],
+      "thumbnail_path": "styles/Aix0112/thumbnail.webp",
+      "thumbnail_alt": "以白衣人物、深蓝多首烟雾和柔和冷调表现内心分裂的心理插画。",
+      "content_hash": "3810942e83289720b4f1be73f66bac5bd6493a8522ddda717e4b0b6648e34e3b",
+      "suitable_for": [
+        "心理主题",
+        "书封",
+        "叙事人物"
+      ]
+    },
+    {
+      "id": "Aix0113",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑白回环",
+      "description": "人物双手托起一个黑白无限回环，极简单色几何把理性姿态与无法逃脱的思维循环压成冷峻符号。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "几何",
+        "黑白",
+        "极简",
+        "硬边",
+        "无限回环",
+        "符号化"
+      ],
+      "aliases": [
+        "黑白极简几何",
+        "单色循环符号",
+        "monochrome loop",
+        "minimal black white loop"
+      ],
+      "thumbnail_path": "styles/Aix0113/thumbnail.webp",
+      "thumbnail_alt": "以黑白回环几何、极简留白和托举动作表现思维循环的概念海报。",
+      "content_hash": "818998936fa3d9e39565ca5884ad8f367bfe94d1a7f67e73c5c940721ef6bddd",
+      "suitable_for": [
+        "哲思海报",
+        "编辑插画",
+        "品牌概念"
+      ]
+    },
+    {
+      "id": "Aix0114",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "红月遮面",
+      "description": "捂脸人物沉入深蓝黑暗，发丝烟雾中只留一枚红色弯月般的窥视符号，颗粒暗调制造不可见的恐惧。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "暗调",
+        "颗粒",
+        "冷色调",
+        "高对比",
+        "红弧微光",
+        "压抑氛围"
+      ],
+      "aliases": [
+        "暗蓝红弧厚涂",
+        "黑夜微红焦点",
+        "dark blue red crescent",
+        "grainy dark red focal"
+      ],
+      "thumbnail_path": "styles/Aix0114/thumbnail.webp",
+      "thumbnail_alt": "以深蓝暗室、捂脸姿态和红色弯月焦点表现不可见恐惧的暗黑肖像。",
+      "content_hash": "9ea7234a3d9ce7242e7dfe756f6d7ead6b8cd88d7bda2f8a5d220d11892acae2",
+      "suitable_for": [
+        "悬疑封面",
+        "心理海报",
+        "暗黑叙事"
+      ]
+    },
+    {
+      "id": "Aix0115",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "金绿穿目",
+      "description": "侧脸被金绿黑色流体横向穿过，流动丝带切断静止视线，形成克制而锋利的编辑海报语言。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "硬边",
+        "色块",
+        "高对比",
+        "撞色",
+        "金绿流带",
+        "横向切割"
+      ],
+      "aliases": [
+        "金绿横向流带",
+        "深绿撞色海报",
+        "gold green ribbon graphic",
+        "editorial slash poster"
+      ],
+      "thumbnail_path": "styles/Aix0115/thumbnail.webp",
+      "thumbnail_alt": "以横向金绿流体穿过侧脸、深绿背景和硬边色块表现被切断的视线。",
+      "content_hash": "cd15a9cff0d62f956d7b606313d75a0fbd05c4df305e6a11af32fb3b76925b86",
+      "suitable_for": [
+        "时尚概念",
+        "音乐封面",
+        "品牌视觉"
+      ]
+    },
+    {
+      "id": "Aix0116",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "烟发浮思",
+      "description": "淡蓝背景中的侧脸向上长出黑色烟发，柔和渐变将忧郁思绪扩展成无重力的星云形态。",
+      "category": "painting",
+      "tags": [
+        "插画",
+        "低饱和",
+        "冷色调",
+        "柔和",
+        "留白",
+        "轻盈雾流",
+        "诗意渐变"
+      ],
+      "aliases": [
+        "淡蓝轻雾插画",
+        "清冷升腾渐变",
+        "blue mist reverie",
+        "soft monochrome drift"
+      ],
+      "thumbnail_path": "styles/Aix0116/thumbnail.webp",
+      "thumbnail_alt": "以淡蓝留白、侧脸和向上飘散的黑色烟发表现思绪无边的诗性插画。",
+      "content_hash": "3f2e24d82e4e69496dcf5d3fcdbd2a878e743537f7ff1edace0427e928ee16d3",
+      "suitable_for": [
+        "诗意封面",
+        "心理插画",
+        "冥想视觉"
+      ]
+    },
+    {
+      "id": "Aix0117",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "蓝黄喷思",
+      "description": "深蓝剪影顶部喷出蓝黄能量柱，硬边色块把安静站姿转化为灵感过热的垂直爆发。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "扁平",
+        "硬边",
+        "剪影",
+        "撞色",
+        "蓝黄能量",
+        "垂直喷发"
+      ],
+      "aliases": [
+        "蓝黄硬边爆发",
+        "双色能量海报",
+        "blue yellow burst",
+        "flat energy flare"
+      ],
+      "thumbnail_path": "styles/Aix0117/thumbnail.webp",
+      "thumbnail_alt": "以深蓝剪影、蓝黄垂直能量喷发和硬边平涂表现灵感爆发。",
+      "content_hash": "f3b03b666c1cf8d531f20a31b1f5c889544f6397aba5c92b7916d25f5d962ed6",
+      "suitable_for": [
+        "创意海报",
+        "音乐视觉",
+        "灵感主题"
+      ]
+    },
+    {
+      "id": "Aix0118",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "碎球自解",
+      "description": "双手交叉遮面，黑球与几何碎片替代头部，灰白空间和喷绘颗粒把防御姿态转成自我解体。",
+      "category": "painting",
+      "tags": [
+        "手绘",
+        "几何",
+        "黑白",
+        "颗粒",
+        "超现实",
+        "喷绘肌理",
+        "碎片解构"
+      ],
+      "aliases": [
+        "灰黑喷绘碎裂",
+        "黑白几何解构",
+        "monochrome shatter art",
+        "grainy geometric dissolve"
+      ],
+      "thumbnail_path": "styles/Aix0118/thumbnail.webp",
+      "thumbnail_alt": "以遮面姿态、黑色球体和几何碎片表现自我解构的灰黑概念插画。",
+      "content_hash": "b6b3a6dcb8e01a8aa896e79f3530d362577a66392ca312716d2a156251e38161",
+      "suitable_for": [
+        "心理海报",
+        "概念肖像",
+        "实验封面"
+      ]
+    },
+    {
+      "id": "Aix0119",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "旋涡藏眼",
+      "description": "思考姿态中的头部化为黑白漩涡，隐藏的眼睛从油画纹理中浮现，灰绿环境把凝视深渊变成心理寓言。",
+      "category": "painting",
+      "tags": [
+        "油画",
+        "厚涂",
+        "低饱和",
+        "肌理",
+        "超现实",
+        "黑白旋涡",
+        "干笔擦痕"
+      ],
+      "aliases": [
+        "灰绿油画旋涡",
+        "厚涂黑白涡流",
+        "vortex impasto art",
+        "muted green oil swirl"
+      ],
+      "thumbnail_path": "styles/Aix0119/thumbnail.webp",
+      "thumbnail_alt": "以灰绿背景、黑白漩涡和隐约眼睛表现思考与混乱的心理肖像。",
+      "content_hash": "96e0d1864f2bafa384cb8e0c12a4016fec3238ad4e64a6eab215d6c5e750df0d",
+      "suitable_for": [
+        "哲思肖像",
+        "悬疑封面",
+        "艺术海报"
+      ]
+    },
+    {
+      "id": "Aix0120",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "灰雾离首",
+      "description": "全灰度人物的头部由烟雾和黑球组成并向上脱离，柔和渐变把肉身和虚无压成一幅安静的升腾寓言。",
+      "category": "painting",
+      "tags": [
+        "插画",
+        "黑白",
+        "柔和",
+        "孤独",
+        "极简",
+        "全灰度",
+        "雾化升腾"
+      ],
+      "aliases": [
+        "全灰度雾化升腾",
+        "灰雾极简插画",
+        "grayscale mist ascent",
+        "monochrome soft vapor"
+      ],
+      "thumbnail_path": "styles/Aix0120/thumbnail.webp",
+      "thumbnail_alt": "以全灰度人物、上升烟雾和黑色球体表现实体与虚无分离的诗性插画。",
+      "content_hash": "d66998050522517b403f26884ca781fabd68d4a92fe7ece80db7a6b655dc3d5a",
+      "suitable_for": [
+        "冥想封面",
+        "诗歌视觉",
+        "心理叙事"
+      ]
+    },
+    {
+      "id": "Aix0121",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黄光三角",
+      "description": "黑色剪影人物与两只猫被巨大黄色三角光束笼罩，极简矢量把孤独艺术瞬间变成明亮几何符号。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "极简",
+        "剪影",
+        "高对比",
+        "海报",
+        "黑黄二色",
+        "三角光束"
+      ],
+      "aliases": [
+        "极简黄黑光束",
+        "三角剪影海报",
+        "yellow beam graphic",
+        "minimalist yellow silhouette"
+      ],
+      "thumbnail_path": "styles/Aix0121/thumbnail.webp",
+      "thumbnail_alt": "以黑色剪影、巨大黄色三角光束和极简留白表现孤独中的艺术与希望。",
+      "content_hash": "29c793b63a5b579c26d587e67c5bd6c4d9c9294d9e1546c24824aa911cc3beb7",
+      "suitable_for": [
+        "音乐海报",
+        "公益概念",
+        "极简封面"
+      ]
+    },
+    {
+      "id": "Aix0122",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "风暴接天",
+      "description": "海边静坐人物的头部接入倒置漏斗云，蓝绿海天与白色风暴将宁静姿态和狂暴内心连成超现实竖轴。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "超现实",
+        "冷色调",
+        "柔和",
+        "孤独",
+        "蓝绿青调",
+        "竖轴旋涡"
+      ],
+      "aliases": [
+        "冷调超现实旋涡",
+        "蓝绿静谧风暴",
+        "teal surreal vortex",
+        "vertical storm painting"
+      ],
+      "thumbnail_path": "styles/Aix0122/thumbnail.webp",
+      "thumbnail_alt": "以蓝绿海天、静坐人物和倒置风暴连接表现宁静与内在狂暴。",
+      "content_hash": "0718101c3817f2a118b198f217db36a5f2224d6109c4ce629d7e5c7488737991",
+      "suitable_for": [
+        "奇幻封面",
+        "冥想视觉",
+        "自然寓言"
+      ]
+    },
+    {
+      "id": "Aix0123",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑洞捧持",
+      "description": "人物双手捧住黑色圆洞，头部被黑矩形遮挡，同心圆把拥抱虚无和隐藏身份变成克制的单色海报。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "极简",
+        "单色",
+        "几何",
+        "克制",
+        "灰黑白",
+        "同心圆构图"
+      ],
+      "aliases": [
+        "灰黑白同心圆海报",
+        "单色负形概念",
+        "monochrome concentric poster",
+        "minimalist void graphic"
+      ],
+      "thumbnail_path": "styles/Aix0123/thumbnail.webp",
+      "thumbnail_alt": "以捧持动作、黑色圆洞和同心圆构图表现拥抱虚无的极简概念海报。",
+      "content_hash": "72443980ac91f4a12ff291660522ffa47b68554392ce69f644cfea40cf3544a7",
+      "suitable_for": [
+        "哲思海报",
+        "品牌概念",
+        "封面设计"
+      ]
+    },
+    {
+      "id": "Aix0124",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "巨面切柱",
+      "description": "巨大蓝紫面孔被黑色建筑柱切成碎片，顶部微小人物站在其上，橙色天空与极端尺度制造被观察的压迫。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "硬边",
+        "撞色",
+        "海报",
+        "色块",
+        "蓝紫橙",
+        "垂直切割"
+      ],
+      "aliases": [
+        "蓝紫橙切割海报",
+        "巨物尺度平面",
+        "fragmented monolith graphic",
+        "blue orange sliced poster"
+      ],
+      "thumbnail_path": "styles/Aix0124/thumbnail.webp",
+      "thumbnail_alt": "以蓝紫巨面、黑色垂直切柱和橙色天空表现巨物观察者与微小个体。",
+      "content_hash": "02f93c2bb057da07f2ed3d5ba9b3aa748756606c8c61a3c2abf2759bbd3b4200",
+      "suitable_for": [
+        "概念海报",
+        "奇幻封面",
+        "社会寓言"
+      ]
+    },
+    {
+      "id": "Aix0125",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "水箱思域",
+      "description": "透明水箱取代人物头部，气泡在蓝色空间中缓慢上升，清新的平滑笔触把思想困在一座可见容器里。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "超现实",
+        "冷色调",
+        "低饱和",
+        "柔光",
+        "清透蓝白",
+        "透明几何"
+      ],
+      "aliases": [
+        "清透蓝白超现实",
+        "透明容器插画",
+        "translucent blue surreal",
+        "clean blue concept art"
+      ],
+      "thumbnail_path": "styles/Aix0125/thumbnail.webp",
+      "thumbnail_alt": "以透明水箱头部、气泡和清新蓝色空间表现被困思想的超现实插画。",
+      "content_hash": "0b698313e4819815b4e1a2d8b02a474dc567a072a88cc1d421815aa04c96c0f4",
+      "suitable_for": [
+        "心理插画",
+        "环保概念",
+        "书封"
+      ]
+    },
+    {
+      "id": "Aix0126",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "赤室孤灯",
+      "description": "深红房间里的人伏在桌前创作，暖黄台灯切开压抑暗部，粗犷手绘笔触把专注变成一场深夜自救。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "暗调",
+        "高对比",
+        "手绘",
+        "肌理",
+        "深红暖黄",
+        "表现主义"
+      ],
+      "aliases": [
+        "深红孤灯厚涂",
+        "表现主义暗红光影",
+        "crimson lamp impasto",
+        "dark red expressive painting"
+      ],
+      "thumbnail_path": "styles/Aix0126/thumbnail.webp",
+      "thumbnail_alt": "以深红室内、单盏暖黄台灯和桌前创作姿态表现深夜专注与压抑。",
+      "content_hash": "c67197ecb6313efa2eec5add0039d901ed410cc224c6a0db6497b3fedf5e61ef",
+      "suitable_for": [
+        "创作者主题",
+        "编辑封面",
+        "夜间叙事"
+      ]
+    },
+    {
+      "id": "Aix0127",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "墨升彩涡",
+      "description": "黑色墨滴从人物头顶升向彩色漩涡，蓝绿背景衬托红黄蓝终点，把沉重混乱拉成一条有方向的精神通道。",
+      "category": "graphic",
+      "tags": [
+        "插画",
+        "色块",
+        "硬边",
+        "撞色",
+        "颗粒",
+        "青底彩涡",
+        "垂直通道"
+      ],
+      "aliases": [
+        "黑墨彩涡平面",
+        "冷底三原色旋涡",
+        "ink to vortex graphic",
+        "ascending color spiral"
+      ],
+      "thumbnail_path": "styles/Aix0127/thumbnail.webp",
+      "thumbnail_alt": "以黑色上升墨形、顶部彩色漩涡和蓝绿底色表现混乱通向秩序。",
+      "content_hash": "4c99dedd0c5e7ad32ebc30c6ccf0debead30a3f4e59e518bdc3468f914051aac",
+      "suitable_for": [
+        "转化主题",
+        "音乐视觉",
+        "概念海报"
+      ]
+    },
+    {
+      "id": "Aix0128",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "百面阶梯",
+      "description": "人物站在楼梯中央，漂浮的人脸像社会回声包围四周，蓝黑白漫画线条把孤独个体推入无数凝视。",
+      "category": "illustration",
+      "tags": [
+        "漫画",
+        "线稿",
+        "冷色调",
+        "透视",
+        "孤独",
+        "蓝黑白三色",
+        "重复节奏"
+      ],
+      "aliases": [
+        "蓝黑白漫画线条",
+        "重复意象压迫感",
+        "blue monochrome comic",
+        "repetitive graphic perspective"
+      ],
+      "thumbnail_path": "styles/Aix0128/thumbnail.webp",
+      "thumbnail_alt": "以蓝黑白楼梯、重复漂浮面孔和孤立人物表现社会压力与个体迷失。",
+      "content_hash": "0f8bfd68be2068cbc127f8cf5c9c236d532b5da3e556ab4b5a75c145c2ef5eb7",
+      "suitable_for": [
+        "社会寓言",
+        "心理封面",
+        "漫画概念"
+      ]
+    },
+    {
+      "id": "Aix0129",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑玫绷带",
+      "description": "黑玫瑰丛中的人物以白色绷带包裹头部，蝴蝶在暗色花影间飞出，死亡与治愈以细腻哥特笔触相遇。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "哥特",
+        "暗调",
+        "黑白",
+        "柔光",
+        "丝绒暗面",
+        "暗黑浪漫"
+      ],
+      "aliases": [
+        "哥特黑白厚涂",
+        "暗黑丝绒微光",
+        "gothic monochrome impasto",
+        "dark velvet chiaroscuro"
+      ],
+      "thumbnail_path": "styles/Aix0129/thumbnail.webp",
+      "thumbnail_alt": "以黑玫瑰、白色包扎和蝴蝶飞舞表现受损、治愈与死亡之美。",
+      "content_hash": "920e4725caf4f5b3cadc9723db90deedbd0a113e94afe74e6e4add141c989d5f",
+      "suitable_for": [
+        "暗黑浪漫",
+        "书封",
+        "叙事肖像"
+      ]
+    },
+    {
+      "id": "Aix0130",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "裂天静坐",
+      "description": "盘腿人物头顶被一道裂缝和闪电刺穿天空，米色留白与蓝黑平涂把禅定的稳定和觉醒的暴烈放在同一条轴上。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "极简",
+        "留白",
+        "禅意",
+        "克制",
+        "米底蓝黑",
+        "锐利裂隙"
+      ],
+      "aliases": [
+        "米白极简禅意海报",
+        "蓝黑裂隙矢量",
+        "minimalist rupture vector",
+        "zen beige graphic"
+      ],
+      "thumbnail_path": "styles/Aix0130/thumbnail.webp",
+      "thumbnail_alt": "以盘腿姿态、天空裂缝和米色留白表现静定与突然觉醒的极简海报。",
+      "content_hash": "efca6efdd702fe995d1909841fda4d81b7a113dfae8c50dbde256c37b241b580",
+      "suitable_for": [
+        "冥想海报",
+        "精神主题",
+        "编辑封面"
+      ]
+    },
+    {
+      "id": "Aix0131",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "屏焰头盒",
+      "description": "发光屏幕替代人物头部，后方白黄火焰与红衣形成冷机器和热烈燃烧的赛博寓言，高饱和色块带有波普冲击。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "硬边",
+        "撞色",
+        "赛博朋克",
+        "色块",
+        "波普高饱和",
+        "冷暖对撞"
+      ],
+      "aliases": [
+        "赛博波普高饱和",
+        "红蓝黄撞色图形",
+        "cyber pop graphic",
+        "high chroma pop poster"
+      ],
+      "thumbnail_path": "styles/Aix0131/thumbnail.webp",
+      "thumbnail_alt": "以发光屏幕头部、红蓝高饱和色块和背后火焰表现信息过载与头脑燃烧。",
+      "content_hash": "50bd1e006158b5b362bafb286ee62ef8564874b52260a68d839089d1c8c3050d",
+      "suitable_for": [
+        "科技概念",
+        "专辑封面",
+        "未来寓言"
+      ]
+    },
+    {
+      "id": "Aix0132",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "红蓝困室",
+      "description": "红色房间里的瘫坐人物被蓝色窗光切开，粗犷表现主义笔触让安静室内充满焦虑和躁动。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "撞色",
+        "暗调",
+        "高对比",
+        "肌理",
+        "红蓝挤压",
+        "表现主义"
+      ],
+      "aliases": [
+        "红蓝表现主义厚涂",
+        "压抑红蓝撞色画",
+        "red blue expressionist impasto",
+        "crimson cobalt painterly"
+      ],
+      "thumbnail_path": "styles/Aix0132/thumbnail.webp",
+      "thumbnail_alt": "以红蓝强对比室内、瘫坐姿态和粗犷笔触表现压抑中的焦虑。",
+      "content_hash": "addaef3e7fde4ce973d9dea6e576fc30fac41417ad941f8caa87156d7e9c6030",
+      "suitable_for": [
+        "心理叙事",
+        "电影感封面",
+        "表现主义海报"
+      ]
+    },
+    {
+      "id": "Aix0133",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "像素散首",
+      "description": "人物头部向上分解成黑白方块和像素碎片，蓝色背景与几何硬边把记忆消散转成数字化身。",
+      "category": "graphic",
+      "tags": [
+        "像素",
+        "几何",
+        "硬边",
+        "冷色调",
+        "故障艺术",
+        "方块解体",
+        "蓝白黑"
+      ],
+      "aliases": [
+        "蓝黑白像素解体",
+        "数字方块消散风",
+        "pixel dissolve graphic",
+        "blue monochrome pixel art"
+      ],
+      "thumbnail_path": "styles/Aix0133/thumbnail.webp",
+      "thumbnail_alt": "以方块化头部、蓝白黑配色和向上飘散的像素表现数字化消散。",
+      "content_hash": "b8aac14e4ea9f51a9d3e4865307dcf04bc6e41b52c82955d651d3e6e4b8692a8",
+      "suitable_for": [
+        "数字艺术",
+        "科技封面",
+        "记忆主题"
+      ]
+    },
+    {
+      "id": "Aix0134",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "水下梦首",
+      "description": "人物身体留在水面之上，头部沉入波纹与蓝色梦境，平滑水彩线条把沉浸和窒息写成静谧超现实。",
+      "category": "painting",
+      "tags": [
+        "水彩",
+        "梦幻",
+        "冷色调",
+        "柔光",
+        "纸纹",
+        "蓝白晕染",
+        "水平分界"
+      ],
+      "aliases": [
+        "蓝白水彩梦境",
+        "清透水彩浸没感",
+        "blue watercolor dream",
+        "translucent cerulean wash"
+      ],
+      "thumbnail_path": "styles/Aix0134/thumbnail.webp",
+      "thumbnail_alt": "以水下头部、水波线条和蓝白色调表现沉浸、梦境与轻微窒息感。",
+      "content_hash": "e97eb7dd1c946b953312a8a9de17e5205b968043c8cf547a7827a0cfa1ce30ea",
+      "suitable_for": [
+        "梦境封面",
+        "诗意插画",
+        "心理主题"
+      ]
+    },
+    {
+      "id": "Aix0135",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "多眼暗影",
+      "description": "角落里的小人物被巨大多眼阴影覆盖，紫蓝空间与黄色眼点把童年恐惧、监视和无力感压成扁平寓言。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "扁平",
+        "暗调",
+        "高对比",
+        "颗粒",
+        "紫黑黄点",
+        "尺度压迫"
+      ],
+      "aliases": [
+        "紫黑扁平压迫寓言",
+        "巨影黄点插画",
+        "violet shadow fable",
+        "flat dark scale contrast"
+      ],
+      "thumbnail_path": "styles/Aix0135/thumbnail.webp",
+      "thumbnail_alt": "以紫蓝暗空间、巨大多眼阴影和微小人物表现被监视的内心恐惧。",
+      "content_hash": "ff3842855c9a660278631c99dc75ec89f449eb03d98816fd4516bca98588bd7d",
+      "suitable_for": [
+        "心理海报",
+        "奇幻封面",
+        "儿童阴影寓言"
+      ]
+    },
+    {
+      "id": "Aix0136",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "万手思潮",
+      "description": "人物侧影被无数半透明手臂从头部向左上放射，黄蓝渐变和颗粒印刷把外在冷静与思绪泛滥同时具象化。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "撞色",
+        "颗粒",
+        "复古",
+        "色块",
+        "黄蓝渐变",
+        "放射叠影"
+      ],
+      "aliases": [
+        "黄蓝颗粒社论插画",
+        "放射半透明叠影",
+        "yellow blue editorial art",
+        "radiant translucent print"
+      ],
+      "thumbnail_path": "styles/Aix0136/thumbnail.webp",
+      "thumbnail_alt": "以侧影人物、放射状半透明手臂和黄蓝渐变表现思绪泛滥与内在压力。",
+      "content_hash": "8780f11e76e3087cd4a1f7715e863ba670537757f51cac82d96c72060dc04521",
+      "suitable_for": [
+        "心理海报",
+        "社论插画",
+        "创意封面"
+      ]
+    },
+    {
+      "id": "Aix0137",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "记忆光束",
+      "description": "人物站在青色垂直光束中，照片卡片般的碎片悬浮四周，深黑蓝空间把回忆变成一场无声审讯。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "暗调",
+        "冷色调",
+        "硬边",
+        "颗粒",
+        "青色光柱",
+        "悬浮片块"
+      ],
+      "aliases": [
+        "青色垂直光柱海报",
+        "暗蓝悬浮碎片风",
+        "cyan vertical beam poster",
+        "dark blue floating tiles"
+      ],
+      "thumbnail_path": "styles/Aix0137/thumbnail.webp",
+      "thumbnail_alt": "以青色垂直光束、悬浮记忆碎片和黑蓝空间表现回忆与审讯感。",
+      "content_hash": "436b4eef13e4c6e79411c4bbb477e879ab7f3d2284b323256c3a43d0c871ddf2",
+      "suitable_for": [
+        "悬疑封面",
+        "记忆主题",
+        "概念海报"
+      ]
+    },
+    {
+      "id": "Aix0138",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "绿线窥窗",
+      "description": "窗边人物被一道亮绿色对角线切开，漫画硬边与黑色空间将窥视和孤独压缩成一格安静分镜。",
+      "category": "graphic",
+      "tags": [
+        "漫画",
+        "硬边",
+        "高对比",
+        "暗调",
+        "电影感",
+        "荧光绿斜光",
+        "分镜切割"
+      ],
+      "aliases": [
+        "黑底绿光斜切漫画",
+        "单格分镜硬边光影",
+        "green diagonal noir comic",
+        "neon green slice graphic"
+      ],
+      "thumbnail_path": "styles/Aix0138/thumbnail.webp",
+      "thumbnail_alt": "以亮绿色对角光束、窗边孤独人物和黑色空间表现窥视感。",
+      "content_hash": "8a9ac26cb35bd10ad86e12b265a17614aceb87349174232cd972df010b11edb4",
+      "suitable_for": [
+        "漫画封面",
+        "都市叙事",
+        "悬疑海报"
+      ]
+    },
+    {
+      "id": "Aix0139",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "抗光长影",
+      "description": "人物举手遮住强光，背后放射出巨大长影，黄底黑剪影与紫色衣物把抗拒真相变成强烈平面符号。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "剪影",
+        "高对比",
+        "逆光",
+        "硬边",
+        "黄黑紫",
+        "放射长影"
+      ],
+      "aliases": [
+        "黄黑紫放射剪影海报",
+        "强背光长影平面",
+        "yellow black radiant poster",
+        "graphic backlight silhouette"
+      ],
+      "thumbnail_path": "styles/Aix0139/thumbnail.webp",
+      "thumbnail_alt": "以强烈黄底、黑色剪影和放射长影表现个体抗拒光明与真相。",
+      "content_hash": "e1a9d7c3f32058a5ac9bd45834c21ff5ee9f8ce0dcae1d9736f189ee0ab549da",
+      "suitable_for": [
+        "社会海报",
+        "概念封面",
+        "动作寓言"
+      ]
+    },
+    {
+      "id": "Aix0140",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "橙缝门影",
+      "description": "深蓝门口的少年被百叶窗般的橙色条纹光切过脸部，扁平矢量把童年秘密藏在门后。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "扁平",
+        "撞色",
+        "硬光",
+        "电影感",
+        "深蓝橙条纹",
+        "框中框"
+      ],
+      "aliases": [
+        "深蓝橙条纹光矢量",
+        "百叶光影平面插画",
+        "blue orange stripe vector",
+        "venetian light graphic"
+      ],
+      "thumbnail_path": "styles/Aix0140/thumbnail.webp",
+      "thumbnail_alt": "以深蓝门口、橙色条纹光和被遮面部表现门后的秘密与童年压抑。",
+      "content_hash": "72970d482d3f22318fdbc0a35fb99ea79f91cd9d760e99f4360d1412b83bd045",
+      "suitable_for": [
+        "成长主题",
+        "电影海报",
+        "悬疑封面"
+      ]
+    },
+    {
+      "id": "Aix0141",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "巨眼紫监",
+      "description": "巨大紫色眼睛占满背景，微小人物站在其前方，线条平涂和黑白高光制造全景监视般的压迫。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "线稿",
+        "色块",
+        "剪影",
+        "高对比",
+        "紫黑白",
+        "巨物尺度"
+      ],
+      "aliases": [
+        "紫黑白巨物线条海报",
+        "极简尺度压迫图形",
+        "violet monochrome graphic",
+        "colossal circle scale poster"
+      ],
+      "thumbnail_path": "styles/Aix0141/thumbnail.webp",
+      "thumbnail_alt": "以巨大紫色眼睛、微小人物和黑白线条表现被注视与监视压力。",
+      "content_hash": "7ac37be46b009a61a59128f81c04d648d54e95a471f92d53c388054f70a501dd",
+      "suitable_for": [
+        "心理海报",
+        "社会寓言",
+        "奇幻封面"
+      ]
+    },
+    {
+      "id": "Aix0142",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黄门相逢",
+      "description": "两个人影站在深蓝紫色空间的发光黄门前，植物剪影围住入口，逆光框中框把告别和秘密会面变成静默电影。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "剪影",
+        "逆光",
+        "电影感",
+        "暗调",
+        "蓝紫暖黄",
+        "框中框"
+      ],
+      "aliases": [
+        "蓝紫暖黄逆光插画",
+        "框中框剪影叙事",
+        "blue violet backlight art",
+        "warm aperture silhouette"
+      ],
+      "thumbnail_path": "styles/Aix0142/thumbnail.webp",
+      "thumbnail_alt": "以深蓝紫环境、发光黄色门和双人剪影表现告别或秘密会面。",
+      "content_hash": "35e92bfd577e835bf39de92745edcaf5ad70a3a5823d202a958f8555e0881e6e",
+      "suitable_for": [
+        "叙事封面",
+        "电影感插画",
+        "关系主题"
+      ]
+    },
+    {
+      "id": "Aix0143",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "青光圆场",
+      "description": "深蓝空间中人物被圆形青色聚光灯圈住，极简几何切割把舞台中心的孤独变成冷静图标。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "极简",
+        "几何",
+        "冷色调",
+        "孤独",
+        "圆形聚光",
+        "深蓝青光"
+      ],
+      "aliases": [
+        "深蓝青色圆形聚光",
+        "极简冷调几何海报",
+        "cyan circular spotlight",
+        "deep blue minimal graphic"
+      ],
+      "thumbnail_path": "styles/Aix0143/thumbnail.webp",
+      "thumbnail_alt": "以深蓝空间、圆形青色聚光和单一人物表现舞台中心的孤独。",
+      "content_hash": "9e6f61c8232be5223228a3706dc12ead72f2c44a15f6990e52efe3d9d97896f1",
+      "suitable_for": [
+        "音乐封面",
+        "演讲主题",
+        "极简海报"
+      ]
+    },
+    {
+      "id": "Aix0144",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "雨墨侦行",
+      "description": "撑伞人物穿过黑白雨幕，粗糙墨线和木刻排线把雨夜侦行压成一张没有对白的黑色电影海报。",
+      "category": "graphic",
+      "tags": [
+        "版画",
+        "黑白",
+        "高对比",
+        "排线",
+        "复古",
+        "黑色电影",
+        "木刻墨线"
+      ],
+      "aliases": [
+        "黑白木刻黑色电影",
+        "粗墨排线高对比",
+        "ink woodcut noir",
+        "monochrome hatched graphic"
+      ],
+      "thumbnail_path": "styles/Aix0144/thumbnail.webp",
+      "thumbnail_alt": "以黑白高对比、撑伞人物和粗糙排线表现雨夜黑色电影的孤独侦行。",
+      "content_hash": "cadb55c34125678fd0c3610fa693aa991dfdb0a08b0dd4d1196ad644486ff2c3",
+      "suitable_for": [
+        "黑色电影",
+        "悬疑封面",
+        "侦探叙事"
+      ]
+    },
+    {
+      "id": "Aix0145",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "霓虹雨候",
+      "description": "青蓝雨夜街道被一块红色霓虹切亮，吧台人物和湿地反射构成现代都市等待的冷暖电影画面。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "电影感",
+        "霓虹",
+        "冷色调",
+        "暗调",
+        "青蓝红霓虹",
+        "湿润反光"
+      ],
+      "aliases": [
+        "青蓝红霓虹电影画",
+        "冷暖湿润夜景风",
+        "teal red neon noir",
+        "moody rainy painting"
+      ],
+      "thumbnail_path": "styles/Aix0145/thumbnail.webp",
+      "thumbnail_alt": "以青蓝雨夜、红色霓虹和湿地反射表现都市孤独与深夜等待。",
+      "content_hash": "950fc50c2144b377cd9ef61282179426f013520a855cae5fb73cf3eb81de8dd9",
+      "suitable_for": [
+        "都市封面",
+        "音乐视觉",
+        "电影叙事"
+      ]
+    },
+    {
+      "id": "Aix0146",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "白束悬问",
+      "description": "纯黑空间里一束白光垂直照下，抽象形体被压缩成极简问号般的中心，孤立和未解问题依靠留白成立。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "极简",
+        "黑白",
+        "高对比",
+        "留白",
+        "垂直白光",
+        "纯黑负空间"
+      ],
+      "aliases": [
+        "纯黑垂直白光海报",
+        "极致黑白负空间",
+        "white beam minimalist",
+        "pitch black stark graphic"
+      ],
+      "thumbnail_path": "styles/Aix0146/thumbnail.webp",
+      "thumbnail_alt": "以纯黑空间、垂直白光束和抽象中心形体表现孤立、未解问题与留白。",
+      "content_hash": "075e6ab8f44930ddb90f9068d0d67dca16006e5c891475b46e68c879cfe165b6",
+      "suitable_for": [
+        "极简海报",
+        "悬疑封面",
+        "实验视觉"
+      ]
+    },
+    {
+      "id": "Aix0147",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "暗夜守徽",
+      "description": "戴帽风衣人物站在黑暗里，胸口简化徽记成为唯一亮色，粗犷美漫线条把守护与隐秘身份凝成剪影。",
+      "category": "illustration",
+      "tags": [
+        "漫画",
+        "黑白",
+        "剪影",
+        "高对比",
+        "暗调",
+        "粗墨块影",
+        "冷白微光"
+      ],
+      "aliases": [
+        "黑白粗墨美漫剪影",
+        "暗夜硬朗漫画风",
+        "noir ink comic",
+        "monochrome shadow illustration"
+      ],
+      "thumbnail_path": "styles/Aix0147/thumbnail.webp",
+      "thumbnail_alt": "以风衣人物剪影、黑白灰美漫线条和简化徽记表现暗夜守护与隐秘身份。",
+      "content_hash": "54c02a02594860b249a2f30dc8ccc55790096052676cb62fb65c4ac7e4278f99",
+      "suitable_for": [
+        "英雄寓言",
+        "漫画封面",
+        "黑色电影"
+      ]
+    },
+    {
+      "id": "Aix0148",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "屋顶守望",
+      "description": "屋顶人物俯瞰深蓝城市，暖黄窗灯像零散信号，扁平夜景把守望和都市疏离放在同一片留白里。",
+      "category": "illustration",
+      "tags": [
+        "插画",
+        "扁平",
+        "暗调",
+        "冷色调",
+        "留白",
+        "深蓝暖点",
+        "层叠剪影"
+      ],
+      "aliases": [
+        "深蓝暖点扁平夜景",
+        "层叠剪影孤独插画",
+        "deep blue flat nocturne",
+        "blue silhouette warm dots"
+      ],
+      "thumbnail_path": "styles/Aix0148/thumbnail.webp",
+      "thumbnail_alt": "以深蓝夜空、屋顶人物和零散暖黄窗灯表现守望与城市疏离。",
+      "content_hash": "4cd40251a986f7b65b8152dc78955d9601f4aec52c2c980140a7f7f18e587a78",
+      "suitable_for": [
+        "城市封面",
+        "旅行叙事",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0149",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "青橙伞影",
+      "description": "巨大雨伞和背影人物切过青绿天空与锈橙建筑，复古排线和噪点把现代孤独画成一幅悬疑海报。",
+      "category": "graphic",
+      "tags": [
+        "漫画",
+        "排线",
+        "复古",
+        "撞色",
+        "纸纹",
+        "青橙互补",
+        "蚀刻墨线"
+      ],
+      "aliases": [
+        "青橙复古排线海报",
+        "蚀刻墨线悬疑风",
+        "teal orange etched noir",
+        "retro crosshatch poster"
+      ],
+      "thumbnail_path": "styles/Aix0149/thumbnail.webp",
+      "thumbnail_alt": "以青绿天空、锈橙建筑、巨大雨伞和复古排线表现都市孤独与悬疑。",
+      "content_hash": "c639e7f9da3b875362b85aa6f66d54f40ef6319b1c496af1545390a686ac46b3",
+      "suitable_for": [
+        "黑色电影",
+        "都市封面",
+        "叙事海报"
+      ]
+    },
+    {
+      "id": "Aix0150",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "红地长影",
+      "description": "青色树影投向红色地面，孩子在长影中玩耍，扁平互补色把童年黄昏变成带有时间压力的寓言。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "扁平",
+        "撞色",
+        "极简",
+        "色块",
+        "红青互补",
+        "统一长影"
+      ],
+      "aliases": [
+        "红青互补长影海报",
+        "扁平斜向投影矢量",
+        "red cyan long shadow",
+        "complementary flat dusk"
+      ],
+      "thumbnail_path": "styles/Aix0150/thumbnail.webp",
+      "thumbnail_alt": "以红色地面、青色树影和孩子剪影表现童年游戏与时光压迫。",
+      "content_hash": "0e5f5423c009c5e40a2262f010f02950f5e432d5a8213e1355a88863ccf4fa34",
+      "suitable_for": [
+        "童年主题",
+        "编辑海报",
+        "寓言插画"
+      ]
+    },
+    {
+      "id": "Aix0151",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "水灯倒眠",
+      "description": "水边房屋和红灯笼在青绿色倒影中上下对称，孤独人物站在静水边，东方夜景以克制色点保留未说出口的等待。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "国风",
+        "暗调",
+        "柔和",
+        "孤独",
+        "青绿点红",
+        "镜像对称"
+      ],
+      "aliases": [
+        "青绿点红东方夜画",
+        "静谧镜像倒影插画",
+        "teal crimson reflection",
+        "serene eastern nocturne"
+      ],
+      "thumbnail_path": "styles/Aix0151/thumbnail.webp",
+      "thumbnail_alt": "以青绿水面、红灯笼、房屋倒影和孤独人物表现静谧夜行与等待。",
+      "content_hash": "5b72eb6b05dde2ad98736c43db219e6fb55e465817bfa9e2af240c8ee424aa9d",
+      "suitable_for": [
+        "东方夜景",
+        "诗意封面",
+        "孤独叙事"
+      ]
+    },
+    {
+      "id": "Aix0152",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "青橙停站",
+      "description": "紫色车辆停在青绿色公路旁，红日和横贯电线把极简几何压成一帧关于旅行停滞的高饱和海报。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "极简",
+        "几何",
+        "撞色",
+        "海报",
+        "青红紫三色",
+        "横向细线"
+      ],
+      "aliases": [
+        "青红紫极简几何海报",
+        "高饱和三色平涂",
+        "teal red purple vector",
+        "tri-color minimalist poster"
+      ],
+      "thumbnail_path": "styles/Aix0152/thumbnail.webp",
+      "thumbnail_alt": "以青绿色背景、红日、紫色车辆和横向电线表现公路旅行中的停滞。",
+      "content_hash": "e8eba3fff734740f5b6129e969230b697d65a0de302ed1bbef20880eb06e2577",
+      "suitable_for": [
+        "旅行海报",
+        "品牌概念",
+        "编辑插画"
+      ]
+    },
+    {
+      "id": "Aix0153",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "俯视红讯",
+      "description": "高角度俯视的青色地面上，路灯和人物被一枚红色信号点锁定，扁平透视把等待与规则变成城市图形。",
+      "category": "graphic",
+      "tags": [
+        "插画",
+        "扁平",
+        "透视",
+        "撞色",
+        "极简",
+        "高角俯视",
+        "青底红点"
+      ],
+      "aliases": [
+        "高角俯视青红插画",
+        "极简秩序平面图形",
+        "high angle cyan red",
+        "top-down graphic signal"
+      ],
+      "thumbnail_path": "styles/Aix0153/thumbnail.webp",
+      "thumbnail_alt": "以高角度俯视、青色地面、红色信号灯和孤独人影表现等待与规则。",
+      "content_hash": "18479762d040749d7068b212589f46969bac40a51ed0fa028c0e07c2dca05e94",
+      "suitable_for": [
+        "城市海报",
+        "社会寓言",
+        "编辑视觉"
+      ]
+    },
+    {
+      "id": "Aix0154",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "赤日分镜",
+      "description": "灰黑城市建筑被红色夕日切成漫画分镜，人物侧脸只露出一角，硬边块面把压抑城市变成末日般的叙事片段。",
+      "category": "graphic",
+      "tags": [
+        "漫画",
+        "硬边",
+        "黑白红",
+        "海报",
+        "高对比",
+        "分镜切割",
+        "末日红调"
+      ],
+      "aliases": [
+        "灰黑赤红漫画分镜",
+        "硬边压抑切面海报",
+        "red black comic panels",
+        "stark crimson graphic novel"
+      ],
+      "thumbnail_path": "styles/Aix0154/thumbnail.webp",
+      "thumbnail_alt": "以灰黑建筑、红色夕日和漫画分镜式切割表现城市压抑与末日焦虑。",
+      "content_hash": "9ca6dab03563cd6a524a04e22bc9482c6d2d6e89237a15994098df66b6138a07",
+      "suitable_for": [
+        "漫画封面",
+        "末日寓言",
+        "电影海报"
+      ]
+    },
+    {
+      "id": "Aix0155",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "红坡静树",
+      "description": "红色斜坡、绿色树和坐在台阶上的小人物被几何色块拆分，静止观察在高饱和互补关系中获得戏剧张力。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "扁平",
+        "几何",
+        "撞色",
+        "色块",
+        "红绿互补",
+        "斜切构图"
+      ],
+      "aliases": [
+        "红绿互补斜切矢量",
+        "高饱和几何色块风",
+        "red green geometric flat",
+        "diagonal complementary poster"
+      ],
+      "thumbnail_path": "styles/Aix0155/thumbnail.webp",
+      "thumbnail_alt": "以红色斜坡、绿色树和静坐人物的几何关系表现静止观察与人与自然。",
+      "content_hash": "8e3836776f3232023ab67e5bf9b94629c4ac0f6a69e6ab5955884e8c23554537",
+      "suitable_for": [
+        "自然寓言",
+        "编辑封面",
+        "极简海报"
+      ]
+    },
+    {
+      "id": "Aix0156",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "双色渡界",
+      "description": "撑伞剪影行走在蓝与橙的双色边界上，颗粒平涂把跨越两个世界的孤独压缩成一条清晰的色彩断层。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "扁平",
+        "撞色",
+        "剪影",
+        "颗粒",
+        "双色分割",
+        "蓝橙边界"
+      ],
+      "aliases": [
+        "蓝橙双色分割海报",
+        "颗粒剪影跨界风",
+        "split blue orange graphic",
+        "bicolor boundary poster"
+      ],
+      "thumbnail_path": "styles/Aix0156/thumbnail.webp",
+      "thumbnail_alt": "以蓝橙双色分割背景、撑伞剪影和清晰边界表现跨越两个世界。",
+      "content_hash": "a65497ea33604f731f7b87edb83905f1fa163d7faca5787243562183c542b194",
+      "suitable_for": [
+        "迁徙主题",
+        "封面设计",
+        "音乐视觉"
+      ]
+    },
+    {
+      "id": "Aix0157",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "蓝夜归途",
+      "description": "深蓝公路以一点透视通向远处淡蓝车灯，冷峻数字绘画把深夜驾驶变成一条孤独而有希望的回程线。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "冷色调",
+        "暗调",
+        "透视",
+        "电影感",
+        "一点透视",
+        "深蓝微光"
+      ],
+      "aliases": [
+        "深蓝一点透视夜画",
+        "冷峻孤寂纵深风",
+        "deep blue perspective painting",
+        "cold nocturnal vanishing point"
+      ],
+      "thumbnail_path": "styles/Aix0157/thumbnail.webp",
+      "thumbnail_alt": "以深蓝夜路、一点透视和远方淡蓝灯光表现深夜驾驶的孤独归途。",
+      "content_hash": "cae2b42b91d24234797de55da24ee5c3afba5537532276a011d942d02b703fa6",
+      "suitable_for": [
+        "旅行封面",
+        "音乐视觉",
+        "电影叙事"
+      ]
+    },
+    {
+      "id": "Aix0158",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "赤烟晚坐",
+      "description": "深青背景中的老人坐在椅上，红色烟雾向上盘旋，柔和光影把回忆、衰老和时间画成一条缓慢的升腾线。",
+      "category": "painting",
+      "tags": [
+        "厚涂",
+        "暗调",
+        "柔光",
+        "肌理",
+        "克制",
+        "深青赤红",
+        "柔边升腾"
+      ],
+      "aliases": [
+        "深青红韵氛围厚涂",
+        "暗调柔光叙事画",
+        "deep teal crimson impasto",
+        "soft painterly red wisp"
+      ],
+      "thumbnail_path": "styles/Aix0158/thumbnail.webp",
+      "thumbnail_alt": "以深青暗背景、老人静坐和上升红烟表现回忆、沉思与时间流逝。",
+      "content_hash": "9c44990365f477b5ff716a1dfc1020d9c9f0a242ea0fedbda95d242eab1c60d9",
+      "suitable_for": [
+        "人生主题",
+        "诗意封面",
+        "叙事插画"
+      ]
+    },
+    {
+      "id": "Aix0159",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "绿门擦肩",
+      "description": "深绿色地铁门像一个框中框，里面两个人短暂相遇，复古矢量海报用留白讲都市通勤的擦肩缘分。",
+      "category": "graphic",
+      "tags": [
+        "矢量",
+        "海报",
+        "复古",
+        "留白",
+        "克制",
+        "深绿米白",
+        "框中框"
+      ],
+      "aliases": [
+        "深绿复古框中框海报",
+        "米白留白平涂插画",
+        "vintage green frame poster",
+        "retro minimal vector"
+      ],
+      "thumbnail_path": "styles/Aix0159/thumbnail.webp",
+      "thumbnail_alt": "以深绿色地铁门、框中框人物和复古留白表现都市通勤中的擦肩缘分。",
+      "content_hash": "af0659af0cd35ff92b1e079d0336de406e0aadaab0037a7124bcf0e3c0d0054a",
+      "suitable_for": [
+        "城市故事",
+        "复古封面",
+        "编辑海报"
+      ]
+    },
+    {
+      "id": "Aix0160",
+      "version": "1.1.0",
+      "status": "active",
+      "name": "黑白赤城",
+      "description": "高楼和行人被黑白硬边切成城市剪影，红色天空成为唯一情绪色，黑色电影的犯罪压迫凝成极简海报。",
+      "category": "graphic",
+      "tags": [
+        "海报",
+        "黑白红",
+        "高对比",
+        "硬边",
+        "剪影",
+        "黑色电影",
+        "极端尺度"
+      ],
+      "aliases": [
+        "黑白红黑色电影海报",
+        "红黑硬边剪影风",
+        "red noir graphic",
+        "noir comic poster"
+      ],
+      "thumbnail_path": "styles/Aix0160/thumbnail.webp",
+      "thumbnail_alt": "以黑白高楼、红色天空和行人剪影表现黑色电影式都市压迫与犯罪氛围。",
+      "content_hash": "435ad943e5e52cb34a091661c6cd6143b0b76468878a89397edd542d089ed683",
+      "suitable_for": [
+        "黑色电影封面",
+        "犯罪寓言",
+        "城市海报"
+      ]
+    }
+  ]
+}

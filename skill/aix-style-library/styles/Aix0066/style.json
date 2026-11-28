@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0066",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "深蓝星云环绕",
+  "description": "双手围绕的星云头部：深靛蓝底上，发光的双手托着一团星空般的头部，光点与掌心的辉光让神秘带着温度。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "暗调",
+    "冷色调",
+    "梦幻",
+    "柔光",
+    "深蓝荧光",
+    "星尘辉光"
+  ],
+  "aliases": [
+    "深蓝星尘辉光",
+    "荧光环绕梦幻风",
+    "indigo nebula glow"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深靛蓝底与自发光星云头部表现梦幻神秘感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "细腻数字厚涂与柔光特效融合，形体边缘自然光雾柔化"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深靛蓝冷暗基底搭配高明度荧光蓝与苍白星点高光"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈自发光照明效果，细密光点与多层柔光晕由内向外扩散"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "向心环绕式聚焦构图，外围弧形动态元素向视觉中心聚拢"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "流动柔和的微光雾感叠合细腻星尘光斑"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "生硬刻板的纯矢量硬边平涂"
+    },
+    {
+      "id": "N02",
+      "text": "明亮平淡的白昼漫射日光"
+    },
+    {
+      "id": "N03",
+      "text": "干涩粗粝的无光感哑光纸面"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "写实题材"
+  ],
+  "known_failures": [
+    "光效过多时轮廓易模糊。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0066.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0066.json"
+  },
+  "replacement_id": null
+}

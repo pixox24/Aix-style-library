@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0125",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "水箱思域",
+  "description": "透明水箱取代人物头部，气泡在蓝色空间中缓慢上升，清新的平滑笔触把思想困在一座可见容器里。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "超现实",
+    "冷色调",
+    "低饱和",
+    "柔光",
+    "清透蓝白",
+    "透明几何"
+  ],
+  "aliases": [
+    "清透蓝白超现实",
+    "透明容器插画",
+    "translucent blue surreal",
+    "clean blue concept art"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以透明水箱头部、气泡和清新蓝色空间表现被困思想的超现实插画。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "平滑细腻的数字插画与高度简化造型结合，透明界线清澈利落而不做写实炫光"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "清冷通透的浅中蓝与洁净纯白构成低饱和冷色调配色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀清透的漫射柔光，仅用极克制的细白边缘高光交代透明折射关系"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "明确几何轮廓界定局部透明区域，内部向上错落浮升的圆点建立轻盈垂直节奏"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "柔和流纹渐变与干净平滑色面为主，避免厚重笔触与杂乱噪点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "摄影级复杂玻璃反光与畸变折射"
+    },
+    {
+      "id": "N02",
+      "text": "浑浊发灰的暗沉脏色"
+    },
+    {
+      "id": "N03",
+      "text": "粗糙厚涂笔刷破坏清透洁净感"
+    }
+  ],
+  "suitable_for": [
+    "心理插画",
+    "环保概念",
+    "书封"
+  ],
+  "weak_for": [
+    "动作场面",
+    "密集城市全景"
+  ],
+  "known_failures": [
+    "透明容器若没有边界会像普通蓝色头发，应保留完整几何轮廓和水位线。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0125.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0125.json"
+  },
+  "replacement_id": null
+}

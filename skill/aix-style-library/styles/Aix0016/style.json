@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0016",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "暗黑童话巨物",
+  "description": "暗黑童话插画：低饱和灰冷底色中，庞大主体以压倒性体量包围渺小角色，平光弱影与颗粒肌理铺开压抑而柔软的梦境感。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "低饱和",
+    "颗粒",
+    "超现实",
+    "暗调",
+    "暗黑童话",
+    "尺度反差"
+  ],
+  "aliases": [
+    "暗黑巨物插画",
+    "冷灰压迫童话",
+    "dark fairy tale illustration",
+    "monumental scale surreal"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以低饱和冷灰底色、巨大形体与渺小角色的极端对比表现暗黑童话氛围的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "数字平涂结合粗颗粒噪点，色块边缘保留轻微手绘毛糙感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和冷灰蓝与深黑主调，点缀极小面积暗红与铁锈红"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "克制平光处理，无强烈方向光与锐利投影，层次仅凭明度色块区分"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "极端尺度反差构图，庞大体量占据绝大部分画面，微缩焦点处于内凹或包围之中"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "support",
+      "text": "雾状灰白微粒基底与粗糙笔触肌理，营造沉静压抑的朦胧感"
+    },
+    {
+      "id": "F06",
+      "axis": "line",
+      "tier": "accent",
+      "text": "细碎短促的手绘短线勾勒边缘与局部细节，保留质朴粗糙的手工感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮高饱和糖果配色与欢快氛围"
+    },
+    {
+      "id": "N02",
+      "text": "光滑锐利的纯矢量边缘与写实立体光影"
+    },
+    {
+      "id": "N03",
+      "text": "清晰通透的强日光高反差"
+    }
+  ],
+  "suitable_for": [
+    "叙事插画",
+    "封面",
+    "概念设定",
+    "情绪视觉"
+  ],
+  "weak_for": [
+    "明快商业场景",
+    "产品写实图"
+  ],
+  "known_failures": [
+    "明亮题材会被压低为阴郁调；小尺度主体上的细节易丢失。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0016.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.3.0/Aix0016.json"
+  },
+  "replacement_id": null
+}

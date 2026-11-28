@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0122",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "风暴接天",
+  "description": "海边静坐人物的头部接入倒置漏斗云，蓝绿海天与白色风暴将宁静姿态和狂暴内心连成超现实竖轴。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "超现实",
+    "冷色调",
+    "柔和",
+    "孤独",
+    "蓝绿青调",
+    "竖轴旋涡"
+  ],
+  "aliases": [
+    "冷调超现实旋涡",
+    "蓝绿静谧风暴",
+    "teal surreal vortex",
+    "vertical storm painting"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以蓝绿海天、静坐人物和倒置风暴连接表现宁静与内在狂暴。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "写实氛围与超现实语言融合的数字绘画，气流形体边缘松软而主体轮廓高度凝练"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和蓝绿冷调基底与纯白高亮形体、深黑主体构成清冷层次"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "大面积均匀冷调漫射光与高明度柔亮局部并置，拒绝高彩霓虹光色"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "柔和雾状羽化笔触、细腻微波动纹理与轻盈颗粒共同营造空气通透感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "低位静稳主体与自下而上扩张的倒置垂直旋涡连成贯通长轴，张力沉静而强烈"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "剧烈爆炸特效与高饱和火光"
+    },
+    {
+      "id": "N02",
+      "text": "过度写实的主体微细纹理刻画"
+    },
+    {
+      "id": "N03",
+      "text": "喧闹暖色破坏冷调静谧氛围"
+    }
+  ],
+  "suitable_for": [
+    "奇幻封面",
+    "冥想视觉",
+    "自然寓言"
+  ],
+  "weak_for": [
+    "产品静物",
+    "热闹街景"
+  ],
+  "known_failures": [
+    "风暴若只像普通云朵会失去概念连接，应保留倒置漏斗和人物头部的连续关系。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0122.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0122.json"
+  },
+  "replacement_id": null
+}

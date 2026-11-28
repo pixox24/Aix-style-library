@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0107",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑白波纹远行",
+  "description": "黑白线条从中心向远方展开成同心波纹，小小剪影站在波谷之间，木刻般密度与留白构成无限迷惘。",
+  "category": "graphic",
+  "tags": [
+    "版画",
+    "线稿",
+    "黑白",
+    "排线",
+    "透视",
+    "同心波纹",
+    "木刻感"
+  ],
+  "aliases": [
+    "黑白木刻波纹",
+    "同心线稿版画",
+    "black white ripples",
+    "woodcut wave lines"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以纯黑白同心波纹、微小剪影和木刻线条密度表现无限远行感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "纯黑白木刻版画与钢笔手绘线条语言，纯粹依赖线阵疏密构建空间起伏"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "极致纯净的纯黑与纯白二元色阶，绝不引入灰调渐变或任何彩色"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "起伏连贯的等距与渐变同心波纹排线，线宽自然顿挫具刀刻手绘感"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "以线条排布疏密替代传统明暗渐层，密线成暗、疏线成亮"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "support",
+      "text": "深远单点中心透视借由同心波纹层层向远景纯白留白圆心收敛"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "木刻刀痕、不均匀手绘墨线与纸面版印粗粝质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "彩色渐变、平滑灰度过渡与写实材质"
+    },
+    {
+      "id": "N02",
+      "text": "光滑无纹理的机械数字矢量渲染"
+    },
+    {
+      "id": "N03",
+      "text": "排线通篇过密堵死远景白色呼吸焦点"
+    }
+  ],
+  "suitable_for": [
+    "版画海报",
+    "文化封面",
+    "概念插画"
+  ],
+  "weak_for": [
+    "商业产品图",
+    "明亮生活方式"
+  ],
+  "known_failures": [
+    "波纹线条过密会堵死远方焦点，应在中心或地平线处留出白色呼吸区。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0107.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0107.json"
+  },
+  "replacement_id": null
+}

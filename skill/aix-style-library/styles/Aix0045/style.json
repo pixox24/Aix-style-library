@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0045",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "暗夜屏幕微光",
+  "description": "深夜失眠的微光时刻：深灰黑底上只有屏幕的暖白照亮四周，粗糙纸张噪点让孤独有了颗粒的触感。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "暗调",
+    "孤独",
+    "颗粒",
+    "纸纹",
+    "微光照明"
+  ],
+  "aliases": [
+    "暗夜微光插画",
+    "颗粒孤寂暗调",
+    "dark screen glow"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深灰黑底与单一屏幕微光表现深夜孤独感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "数字仿手绘平涂技法，形体概括柔和并融于深暗背景"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深灰黑大底搭配低饱和灰蓝中间调，仅以单一暖白高光作为亮色中心"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "极暗环境下的单一近距微光照明，光线向四周迅速衰减"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "明显粗糙的纸张底纹与绵密暗部颗粒噪点"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "重心下沉的克制构图，上方保留大面积深暗留白"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "均匀明亮的多光源漫射照明"
+    },
+    {
+      "id": "N02",
+      "text": "无肌理的光滑塑料感数字渲染"
+    },
+    {
+      "id": "N03",
+      "text": "高饱和鲜艳多色破坏幽暗孤寂感"
+    }
+  ],
+  "suitable_for": [
+    "氛围插画",
+    "情绪视觉",
+    "社媒配图"
+  ],
+  "weak_for": [
+    "热闹场景"
+  ],
+  "known_failures": [
+    "暗部过暗时细节丢失，屏幕亮度需克制。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0045.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0045.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0142",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黄门相逢",
+  "description": "两个人影站在深蓝紫色空间的发光黄门前，植物剪影围住入口，逆光框中框把告别和秘密会面变成静默电影。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "剪影",
+    "逆光",
+    "电影感",
+    "暗调",
+    "蓝紫暖黄",
+    "框中框"
+  ],
+  "aliases": [
+    "蓝紫暖黄逆光插画",
+    "框中框剪影叙事",
+    "blue violet backlight art",
+    "warm aperture silhouette"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝紫环境、发光黄色门和双人剪影表现告别或秘密会面。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "高度简化的电影感叙事插画，前后景元素凝练为边缘干净的层叠暗色剪影"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深沉蓝紫暗调环境与中央炽暖明黄亮区形成鲜明冷暖单焦点对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "中央几何亮口释放单一暖色逆光，外围环境维持低照度克制平面层次"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "多层矩形框中框将视线收束于中央高明度亮区，四周前景有机剪影围合出景深节奏"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "轻度纸面颗粒与剪纸般利落的深色块面兼顾平面美感与静默电影氛围"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "复杂写实室内透视与冗杂细节"
+    },
+    {
+      "id": "N02",
+      "text": "中心光亮过曝吞没主体姿态剪影"
+    },
+    {
+      "id": "N03",
+      "text": "多处杂散彩光破坏单一暖色聚焦"
+    }
+  ],
+  "suitable_for": [
+    "叙事封面",
+    "电影感插画",
+    "关系主题"
+  ],
+  "weak_for": [
+    "产品展示",
+    "宏大自然全景"
+  ],
+  "known_failures": [
+    "门光过亮会丢掉人物姿态，应让两个人影保持可区分的动作关系。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0142.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0142.json"
+  },
+  "replacement_id": null
+}

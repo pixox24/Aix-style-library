@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0091",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "光爆无面",
+  "description": "深色剪影的面部被彩色光束从内部爆开，锐利平面与过曝色谱把思想释放压缩成一个极简而有力的符号。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "剪影",
+    "高对比",
+    "极简",
+    "暗调",
+    "光谱爆发",
+    "能量束"
+  ],
+  "aliases": [
+    "光谱剪影爆发",
+    "彩光极简剪影",
+    "spectrum burst silhouette",
+    "prism light graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深色剪影、面部彩色光爆和极简背景表现能量释放概念的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简扁平矢量剪影结合锐利光谱光束色块，轮廓精炼符号化"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深黑主体与暗底强烈反衬红、橙、青蓝与纯白高饱和光谱条带"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "视觉核心区域呈高能过曝强光迸发，外围轮廓则沉入纯粹暗面"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "居中对称稳态主体结构，锐利光束自核心向外笔直穿透展开"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "光束外缘干净利落，色带内部融入细微颗粒增添光学质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "复杂叙事背景与繁复写实细节"
+    },
+    {
+      "id": "N02",
+      "text": "柔和低对比灰蒙光影与浅淡配色"
+    },
+    {
+      "id": "N03",
+      "text": "光谱过宽过散吞没主体外部剪影"
+    }
+  ],
+  "suitable_for": [
+    "概念海报",
+    "封面",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "写实纪实",
+    "生活方式插画"
+  ],
+  "known_failures": [
+    "彩色光束过宽会吞没剪影轮廓，应保留稳定的外部形体。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0091.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0091.json"
+  },
+  "replacement_id": null
+}

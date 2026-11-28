@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0158",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "赤烟晚坐",
+  "description": "深青背景中的老人坐在椅上，红色烟雾向上盘旋，柔和光影把回忆、衰老和时间画成一条缓慢的升腾线。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "暗调",
+    "柔光",
+    "肌理",
+    "克制",
+    "深青赤红",
+    "柔边升腾"
+  ],
+  "aliases": [
+    "深青红韵氛围厚涂",
+    "暗调柔光叙事画",
+    "deep teal crimson impasto",
+    "soft painterly red wisp"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深青暗背景、老人静坐和上升红烟表现回忆、沉思与时间流逝。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "温润柔和的数字厚涂结合高度概括造型，动态流线软润舒展而不做写实硬焦"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深青冷暗底色与单一饱和赤红柔调色带构成克制深沉的冷暖单焦点对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "柔和侧光轻柔勾勒主体关键轮廓与升腾红调，背景安守低明度静谧暗部"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "羽化柔边笔触、细微颗粒肌理与温和旧画布质感赋予画面沉思岁月感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "低重心沉稳主块与自下而上缓慢盘旋的暖红柔带形成静动呼应与时间延展感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "剧烈写实火焰特效与浓重黑烟"
+    },
+    {
+      "id": "N02",
+      "text": "高对比生硬矢量切边破坏柔和诗意"
+    },
+    {
+      "id": "N03",
+      "text": "过度繁复赤红云团遮蔽主体沉稳轮廓"
+    }
+  ],
+  "suitable_for": [
+    "人生主题",
+    "诗意封面",
+    "叙事插画"
+  ],
+  "weak_for": [
+    "快节奏动作",
+    "儿童广告"
+  ],
+  "known_failures": [
+    "烟雾遮住人物会削弱沉思动作，应保留椅子、手部和上升烟线的关系。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0158.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0158.json"
+  },
+  "replacement_id": null
+}

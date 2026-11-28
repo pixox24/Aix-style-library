@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0149",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "青橙伞影",
+  "description": "巨大雨伞和背影人物切过青绿天空与锈橙建筑，复古排线和噪点把现代孤独画成一幅悬疑海报。",
+  "category": "graphic",
+  "tags": [
+    "漫画",
+    "排线",
+    "复古",
+    "撞色",
+    "纸纹",
+    "青橙互补",
+    "蚀刻墨线"
+  ],
+  "aliases": [
+    "青橙复古排线海报",
+    "蚀刻墨线悬疑风",
+    "teal orange etched noir",
+    "retro crosshatch poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以青绿天空、锈橙建筑、巨大雨伞和复古排线表现都市孤独与悬疑。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬朗墨线漫画与复古蚀刻排线结合，主次形体皆保持锋利果断的硬边轮廓"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "清冷青绿与复古锈橙形成强烈冷暖互补，暗部收束于深青与深褐沉稳色阶"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "疏密有致的复古蚀刻排线与刚劲黑线塑形，在局部保留明净青色喘息空间"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "冷色漫射大光与局部暖色受光面形成平面层次，摒弃写实镜面高光"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "support",
+      "text": "密集排线网纹、做旧纸张颗粒与细碎墨尘喷溅强化复古印刷悬疑感"
+    },
+    {
+      "id": "F06",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "强劲斜向主轮廓与刚直垂直背景结构激烈交错，视觉焦点锚定于方向交汇处"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "柔和浪漫的电影柔焦与浅景深虚化"
+    },
+    {
+      "id": "N02",
+      "text": "排线过度厚重发黑压垮青橙冷暖对比"
+    },
+    {
+      "id": "N03",
+      "text": "塑料平滑数码涂色缺乏手工旧纸质感"
+    }
+  ],
+  "suitable_for": [
+    "黑色电影",
+    "都市封面",
+    "叙事海报"
+  ],
+  "weak_for": [
+    "明亮儿童图",
+    "白底商品图"
+  ],
+  "known_failures": [
+    "排线太重会压平青橙关系，应保留天空留白和伞的完整对角轮廓。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0149.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0149.json"
+  },
+  "replacement_id": null
+}

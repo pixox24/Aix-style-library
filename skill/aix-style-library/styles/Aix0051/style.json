@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0051",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "界面巨大超现实",
+  "description": "日常界面被巨大化：视频进度条成了可以趴上去的地面，硬边平涂与对角构图把疲惫变成超现实的一幕。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "扁平",
+    "硬边",
+    "超现实",
+    "几何",
+    "尺度反差",
+    "蓝红白"
+  ],
+  "aliases": [
+    "巨物平面超现实",
+    "蓝红硬边平涂",
+    "surreal giant flat"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以巨大化界面元素与硬边平涂表现日常超现实感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "利落数字硬边平涂与干净等宽轮廓线，图形辨识度极高"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "沉静深蓝大底配高识别度暗红与纯白几何色块对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "简洁明确的平涂硬边投影，不追求复杂写实明暗衰减"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "极端尺度反差的超现实对角构图，放大简洁几何构件营造荒诞纵深"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "纯净平滑的无噪点数字色面"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "复杂写实光影与逼真三维反射"
+    },
+    {
+      "id": "N02",
+      "text": "粗糙斑驳的手工纸纹与厚重肌理"
+    },
+    {
+      "id": "N03",
+      "text": "松散模糊的水彩晕染边界"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "社媒配图",
+    "封面"
+  ],
+  "weak_for": [
+    "自然风景"
+  ],
+  "known_failures": [
+    "界面元素需保持可辨识，避免细节乱码。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0051.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0051.json"
+  },
+  "replacement_id": null
+}

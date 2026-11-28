@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0075",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "酒红蝶化绷带",
+  "description": "酒红暗底上，白色布带和黑蝶从中心人物周围向上散开，柔和厚涂与哥特式象征构成束缚到蜕变的叙事。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "暗调",
+    "哥特",
+    "柔和",
+    "胶片感",
+    "酒红黑白",
+    "升腾飘散"
+  ],
+  "aliases": [
+    "酒红哥特厚涂",
+    "暗黑浪漫蜕变风",
+    "burgundy gothic painting"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以酒红暗背景、黑白主体和向上散开的布带黑蝶表现哥特式蜕变感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "细腻写意数字厚涂，主体与飘散元素边缘柔和晕化"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深沉酒红暗底搭配高对比黑白主体，局部以冷灰蓝轻柔提亮"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "柔和侧向主光细腻塑造曲面层次与轻盈起伏转折，背景持续压暗"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "中心下沉、上方舒展发散的垂直升腾构图，富有优雅流动张力"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "丝滑细腻的笔触质感叠合轻微暗部胶片颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮轻快的糖果色与马卡龙色调"
+    },
+    {
+      "id": "N02",
+      "text": "锋利硬边的扁平几何矢量平涂"
+    },
+    {
+      "id": "N03",
+      "text": "僵硬呆板的强曝光商业打光"
+    }
+  ],
+  "suitable_for": [
+    "暗黑浪漫",
+    "封面",
+    "叙事插画"
+  ],
+  "weak_for": [
+    "轻快儿童题材",
+    "纯产品展示"
+  ],
+  "known_failures": [
+    "布带与蝶群交叠过多时会形成无意义的白团，需保留主要流向。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0075.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0075.json"
+  },
+  "replacement_id": null
+}

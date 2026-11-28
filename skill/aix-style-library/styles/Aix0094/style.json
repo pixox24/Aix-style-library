@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0094",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "冷蓝剪影留白",
+  "description": "冷蓝渐变背景上，一个优雅的深色侧影被大量留白托住，边缘锐利、人物极简，像高端杂志的神秘封面。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "剪影",
+    "留白",
+    "极简",
+    "冷色调",
+    "冷蓝渐变",
+    "优雅轮廓"
+  ],
+  "aliases": [
+    "极简冷蓝侧影",
+    "留白剪影海报",
+    "minimal blue silhouette",
+    "editorial negative space"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以冷蓝渐变、大面积留白和锐利深色侧影表现高端极简版式的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "高纯度极简矢量剪影，边缘锐利精准且彻底剔除内部冗余细节"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "极淡冷蓝紫柔和渐变底色衬托深黑剪影，形成冷静克制的明度对照"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "几近无立体光影，完全依靠剪影外轮廓剪裁与底色明度渐变撑开空间"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "精炼主体偏置于画面一侧，大面积空灵留白平衡重心并放大轮廓张力"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "极致洁净平滑的现代平面表面，无粗颗粒与手绘杂纹"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "复杂叙事背景与繁复装饰元素"
+    },
+    {
+      "id": "N02",
+      "text": "多主体拥挤构图与破碎凌乱轮廓"
+    },
+    {
+      "id": "N03",
+      "text": "厚重立体光影渲染与高饱和暖色"
+    }
+  ],
+  "suitable_for": [
+    "杂志封面",
+    "品牌视觉",
+    "极简海报"
+  ],
+  "weak_for": [
+    "宏大动作场景",
+    "写实风景"
+  ],
+  "known_failures": [
+    "人物轮廓过于普通时会显得空白，需加入一处明确姿态或服装剪影特征。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0094.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0094.json"
+  },
+  "replacement_id": null
+}

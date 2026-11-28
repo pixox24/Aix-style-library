@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0055",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "荧光绿夏夜",
+  "description": "夏夜的室内一角：深蓝夜景里荧光绿的侧光扫过发呆的人，乱房间里风扇还在转，赛璐璐平涂把闷热与颓感一起定格。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "赛璐璐",
+    "暗调",
+    "撞色",
+    "硬光",
+    "荧光绿",
+    "迷离夜色"
+  ],
+  "aliases": [
+    "荧光绿赛璐璐",
+    "绿光暗夜插画",
+    "neon green night cel"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝夜景与荧光绿侧光表现夏夜室内氛围的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "清晰硬朗线稿结合赛璐璐硬边平涂，动画赛璐璐质感鲜明"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深蓝冷暗基底碰撞高饱和荧光绿亮面，辅以局部紫调点缀"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "锐利高对比强侧光横扫主体受光面，营造闷热迷离的暗影层次"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "宽视场环境全景构图，高密度零散细节环绕主体强化氛围沉浸"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净利落的平滑数字色块，边缘保持清晰不模糊"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮温暖的日光高调照明"
+    },
+    {
+      "id": "N02",
+      "text": "极简空旷无细节的纯色背景"
+    },
+    {
+      "id": "N03",
+      "text": "低饱和柔粉小清新配色"
+    }
+  ],
+  "suitable_for": [
+    "氛围插画",
+    "社媒配图",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "明亮整洁场景"
+  ],
+  "known_failures": [
+    "杂乱细节过多时主体易失焦。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0055.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0055.json"
+  },
+  "replacement_id": null
+}

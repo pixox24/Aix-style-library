@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0086",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "橙黑眼流",
+  "description": "橙红底色上，一条黑色流体穿过几何台阶并嵌入重复白眼，纯平色块把凝视与压迫转成大胆的超现实图形。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "扁平",
+    "高对比",
+    "撞色",
+    "硬边",
+    "橙黑流体",
+    "平面超现实"
+  ],
+  "aliases": [
+    "橙黑流体海报",
+    "黑橙超现实图形",
+    "orange black flow",
+    "bold flat surreal"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以橙红大底、黑色S形流体和重复白色圆眼表现高对比超现实图形的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "锐利硬边矢量平涂，将流动形态高度概括为利落连续的平面图形"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高饱和橙红大底与纯黑块面强烈对撞，嵌以少量高反差纯白圆点节奏"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "完全摒弃写实立体光影，仅靠高反差色块穿插与叠压建立层级"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "粗壮弯曲的黑色流带贯穿纵向画面，以错落折线几何块面建立尺度参照"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "纯净无杂质的平面色域，局部保留极轻微丝网印刷式利落边沿"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实雾气材质与柔和三维渐变"
+    },
+    {
+      "id": "N02",
+      "text": "低对比灰暗配色与繁杂装饰细节"
+    },
+    {
+      "id": "N03",
+      "text": "细碎散乱失去主流线的曲线堆砌"
+    }
+  ],
+  "suitable_for": [
+    "概念海报",
+    "封面",
+    "品牌实验视觉"
+  ],
+  "weak_for": [
+    "写实风景",
+    "温馨日常"
+  ],
+  "known_failures": [
+    "流体曲线过细或眼形过多时，主体关系会不可读，应保留粗大的主流线。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0086.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0086.json"
+  },
+  "replacement_id": null
+}

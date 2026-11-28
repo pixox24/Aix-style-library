@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0030",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "紫红渐变剪影",
+  "description": "框住一扇窗的温柔：室内深紫的暗与窗外洋红至橙色的渐变天光形成剪影，安静得像一张电影截图。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "剪影",
+    "矢量",
+    "逆光",
+    "极简",
+    "紫红渐变",
+    "框式构图"
+  ],
+  "aliases": [
+    "紫红剪影插画",
+    "渐变框式剪影",
+    "magenta gradient silhouette",
+    "framed backlight vector"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以窗框分割深紫室内与洋红渐变天光表现剪影静谧感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简矢量平涂插画，几何块面利落干净，搭配局部平滑色彩渐变"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深紫暗调前景与高明度洋红至暖橙渐变背景形成鲜明色温与明度反差"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈逆光剪影效果，弱化暗部内部细节，专注突出主体外轮廓"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "简洁几何框式构图，以前景暗色框线清晰区隔内外明暗层次"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "丝滑纯净的无颗粒数字表面，边缘锐利平整"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "繁复写实细节与复杂立体质感"
+    },
+    {
+      "id": "N02",
+      "text": "粗糙颗粒噪点与杂乱手绘笔触"
+    }
+  ],
+  "suitable_for": [
+    "封面",
+    "氛围插画",
+    "社媒配图"
+  ],
+  "weak_for": [
+    "复杂群像"
+  ],
+  "known_failures": [
+    "渐变使用过度会失去极简感。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0030.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0030.json"
+  },
+  "replacement_id": null
+}

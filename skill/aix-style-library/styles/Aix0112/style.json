@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0112",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "蓝魇多首",
+  "description": "白衣人物的头部被深蓝多首烟雾占据，柔和晕染把平静外表和潜伏的多重意识压进一幅冷暗心理肖像。",
+  "category": "painting",
+  "tags": [
+    "水彩",
+    "低饱和",
+    "冷色调",
+    "柔和",
+    "超现实",
+    "深蓝晕染",
+    "雾化分叉"
+  ],
+  "aliases": [
+    "深蓝水彩晕染",
+    "冷暗雾影插画",
+    "deep blue wash surreal",
+    "indigo mist painting"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以白衣人物、深蓝多首烟雾和柔和冷调表现内心分裂的心理插画。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "水彩式柔和数字晕染结合概括实体造型，雾化边缘柔润而层次依然可读"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "洁净纯白与浓郁深蓝黑构成冷冽低彩度对照，以少量冷灰衔接过渡"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀冷柔光包裹下方实形，深蓝雾区内部借明度深浅呈现隐约体积"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "半透明水彩多次叠染水痕、细密颗粒与轻柔纸面雾感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "稳重居中下方主体承托上部不断膨胀分叉的深色雾态体块，上重下稳形成心理张力"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "轻快可爱卡通造型与明亮饱和配色"
+    },
+    {
+      "id": "N02",
+      "text": "硬朗冷硬金属写实与锐利机械建模"
+    },
+    {
+      "id": "N03",
+      "text": "雾态无序糊成一团丧失清晰分叉节奏"
+    }
+  ],
+  "suitable_for": [
+    "心理主题",
+    "书封",
+    "叙事人物"
+  ],
+  "weak_for": [
+    "明快广告",
+    "建筑制图"
+  ],
+  "known_failures": [
+    "烟雾形状过于随机会失去多首结构，应保留几个可辨认的分叉节奏。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0112.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0112.json"
+  },
+  "replacement_id": null
+}

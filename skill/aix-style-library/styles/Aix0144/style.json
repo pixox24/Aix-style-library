@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0144",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "雨墨侦行",
+  "description": "撑伞人物穿过黑白雨幕，粗糙墨线和木刻排线把雨夜侦行压成一张没有对白的黑色电影海报。",
+  "category": "graphic",
+  "tags": [
+    "版画",
+    "黑白",
+    "高对比",
+    "排线",
+    "复古",
+    "黑色电影",
+    "木刻墨线"
+  ],
+  "aliases": [
+    "黑白木刻黑色电影",
+    "粗墨排线高对比",
+    "ink woodcut noir",
+    "monochrome hatched graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑白高对比、撑伞人物和粗糙排线表现雨夜黑色电影的孤独侦行。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "浓重墨线、木刻感密集排线与硬朗实黑剪影结合，形体边缘保留手工刻画毛刺感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "纯黑与温润米白构成极致高对比二色，一切灰阶过渡仅凭排线疏密形成"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "富有方向感与力度的斜向粗细排线穿插全图，精准划出主体留白边线"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "硬朗高反差平面明暗与大片白色留光切面，不模拟真实写实湿润反射"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "support",
+      "text": "密集刻刀排线、粗糙纸张纤维与零星墨点飞溅强化复古版画力量"
+    },
+    {
+      "id": "F06",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "强劲斜向动势切过高度简化的暗色背景，以连续白边托出清晰主体剪影"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "彩色霓虹与高饱和艳丽色块"
+    },
+    {
+      "id": "N02",
+      "text": "摄影级写实水珠与平滑灰阶喷枪渐变"
+    },
+    {
+      "id": "N03",
+      "text": "排线过度拥堵导致主体轮廓融入黑底"
+    }
+  ],
+  "suitable_for": [
+    "黑色电影",
+    "悬疑封面",
+    "侦探叙事"
+  ],
+  "weak_for": [
+    "明亮童话",
+    "彩色产品广告"
+  ],
+  "known_failures": [
+    "排线过密会让人物融入背景，应保留伞沿和身体剪影的连续白边。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0144.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0144.json"
+  },
+  "replacement_id": null
+}

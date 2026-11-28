@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0019",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "粉黑环形剪影",
+  "description": "扁平剪影图形：珊瑚粉底色上纯黑剪影围成环列，白色发光点如眸，手臂放射展开，仪式感与不安在极简中并置。",
+  "category": "graphic",
+  "tags": [
+    "扁平",
+    "矢量",
+    "剪影",
+    "高对比",
+    "极简",
+    "环形构图",
+    "珊瑚粉"
+  ],
+  "aliases": [
+    "环形剪影图形",
+    "珊瑚粉黑剪影",
+    "ritual ring silhouette",
+    "radial flat graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以珊瑚粉底色上纯黑环形剪影与白色发光点表现仪式感平面图形的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "扁平矢量平涂图形，形体高度简化为纯色剪影，无渐变与笔触"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "珊瑚粉纯色底配纯黑剪影与极小纯白点状高光，三色极简高对比"
+    },
+    {
+      "id": "F03",
+      "axis": "composition",
+      "tier": "core",
+      "text": "环形与放射对称平面构图，剪影沿圆周轨迹向心排列并围出中心留白焦点"
+    },
+    {
+      "id": "F04",
+      "axis": "line",
+      "tier": "support",
+      "text": "流畅利落的纯黑外轮廓，除关键白色发光点外不作任何内部细节刻画"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "support",
+      "text": "平整洁净的无纹理数字平面质感"
+    },
+    {
+      "id": "F06",
+      "axis": "lighting",
+      "tier": "accent",
+      "text": "完全平面化平光，无体积明暗与投影，仅以纯白点状反光点题"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实立体光影与粗糙噪点颗粒"
+    },
+    {
+      "id": "N02",
+      "text": "繁杂多色搭配与平滑渐变过渡"
+    },
+    {
+      "id": "N03",
+      "text": "复杂内部线稿刻画与写实纹理"
+    }
+  ],
+  "suitable_for": [
+    "海报",
+    "专辑封面",
+    "图形艺术",
+    "文化视觉"
+  ],
+  "weak_for": [
+    "写实题材",
+    "温馨日常场景"
+  ],
+  "known_failures": [
+    "单色块面不适合需要丰富层次或材质的需求；人物过密时剪影辨识度下降。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0019.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.3.0/Aix0019.json"
+  },
+  "replacement_id": null
+}

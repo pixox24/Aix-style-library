@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0137",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "记忆光束",
+  "description": "人物站在青色垂直光束中，照片卡片般的碎片悬浮四周，深黑蓝空间把回忆变成一场无声审讯。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "暗调",
+    "冷色调",
+    "硬边",
+    "颗粒",
+    "青色光柱",
+    "悬浮片块"
+  ],
+  "aliases": [
+    "青色垂直光柱海报",
+    "暗蓝悬浮碎片风",
+    "cyan vertical beam poster",
+    "dark blue floating tiles"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以青色垂直光束、悬浮记忆碎片和黑蓝空间表现回忆与审讯感。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "概念海报式硬边数字图形，周边悬浮元素均高度抽象为简洁无字的矩形色片"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深黑蓝沉寂暗底搭配清冷青色亮柱与灰白零散色片，色彩高度收敛克制"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "单一垂直体积冷光柱配微弱柔和光晕照亮中轴，严禁多色赛博霓虹污染"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "垂直光柱贯穿中轴托举主体，大小错落的矩形片块环绕构成纵向悬浮场域"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "轻度胶片微粒、半透明软化光边与克制片块微影赋予平面空间层次"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "高饱和多色霓虹灯效与炫目镜头光斑"
+    },
+    {
+      "id": "N02",
+      "text": "杂乱无序的杂志剪贴排版与细碎装饰"
+    },
+    {
+      "id": "N03",
+      "text": "悬浮片块过大过密遮挡中央光柱连续性"
+    }
+  ],
+  "suitable_for": [
+    "悬疑封面",
+    "记忆主题",
+    "概念海报"
+  ],
+  "weak_for": [
+    "欢快广告",
+    "写实群像"
+  ],
+  "known_failures": [
+    "悬浮碎片过大或过多会遮住人物，应保留中心光柱的连续空间。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0137.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0137.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0139",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "抗光长影",
+  "description": "人物举手遮住强光，背后放射出巨大长影，黄底黑剪影与紫色衣物把抗拒真相变成强烈平面符号。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "剪影",
+    "高对比",
+    "逆光",
+    "硬边",
+    "黄黑紫",
+    "放射长影"
+  ],
+  "aliases": [
+    "黄黑紫放射剪影海报",
+    "强背光长影平面",
+    "yellow black radiant poster",
+    "graphic backlight silhouette"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以强烈黄底、黑色剪影和放射长影表现个体抗拒光明与真相。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬边剪影图形结合放射状几何色块，整体保持强辨识度的平面海报语言"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高明度亮黄大底、纯黑主体与极少紫色点缀构成高度收敛的强烈撞色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "直接而均匀的强背光剪影处理，投影采用硬朗图形化切边而非柔和写实衰减"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "核心深色剪影向四周大幅放射拉长硬边阴影，构成由中心向外压迫的视觉张力"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "平滑饱满的纯色块面辅以极轻印刷微粒，维持利落图形冲击力"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实镜头眩光与刺眼高光泛光"
+    },
+    {
+      "id": "N02",
+      "text": "繁复背景层次与细腻材质描写"
+    },
+    {
+      "id": "N03",
+      "text": "放射影线过密杂乱淹没主体动态轮廓"
+    }
+  ],
+  "suitable_for": [
+    "社会海报",
+    "概念封面",
+    "动作寓言"
+  ],
+  "weak_for": [
+    "柔和肖像",
+    "产品静物"
+  ],
+  "known_failures": [
+    "放射线过密会淹没手势，应保留一个清楚的遮光动作和少量主影线。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0139.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0139.json"
+  },
+  "replacement_id": null
+}

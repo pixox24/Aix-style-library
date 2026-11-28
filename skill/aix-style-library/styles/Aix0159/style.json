@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0159",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "绿门擦肩",
+  "description": "深绿色地铁门像一个框中框，里面两个人短暂相遇，复古矢量海报用留白讲都市通勤的擦肩缘分。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "海报",
+    "复古",
+    "留白",
+    "克制",
+    "深绿米白",
+    "框中框"
+  ],
+  "aliases": [
+    "深绿复古框中框海报",
+    "米白留白平涂插画",
+    "vintage green frame poster",
+    "retro minimal vector"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深绿色地铁门、框中框人物和复古留白表现都市通勤中的擦肩缘分。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "复古矢量平涂海报语言，主次形态皆高度概括，几何框体结构利落精准"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "大面积沉稳复古深绿打底，搭配极克制的有限暖色点缀与温润米白边留白"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀平整无影平光，纯粹依靠色彩关系与矩形结构确立视觉层次"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "稳固规整的矩形框中框居中收束视线，框内双焦点保持微妙疏离间距与呼吸空隙"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "轻微套印颗粒、做旧纸纹与工整海报留边共同还原经典平面印刷格调"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "拥挤杂乱的多主体堆砌破坏留白呼吸"
+    },
+    {
+      "id": "N02",
+      "text": "写实立体光影与现代炫目高光反射"
+    },
+    {
+      "id": "N03",
+      "text": "高饱和杂乱彩块干扰复古深绿主调"
+    }
+  ],
+  "suitable_for": [
+    "城市故事",
+    "复古封面",
+    "编辑海报"
+  ],
+  "weak_for": [
+    "自然全景",
+    "产品说明图"
+  ],
+  "known_failures": [
+    "人物过多会失去擦肩关系，应保留两人、门框和明确的空隙。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0159.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0159.json"
+  },
+  "replacement_id": null
+}

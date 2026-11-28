@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0129",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑玫绷带",
+  "description": "黑玫瑰丛中的人物以白色绷带包裹头部，蝴蝶在暗色花影间飞出，死亡与治愈以细腻哥特笔触相遇。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "哥特",
+    "暗调",
+    "黑白",
+    "柔光",
+    "丝绒暗面",
+    "暗黑浪漫"
+  ],
+  "aliases": [
+    "哥特黑白厚涂",
+    "暗黑丝绒微光",
+    "gothic monochrome impasto",
+    "dark velvet chiaroscuro"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑玫瑰、白色包扎和蝴蝶飞舞表现受损、治愈与死亡之美。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "细腻写意数字厚涂，形体边缘柔润过渡而主体前后层级清晰分明"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深黑与纯白建立核心明暗关系，仅以极克制的冷灰或暗红微妙调和"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "深沉暗调中以柔和侧光托出高明度主形与轻盈亮点，拒绝刺眼舞台强光"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "丝绒般醇厚暗面肌理、细腻有机层叠笔触与轻微胶片微粒交织"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "暗色繁复层叠肌理包裹主体，高明度缠绕线条与零星轻盈点状元素向外舒展动势"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮鲜艳的高饱和暖色系"
+    },
+    {
+      "id": "N02",
+      "text": "猎奇血腥或刺目恐怖写实细节"
+    },
+    {
+      "id": "N03",
+      "text": "生硬平涂色块破坏细腻厚涂层次"
+    }
+  ],
+  "suitable_for": [
+    "暗黑浪漫",
+    "书封",
+    "叙事肖像"
+  ],
+  "weak_for": [
+    "快节奏运动",
+    "明亮儿童图"
+  ],
+  "known_failures": [
+    "花丛过密会遮住包扎结构，应保留一条白色视觉流向和少量蝴蝶焦点。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0129.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0129.json"
+  },
+  "replacement_id": null
+}

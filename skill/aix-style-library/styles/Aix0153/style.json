@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0153",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "俯视红讯",
+  "description": "高角度俯视的青色地面上，路灯和人物被一枚红色信号点锁定，扁平透视把等待与规则变成城市图形。",
+  "category": "graphic",
+  "tags": [
+    "插画",
+    "扁平",
+    "透视",
+    "撞色",
+    "极简",
+    "高角俯视",
+    "青底红点"
+  ],
+  "aliases": [
+    "高角俯视青红插画",
+    "极简秩序平面图形",
+    "high angle cyan red",
+    "top-down graphic signal"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以高角度俯视、青色地面、红色信号灯和孤独人影表现等待与规则。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "现代扁平图形插画与简化几何透视结合，主体与结构线条边缘干净锐利"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "大面积冷静青色基底配单一饱和正红焦点，纯黑剪影稳固画面明暗骨架"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀无影平光，仅借高纯度红点与青黑反差确立焦点，避免写实夜景眩光"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "极端高角度俯视大幅压缩主体尺度，大面积纯色平面配合精准几何红点锁定视线"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "平整哑光色块配轻微纸面微粒，强化冷静理性的现代平面秩序感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "平视视角与常规写实摄影构图"
+    },
+    {
+      "id": "N02",
+      "text": "繁杂细碎元素堆砌淹没大面积青色底面"
+    },
+    {
+      "id": "N03",
+      "text": "强烈发散光晕与多色霓虹灯光"
+    }
+  ],
+  "suitable_for": [
+    "城市海报",
+    "社会寓言",
+    "编辑视觉"
+  ],
+  "weak_for": [
+    "自然风景",
+    "温馨家庭照"
+  ],
+  "known_failures": [
+    "俯视角度不够会退化成普通街景，应保持明显的地面几何和小人物比例。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0153.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0153.json"
+  },
+  "replacement_id": null
+}

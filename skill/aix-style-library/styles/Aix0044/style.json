@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0044",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "深蓝孤甲留白",
+  "description": "纯蓝底色上的孤甲背影：厚涂笔触与手绘排线结合，大面积留白把孤独推向史诗感，仿佛远征前的静默。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "留白",
+    "排线",
+    "孤独",
+    "纸纹",
+    "纯蓝底",
+    "史诗感"
+  ],
+  "aliases": [
+    "蓝底厚涂留白",
+    "孤寂史诗画风",
+    "cobalt minimalist impasto"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以纯蓝底色大面积留白与厚涂盔甲背影表现史诗孤独感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "数字厚涂笔触结合硬朗外轮廓与细密手绘排线"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高纯度深蓝大底衬托米白与灰褐中性低饱和主体色阶"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "柔和渐变的定向体积光，明暗过渡克制沉稳"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "极简大面积纯色留白，主体偏置一角拉出孤寂开阔的空间张力"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "粗粝纸张底纹与可见厚涂笔触肌理"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "多色杂糅破坏纯色留白气场"
+    },
+    {
+      "id": "N02",
+      "text": "光滑平扁的纯矢量色块"
+    },
+    {
+      "id": "N03",
+      "text": "满构图堆砌喧闹元素"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "海报"
+  ],
+  "weak_for": [
+    "日常轻松题材"
+  ],
+  "known_failures": [
+    "盔甲细节过多时留白感被破坏。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0044.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0044.json"
+  },
+  "replacement_id": null
+}

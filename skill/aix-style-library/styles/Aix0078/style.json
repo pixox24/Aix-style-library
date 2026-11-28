@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0078",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "墨线三面",
+  "description": "米色纸面上用粗黑墨线勾出散开的枝发和衣袍，三块红白几何面具成为平整色块，粗粝东方水墨与波普符号相撞。",
+  "category": "graphic",
+  "tags": [
+    "水墨",
+    "国风",
+    "海报",
+    "黑白红",
+    "纸纹",
+    "东方波普",
+    "枯湿墨线"
+  ],
+  "aliases": [
+    "水墨波普海报",
+    "红白墨线国风",
+    "eastern ink pop graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以米色纸面、粗黑水墨线和红白几何色块表现东方写意与波普冲突的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "粗粝写意水墨笔刷与锐利平面几何色块强烈对撞"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "暖米色手工纸底、浓黑墨线与高饱和红白色块构成极强三色张力"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "顿挫奔放的粗黑墨线带有明显枯湿飞白变化"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "装饰性平光处理，彻底弱化写实立体体积与柔和渐变"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "support",
+      "text": "飞溅墨点、干笔擦痕与细腻宣纸纤维肌理"
+    },
+    {
+      "id": "F06",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "中心聚合主体搭配横向重复几何色块，刻意打破呆板对称秩序"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "光滑冷硬的三维塑料或金属材质"
+    },
+    {
+      "id": "N02",
+      "text": "赛博渐变霓虹与写实照片质感"
+    },
+    {
+      "id": "N03",
+      "text": "过度精致工整的软萌甜系线条"
+    }
+  ],
+  "suitable_for": [
+    "文化海报",
+    "概念肖像",
+    "封面"
+  ],
+  "weak_for": [
+    "写实产品图",
+    "柔美婚礼题材"
+  ],
+  "known_failures": [
+    "粗笔触和几何面具层叠过密时，主体轮廓会被墨迹吞掉。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0078.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0078.json"
+  },
+  "replacement_id": null
+}

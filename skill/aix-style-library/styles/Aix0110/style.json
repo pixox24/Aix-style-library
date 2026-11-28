@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0110",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "灰烟失面",
+  "description": "低饱和灰蓝厚涂人物的头部化成蓬松黑烟，手部停在颈侧，明显笔触与柔和戏剧光把忧郁和自我消散凝成肖像。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "低饱和",
+    "暗调",
+    "冷色调",
+    "哥特",
+    "暗黑浪漫",
+    "雾团笔触"
+  ],
+  "aliases": [
+    "暗黑灰蓝厚涂",
+    "忧郁雾感厚涂",
+    "dark painterly mist",
+    "melancholic impasto"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以低饱和灰蓝、蓬松黑烟头部和明显厚涂笔触表现忧郁异化肖像的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "暗调数字油画厚涂，宽阔刷痕与明显手绘笔触方向清晰可见"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "灰蓝、炭黑与冷灰构成极低饱和冷暗色阶，仅保留极克制的微弱暖灰过渡"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "柔和而富戏剧性的侧上方定向光切出深沉体量，暗部自然沉入背景"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "蓬松松散的暗色雾团笔触与厚重粗糙颜料堆叠肌理形成质感反差"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "居中稳固主体上部逐渐化作蓬松升腾的深暗雾块，虚实衔接连贯自然"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "光滑精致的商业三维与塑料质感"
+    },
+    {
+      "id": "N02",
+      "text": "鲜艳高饱和明亮背景与轻快卡通风"
+    },
+    {
+      "id": "N03",
+      "text": "雾块脱离主体形成生硬孤立黑团"
+    }
+  ],
+  "suitable_for": [
+    "暗黑肖像",
+    "概念封面",
+    "情绪插画"
+  ],
+  "weak_for": [
+    "轻快广告",
+    "极简图标"
+  ],
+  "known_failures": [
+    "烟雾如果完全遮住肩颈关系会像随机黑团，需保持头部到身体的连续姿态。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0110.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0110.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0106",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "硬光颓影",
+  "description": "低饱和蓝灰天空与土黄服装下，人物靠墙留下硬朗投影，大面积留白和近似剧照的硬光把颓废感变得克制。",
+  "category": "photographic",
+  "tags": [
+    "摄影",
+    "电影感",
+    "硬光",
+    "低饱和",
+    "留白",
+    "剧照感",
+    "锐利投影"
+  ],
+  "aliases": [
+    "硬光电影剧照",
+    "低饱和硬影摄影",
+    "hard light still",
+    "stark shadow photography"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以低饱和蓝灰环境、硬光墙面投影和大面积留白表现电影剧照式孤独感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "自然写实电影剧照式实拍摄影质感，光影与真实表面肌理克制还原"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和冷蓝灰大面积底调搭配克制土黄暖色块与冷峻深灰暗部"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "单一高强度直射硬光切出清晰锐利、略带夸张拉伸的实体投影"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "主体压低落于画面下部，上方大面积极简单色留白营造疏离孤寂感"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "真实粗粝哑光材质肌理叠加细微克制的自然胶片颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "柔焦梦幻散射光与甜美滤镜色调"
+    },
+    {
+      "id": "N02",
+      "text": "高饱和商业时尚棚拍与浮夸布光"
+    },
+    {
+      "id": "N03",
+      "text": "多光源散乱照射导致投影边缘模糊发虚"
+    }
+  ],
+  "suitable_for": [
+    "电影概念图",
+    "编辑摄影",
+    "情绪海报"
+  ],
+  "weak_for": [
+    "卡通角色",
+    "繁复群像"
+  ],
+  "known_failures": [
+    "硬光方向不一致时会破坏剧照感，必须让人物、墙面和影子共享一个光源。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0106.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0106.json"
+  },
+  "replacement_id": null
+}

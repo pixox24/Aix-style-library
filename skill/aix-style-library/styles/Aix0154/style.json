@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0154",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "赤日分镜",
+  "description": "灰黑城市建筑被红色夕日切成漫画分镜，人物侧脸只露出一角，硬边块面把压抑城市变成末日般的叙事片段。",
+  "category": "graphic",
+  "tags": [
+    "漫画",
+    "硬边",
+    "黑白红",
+    "海报",
+    "高对比",
+    "分镜切割",
+    "末日红调"
+  ],
+  "aliases": [
+    "灰黑赤红漫画分镜",
+    "硬边压抑切面海报",
+    "red black comic panels",
+    "stark crimson graphic novel"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以灰黑建筑、红色夕日和漫画分镜式切割表现城市压抑与末日焦虑。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬边漫画色块与利落纯黑剪影结合，造型高度抽象概括，拒绝写实材质堆积"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "沉重灰黑单调基底中仅保留高饱和正红作为唯一核心情绪主色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "干脆平面暮色光影，全以大块硬边明暗切割塑形，无写实柔焦渐变"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "几何分镜硬边框与斜直切面划分多段视域，配合局部特写焦点构建紧绷叙事节奏"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "粗粝纸张底纹、复古套印微粒与少量果断墨线强化压迫硬派印刷感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "繁琐对白气泡与杂乱装饰排版"
+    },
+    {
+      "id": "N02",
+      "text": "轻快多彩卡通配色削弱沉郁情绪"
+    },
+    {
+      "id": "N03",
+      "text": "分镜切块过多过碎导致主焦点失控"
+    }
+  ],
+  "suitable_for": [
+    "漫画封面",
+    "末日寓言",
+    "电影海报"
+  ],
+  "weak_for": [
+    "轻松生活插画",
+    "产品静物"
+  ],
+  "known_failures": [
+    "分镜切割过多会让故事不可读，应保留一个主红日和一个明确人物方向。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0154.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0154.json"
+  },
+  "replacement_id": null
+}

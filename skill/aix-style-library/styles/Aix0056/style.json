@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0056",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "暗调花朵遮面",
+  "description": "花朵遮住面孔的暗调人像：冷蓝灰的质感里，黑色身影手捧一束橙红花朵，颗粒与柔焦让画面像一帧旧胶片。",
+  "category": "photographic",
+  "tags": [
+    "摄影",
+    "胶片感",
+    "暗调",
+    "逆光",
+    "颗粒",
+    "冷蓝橙红",
+    "柔焦"
+  ],
+  "aliases": [
+    "暗调胶片摄影",
+    "柔焦剪影人像",
+    "moody film silhouette"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以冷蓝灰背景与橙红花朵对比表现暗调遮面人像的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "胶片摄影质感结合柔和后期色调处理，景深浅且边缘柔化"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和冷蓝灰暗调基底与局部高饱和橙红焦点形成强烈冷暖对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈背光剪影布光，暗部深沉压低，仅局部暖红区域成为唯一视觉亮点"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "浓郁胶片颗粒感叠加轻微柔焦光晕"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "克制居中构图，以前景局部视觉遮挡制造含蓄悬念与情绪张力"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "锐利硬边矢量与卡通平涂感"
+    },
+    {
+      "id": "N02",
+      "text": "明亮通透的高饱和多色商业摄影"
+    },
+    {
+      "id": "N03",
+      "text": "过度锐化失真的数码高清无噪点表面"
+    }
+  ],
+  "suitable_for": [
+    "情绪视觉",
+    "封面",
+    "叙事摄影"
+  ],
+  "weak_for": [
+    "轻快日常"
+  ],
+  "known_failures": [
+    "遮面物与主体轮廓易混，需控制明度差。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0056.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0056.json"
+  },
+  "replacement_id": null
+}

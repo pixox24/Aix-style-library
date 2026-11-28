@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0146",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "白束悬问",
+  "description": "纯黑空间里一束白光垂直照下，抽象形体被压缩成极简问号般的中心，孤立和未解问题依靠留白成立。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "极简",
+    "黑白",
+    "高对比",
+    "留白",
+    "垂直白光",
+    "纯黑负空间"
+  ],
+  "aliases": [
+    "纯黑垂直白光海报",
+    "极致黑白负空间",
+    "white beam minimalist",
+    "pitch black stark graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以纯黑空间、垂直白光束和抽象中心形体表现孤立、未解问题与留白。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极致克制的硬边极简平面图形，核心形体仅以寥寥必要轮廓概括，摒弃一切写实肌理"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "纯黑与纯白极致二色建立绝对明度反差，严禁掺杂其他色相与多余灰调"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "单一垂直顶光切出锐利笔直的光区边界，四周保留大面积沉静深黑"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "狭长垂直白色亮带贯通纯黑负空间，精简抽象焦点悬置于中轴偏下位置"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "丝滑哑光纯黑底面配极轻微粒，极致凸显空旷、孤立与悬念感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "繁杂背景道具与写实立体环境"
+    },
+    {
+      "id": "N02",
+      "text": "柔和灰阶过渡与多色氛围光晕"
+    },
+    {
+      "id": "N03",
+      "text": "过度具象的写实细节破坏极简抽象符号感"
+    }
+  ],
+  "suitable_for": [
+    "极简海报",
+    "悬疑封面",
+    "实验视觉"
+  ],
+  "weak_for": [
+    "温馨叙事",
+    "信息图表"
+  ],
+  "known_failures": [
+    "中心形体过于具体会引导错误题材，应保持抽象轮廓和中心留白。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0146.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0146.json"
+  },
+  "replacement_id": null
+}

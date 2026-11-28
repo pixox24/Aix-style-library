@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0098",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "蓝紫数字消融",
+  "description": "屏幕前的人物边缘被蓝紫轮廓光和粒子逐渐溶解，暗室、电脑白光与数字消融共同讲述进入虚拟世界的瞬间。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "暗调",
+    "冷色调",
+    "颗粒",
+    "超现实",
+    "边缘消融",
+    "蓝紫轮廓光"
+  ],
+  "aliases": [
+    "蓝紫粒子消融",
+    "冷光边缘消散",
+    "digital dissolve art",
+    "blue violet particle edge"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以暗室屏幕光、蓝紫轮廓光和粒子化边缘表现人物进入数字世界的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "暗调数字插画结合边缘粒子扩散与柔和光学辉光，实形与碎粒自然过渡"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深黑暗底叠加浓郁蓝紫微光与局部冷白亮面，构成冷冽数字色阶"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "冷白面光与细腻蓝紫边缘轮廓光共同塑形，其余环境彻底压暗"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "细小像素方粒、游离微尘与柔和散射光晕自主体外缘向外飘散"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "实形主体与单一冷白亮源形成横向呼应，粒子消融沿反方向逐层散逸"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "白天高亮度自然场景与暖色调柔光"
+    },
+    {
+      "id": "N02",
+      "text": "传统厚重油画刷痕与手绘水彩质感"
+    },
+    {
+      "id": "N03",
+      "text": "消融粒子侵蚀主体中心导致整体结构解体"
+    }
+  ],
+  "suitable_for": [
+    "科技封面",
+    "音乐视觉",
+    "概念分镜"
+  ],
+  "weak_for": [
+    "自然纪实",
+    "古典静物"
+  ],
+  "known_failures": [
+    "粒子消融若从身体中心开始会破坏主体识别，应优先从边缘向外扩散。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0098.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0098.json"
+  },
+  "replacement_id": null
+}

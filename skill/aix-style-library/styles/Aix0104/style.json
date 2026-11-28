@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0104",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "淡紫侧影",
+  "description": "淡紫蓝留白中，一个西装女性侧影以纯黑轮廓站立，极少的唇部亮点和干净边缘让人物气质成为全部叙事。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "剪影",
+    "极简",
+    "留白",
+    "粉彩",
+    "淡紫底调",
+    "单点暖色"
+  ],
+  "aliases": [
+    "淡紫极简剪影",
+    "高冷留白海报",
+    "lavender silhouette",
+    "minimal pastel poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以淡紫留白、锐利黑色侧影和单一微亮色点表现高冷极简人物海报的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "纯净极简矢量剪影，全形体由高度凝练的锐利闭合外轮廓概括呈现"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "柔和淡紫蓝浅色大底配绝对纯黑剪影，仅保留一处极微小的暖色高光点"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "近乎零立体光影塑造，纯粹借由黑与浅紫的明度落差传达高冷气质"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "修长利落的主体剪影独立于大面积空旷留白之中，外轮廓曲线即全部视觉重心"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "完全平整光滑的当代时尚海报质感，无任何颗粒杂点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "复杂叙事环境与拥挤多主体排布"
+    },
+    {
+      "id": "N02",
+      "text": "厚重三维体积光影与写实纹理细节"
+    },
+    {
+      "id": "N03",
+      "text": "剪影外轮廓呆板平直缺乏辨识节奏"
+    }
+  ],
+  "suitable_for": [
+    "人物海报",
+    "时尚封面",
+    "极简品牌视觉"
+  ],
+  "weak_for": [
+    "宏大风景",
+    "群像叙事"
+  ],
+  "known_failures": [
+    "轮廓服装过于普通时缺少识别点，需用姿态、发型或手持物建立节奏。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0104.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0104.json"
+  },
+  "replacement_id": null
+}

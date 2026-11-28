@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0151",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "水灯倒眠",
+  "description": "水边房屋和红灯笼在青绿色倒影中上下对称，孤独人物站在静水边，东方夜景以克制色点保留未说出口的等待。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "国风",
+    "暗调",
+    "柔和",
+    "孤独",
+    "青绿点红",
+    "镜像对称"
+  ],
+  "aliases": [
+    "青绿点红东方夜画",
+    "静谧镜像倒影插画",
+    "teal crimson reflection",
+    "serene eastern nocturne"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以青绿水面、红灯笼、房屋倒影和孤独人物表现静谧夜行与等待。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "细腻诗意数字绘画结合高度概括的几何形体，倒映过渡柔润松弛而不走写实摄影"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "沉静青绿暗调铺满主空间，以极少量饱和暖红光点作为唯一视觉聚焦"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "低照度静谧夜光与微弱暖红点光源温柔并置，整体光比克制舒缓"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "细腻横向微波动笔触、轻柔微粒与微妙旧画布肌理增添东方诗意沉静感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "居中水平轴线建立上下镜像对称结构，辅以小尺度暗色锚点平衡画面呼吸"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "清晰锐利如镜面照片的写实倒影"
+    },
+    {
+      "id": "N02",
+      "text": "喧闹高饱和多色灯光打破静谧氛围"
+    },
+    {
+      "id": "N03",
+      "text": "生硬硬边矢量缺乏柔和过渡层次"
+    }
+  ],
+  "suitable_for": [
+    "东方夜景",
+    "诗意封面",
+    "孤独叙事"
+  ],
+  "weak_for": [
+    "动作运动",
+    "白底商品图"
+  ],
+  "known_failures": [
+    "倒影过度清晰会像照片，应保留轻微水波和上下色块呼应。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0151.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0151.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0092",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "深蓝巨手",
+  "description": "深蓝单色空间中，流畅的巨大半透明手与小型人物和白色工具互动，圆润曲线和高光材质带来寓言式科技感。",
+  "category": "3d",
+  "tags": [
+    "3D",
+    "单色",
+    "冷色调",
+    "超现实",
+    "极简",
+    "半透明材质",
+    "尺度反差"
+  ],
+  "aliases": [
+    "蓝调尺度寓言",
+    "深蓝半透明三维",
+    "deep blue translucent 3d",
+    "monochrome scale fable"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝单色环境、半透明巨手、白色工具和小人尺度反差表现科技寓言感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "平滑现代三维渲染，圆润流畅的有机曲面与半透明磨砂材质结合"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "纯粹深蓝单色空间体系，仅以高明度纯白局部实体或高光提亮焦点"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "柔和漫射渐层高光勾出通透边缘，半透体积与实心轮廓层次分明"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "顺滑亚光塑料或微光泽陶瓷质感，表面洁净细腻无粗颗粒"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "大尺度流畅弧形半透体与极小尺度实心元素形成对角线比例互动"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "粗糙木刻版画与重度复古噪点"
+    },
+    {
+      "id": "N02",
+      "text": "高饱和多色赛博霓虹与杂乱装饰"
+    },
+    {
+      "id": "N03",
+      "text": "尖锐生硬的低多边形折面造型"
+    }
+  ],
+  "suitable_for": [
+    "科技概念",
+    "品牌视觉",
+    "游戏封面"
+  ],
+  "weak_for": [
+    "复古生活场景",
+    "自然纪实"
+  ],
+  "known_failures": [
+    "半透明手部结构易变形，需限制姿态为清楚的托举、指向或握持。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0092.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0092.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0068",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑红核心崩裂",
+  "description": "黑洞与心脏的崩裂时刻：墨黑人形被猩红的光环穿过，胸口的红光与翻涌的白色烟雾宣告毁灭般的炽烈。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "水墨",
+    "黑白红",
+    "高对比",
+    "暗调",
+    "喷溅肌理",
+    "核心爆发"
+  ],
+  "aliases": [
+    "黑红喷溅水墨",
+    "高能爆发插画",
+    "crimson ink burst"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以墨黑、猩红与乳白喷溅表现核心崩裂感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "浓烈表现力水墨笔触结合喷溅飞白技法，形体边缘自然破碎"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "浓黑墨色、高饱和猩红与乳白高光构成极具冲击力的三色高对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "中心内核与环绕光带呈强烈自发光，外围迅速沉入浓墨深暗"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "流动液体飞溅痕迹与破碎飞散颗粒肌理"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "中心垂直爆发式构图，动势由核心向四周剧烈冲破扩散"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "柔和低饱和粉彩与恬淡氛围"
+    },
+    {
+      "id": "N02",
+      "text": "精致光滑的商业写实细节"
+    },
+    {
+      "id": "N03",
+      "text": "规整呆板的纯净矢量几何色块"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "音像视觉"
+  ],
+  "weak_for": [
+    "温馨题材"
+  ],
+  "known_failures": [
+    "喷溅细节过密时主体轮廓需保留。",
+    "含损伤性表述的画面描述（如“胸口裂开”）可能触发上游内容防护而无法生成；改用等效非损伤表述即可通过（本批实测 1 例，见批次记录 moderation-adjustments.json）。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0068.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0068.json"
+  },
+  "replacement_id": null
+}

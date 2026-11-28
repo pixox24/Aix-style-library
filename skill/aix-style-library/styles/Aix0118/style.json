@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0118",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "碎球自解",
+  "description": "双手交叉遮面，黑球与几何碎片替代头部，灰白空间和喷绘颗粒把防御姿态转成自我解体。",
+  "category": "painting",
+  "tags": [
+    "手绘",
+    "几何",
+    "黑白",
+    "颗粒",
+    "超现实",
+    "喷绘肌理",
+    "碎片解构"
+  ],
+  "aliases": [
+    "灰黑喷绘碎裂",
+    "黑白几何解构",
+    "monochrome shatter art",
+    "grainy geometric dissolve"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以遮面姿态、黑色球体和几何碎片表现自我解构的灰黑概念插画。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "粗颗粒喷绘肌理与锐利硬边几何块面结合，主体主结构稳固而局部呈崩解态"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "冷灰白底面、沉重纯黑核心与少量中灰断片构成冷峻克制的无彩阶调"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀扁平照明下，完全借由纯黑与浅灰的极端明度差凸显核心体块重量"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "鲜明喷墨细粒、粗粝飞散边沿与微粗糙纸张噪点"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "稳固前景结构后方锚定完整深黑圆形暗部核心，并向四周崩裂出大块利落几何断片"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "过度写实光滑三维渲染与精密解剖细节"
+    },
+    {
+      "id": "N02",
+      "text": "明亮鲜艳糖果配色与温馨柔和光晕"
+    },
+    {
+      "id": "N03",
+      "text": "断片切分过碎化成杂乱噪点吞没核心形态"
+    }
+  ],
+  "suitable_for": [
+    "心理海报",
+    "概念肖像",
+    "实验封面"
+  ],
+  "weak_for": [
+    "温馨生活插画",
+    "高端产品图"
+  ],
+  "known_failures": [
+    "碎片太细会变成噪声，应保留大块几何断片和一个完整黑球核心。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0118.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0118.json"
+  },
+  "replacement_id": null
+}

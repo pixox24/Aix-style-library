@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0136",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "万手思潮",
+  "description": "人物侧影被无数半透明手臂从头部向左上放射，黄蓝渐变和颗粒印刷把外在冷静与思绪泛滥同时具象化。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "撞色",
+    "颗粒",
+    "复古",
+    "色块",
+    "黄蓝渐变",
+    "放射叠影"
+  ],
+  "aliases": [
+    "黄蓝颗粒社论插画",
+    "放射半透明叠影",
+    "yellow blue editorial art",
+    "radiant translucent print"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以侧影人物、放射状半透明手臂和黄蓝渐变表现思绪泛滥与内在压力。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "现代社论数字插画，硬朗清晰的实体主轮廓与边缘虚化的半透明叠层形态鲜明对照"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "明黄向蓝紫平滑过渡的高对比渐变底色与深蓝沉稳主体构成强烈冷暖互补"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "背景采用舒展平滑色彩渐变，扩散形体以半透明叠加层次传达轻盈虚幻感"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "凝练主体稳居画面下方，多组半透明重影轮廓沿对角线向左上呈放射状延展动势"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "复古印刷粗颗粒、主体微糙表面与柔和羽化叠边平衡平面秩序与情绪张力"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "惊悚写实解剖纹理与生硬拼贴断裂"
+    },
+    {
+      "id": "N02",
+      "text": "平均杂乱的多色彩虹渐变背景"
+    },
+    {
+      "id": "N03",
+      "text": "重影层叠过密淹没主体清晰外轮廓"
+    }
+  ],
+  "suitable_for": [
+    "心理海报",
+    "社论插画",
+    "创意封面"
+  ],
+  "weak_for": [
+    "温馨生活照",
+    "复杂产品说明"
+  ],
+  "known_failures": [
+    "手臂数量过多会失去节奏，应保持几条主方向和明确的主体轮廓。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0136.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0136.json"
+  },
+  "replacement_id": null
+}

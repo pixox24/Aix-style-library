@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0021",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "雨夜倒影巨物",
+  "description": "雨夜街头的上下倒影构图：硬边平涂色块配合粗颗粒噪点，靛蓝青灰的冷调中点缀橙黄暖色，水面映出比现实更巨大的影子。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "颗粒",
+    "冷色调",
+    "硬边",
+    "复古",
+    "倒影构图",
+    "靛蓝"
+  ],
+  "aliases": [
+    "雨夜倒影",
+    "靛蓝颗粒倒影",
+    "rainy reflection illustration",
+    "grainy indigo mirror"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以雨夜积水倒影与巨大影子表现冷蓝颗粒质感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬边平涂色块结合粗颗粒噪点，呈复古印刷插画质感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深靛蓝与青灰冷调为主色，点缀极少量高明度橙黄暖色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "纯平光处理，无立体渐变阴影，层次完全依靠色块明度与颗粒密度区分"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "上下水平对称分割的倒影构图，下方投射出尺度夸张放大的深色虚影"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "横纹波状纹理与做旧印刷粗颗粒覆盖全画，柔化硬边色块的生硬感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "平滑渐变柔光与照片写实渲染"
+    },
+    {
+      "id": "N02",
+      "text": "鲜艳高饱和多色与洁净无噪点数字平涂"
+    }
+  ],
+  "suitable_for": [
+    "海报",
+    "封面",
+    "氛围插画"
+  ],
+  "weak_for": [
+    "明亮轻快题材"
+  ],
+  "known_failures": [
+    "细节过多时颗粒噪点会显脏，建议控制画面元素数量。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0021.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0021.json"
+  },
+  "replacement_id": null
+}

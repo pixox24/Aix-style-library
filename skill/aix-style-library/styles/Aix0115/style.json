@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0115",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "金绿穿目",
+  "description": "侧脸被金绿黑色流体横向穿过，流动丝带切断静止视线，形成克制而锋利的编辑海报语言。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "硬边",
+    "色块",
+    "高对比",
+    "撞色",
+    "金绿流带",
+    "横向切割"
+  ],
+  "aliases": [
+    "金绿横向流带",
+    "深绿撞色海报",
+    "gold green ribbon graphic",
+    "editorial slash poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以横向金绿流体穿过侧脸、深绿背景和硬边色块表现被切断的视线。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬边扁平色块与精准流畅曲线带并置，边缘收放利落极具当代编辑感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深墨绿与纯黑搭建冷暗沉稳底色，以金黄与亮酸绿作为锋利横向高光色带"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "高度平面化平光处理，仅在流动色带内部保留克制明度折光变化"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "强劲横向带状流线干脆切穿垂直主体结构，制造锐利的方向冲突与节奏"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "流带表面洁净顺滑，暗色背景融入细腻印刷颗粒避免廉价塑料感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实透明液滴质感与复杂三维反光"
+    },
+    {
+      "id": "N02",
+      "text": "杂乱暖色多色背景与厚重油画笔触"
+    },
+    {
+      "id": "N03",
+      "text": "横向色带过宽过密完全遮没主体关键轮廓"
+    }
+  ],
+  "suitable_for": [
+    "时尚概念",
+    "音乐封面",
+    "品牌视觉"
+  ],
+  "weak_for": [
+    "复杂群像",
+    "写实风景"
+  ],
+  "known_failures": [
+    "流体过厚会遮掉脸部识别度，应保留鼻梁和下颌的关键轮廓。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0115.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0115.json"
+  },
+  "replacement_id": null
+}

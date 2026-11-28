@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0133",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "像素散首",
+  "description": "人物头部向上分解成黑白方块和像素碎片，蓝色背景与几何硬边把记忆消散转成数字化身。",
+  "category": "graphic",
+  "tags": [
+    "像素",
+    "几何",
+    "硬边",
+    "冷色调",
+    "故障艺术",
+    "方块解体",
+    "蓝白黑"
+  ],
+  "aliases": [
+    "蓝黑白像素解体",
+    "数字方块消散风",
+    "pixel dissolve graphic",
+    "blue monochrome pixel art"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以方块化头部、蓝白黑配色和向上飘散的像素表现数字化消散。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬边几何平涂结合模块化像素图形，方块尺寸与疏密排布富有秩序节奏而非随机噪点"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "清冷蓝底、纯白高明度碎片与纯黑主块建立高度克制的蓝白黑三色关系"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀无影平光，完全依靠色块边界锐度与方块排布密度构建空间层级"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "下方完整实体形态向顶部按由密到疏的梯度拆解为悬浮方格矩阵，指向明确消散方向"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "洁净利落的数字表面仅局部叠加低强度像素微粒，保持锋利电子平面感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "粘稠液体融化或写实雾化变形"
+    },
+    {
+      "id": "N02",
+      "text": "繁复写实摄影背景与柔和景深"
+    },
+    {
+      "id": "N03",
+      "text": "方块无序铺满全身导致解体焦点涣散"
+    }
+  ],
+  "suitable_for": [
+    "数字艺术",
+    "科技封面",
+    "记忆主题"
+  ],
+  "weak_for": [
+    "古典肖像",
+    "自然写生"
+  ],
+  "known_failures": [
+    "像素碎片若遍布全身会失去解体重点，应把密度集中在头部上方。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0133.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0133.json"
+  },
+  "replacement_id": null
+}

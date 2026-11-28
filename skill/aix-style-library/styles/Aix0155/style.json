@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0155",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "红坡静树",
+  "description": "红色斜坡、绿色树和坐在台阶上的小人物被几何色块拆分，静止观察在高饱和互补关系中获得戏剧张力。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "扁平",
+    "几何",
+    "撞色",
+    "色块",
+    "红绿互补",
+    "斜切构图"
+  ],
+  "aliases": [
+    "红绿互补斜切矢量",
+    "高饱和几何色块风",
+    "red green geometric flat",
+    "diagonal complementary poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以红色斜坡、绿色树和静坐人物的几何关系表现静止观察与人与自然。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "扁平硬边矢量色块构图，万物皆提炼为利落几何切面而主体姿态依然清晰"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高饱和暖红与鲜明翠绿形成强劲互补撞色，辅以深青或纯黑界定精练轮廓"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀平整暮色平光，完全依靠色块明度与边界分割建立空间而不做写实阴影"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "大斜率对角色面制造强倾侧张力，垂直稳固的简化锚点切入其中建立静定平衡"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "纯净平整色面叠以细微印刷噪点，维持高纯度版画般现代装饰感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实自然光影与细腻写生纹理"
+    },
+    {
+      "id": "N02",
+      "text": "繁复花哨的装饰纹样与渐变叠加"
+    },
+    {
+      "id": "N03",
+      "text": "斜向与垂直元素过多冲突破坏静默支点"
+    }
+  ],
+  "suitable_for": [
+    "自然寓言",
+    "编辑封面",
+    "极简海报"
+  ],
+  "weak_for": [
+    "复杂室内",
+    "热闹群像"
+  ],
+  "known_failures": [
+    "斜坡和树的方向冲突过强会失去安静，应让人物成为明确的静止支点。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0155.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0155.json"
+  },
+  "replacement_id": null
+}

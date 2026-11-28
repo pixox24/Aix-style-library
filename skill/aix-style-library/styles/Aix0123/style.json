@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0123",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑洞捧持",
+  "description": "人物双手捧住黑色圆洞，头部被黑矩形遮挡，同心圆把拥抱虚无和隐藏身份变成克制的单色海报。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "极简",
+    "单色",
+    "几何",
+    "克制",
+    "灰黑白",
+    "同心圆构图"
+  ],
+  "aliases": [
+    "灰黑白同心圆海报",
+    "单色负形概念",
+    "monochrome concentric poster",
+    "minimalist void graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以捧持动作、黑色圆洞和同心圆构图表现拥抱虚无的极简概念海报。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简平面平涂图形，几何圆环与色块边缘精准利落，摒弃写实立体描绘"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "中性灰、纯黑与纯白三阶单色分层，核心纯黑圆面承担最高对比度"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀无影平光，纯粹依靠同心明度阶梯与黑白负形关系构建空间层次"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "同心圆环围绕居中深黑圆核展开，辅以硬朗矩形负形色块形成克制视觉聚焦"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "细微纸张颗粒与轻微套印肌理增添印刷温润感，不掺杂真实物面材质"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "复杂彩色背景与多色渐变"
+    },
+    {
+      "id": "N02",
+      "text": "写实立体光影与细腻表情刻画"
+    },
+    {
+      "id": "N03",
+      "text": "过密同心线条导致画面眩晕失焦"
+    }
+  ],
+  "suitable_for": [
+    "哲思海报",
+    "品牌概念",
+    "封面设计"
+  ],
+  "weak_for": [
+    "节庆插画",
+    "复杂自然景观"
+  ],
+  "known_failures": [
+    "同心圆过密会变成靶心，应让黑洞和手部关系保持清晰。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0123.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0123.json"
+  },
+  "replacement_id": null
+}

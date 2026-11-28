@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0085",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "冷灰叠面",
+  "description": "低饱和冷灰肖像中，多层面孔彼此叠压并轻微扭曲，细腻线条和柔和漫射光把身份异化处理得克制而不喧闹。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "低饱和",
+    "冷色调",
+    "柔光",
+    "超现实",
+    "叠层重影",
+    "疏离感"
+  ],
+  "aliases": [
+    "冷灰叠影",
+    "低饱和重影插画",
+    "layered cold grey",
+    "surreal echo illustration"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以低饱和冷灰、重复叠层轮廓和柔和漫射光表现身份异化的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "细腻数字线稿结合平滑半透明渐层，形体边缘连贯且层层嵌套"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "灰蓝、苍白与中性冷灰构成高度克制的低饱和单冷色系"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀柔和漫射光轻包形体，全程回避高反差硬阴影"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "哑光顺滑的数字微雾肌理，边缘带轻柔半透明叠印感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "同一主体轮廓错位叠加并轻微形变，围绕单一稳定主轴形成节奏焦点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "高饱和商业广告色与强烈撞色"
+    },
+    {
+      "id": "N02",
+      "text": "粗糙版画颗粒与狂野厚涂笔触"
+    },
+    {
+      "id": "N03",
+      "text": "杂乱无序失去主轮廓的过度重影"
+    }
+  ],
+  "suitable_for": [
+    "概念肖像",
+    "心理主题",
+    "封面"
+  ],
+  "weak_for": [
+    "热闹群像",
+    "明亮儿童插画"
+  ],
+  "known_failures": [
+    "轮廓叠加层数过多时会成为无意义重影，应保留一个稳定的主轮廓。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0085.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0085.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0072",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "紫涡藏面",
+  "description": "黑白极简人物被垂直切开，面部藏进紫色漩涡与星点，锐利色块把身份隐匿做成一张冷峻海报。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "矢量",
+    "黑白",
+    "极简",
+    "色块",
+    "紫色锚点",
+    "垂直分割"
+  ],
+  "aliases": [
+    "黑白紫极简海报",
+    "正负形切割风",
+    "monochrome violet poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑白垂直分割、局部紫色漩涡和锐利平面色块表现身份隐匿感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "锐利精准的数字矢量平涂，几何切边干净锋利"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "纯黑与纯白二色搭起高对比骨架，单一高饱和紫色作为视觉锚点"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "去立体化的平面光影处理，纯粹依托黑白明度与紫色块面分层"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "锐利垂直分割线搭配局部圆形旋涡，形成强烈正负形几何对照"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "深黑块面内点缀细密星尘微粒，其余色块保持绝对平整"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "丰富立体渐变与写实表皮质感"
+    },
+    {
+      "id": "N02",
+      "text": "多色杂乱装饰与拥挤背景元素"
+    },
+    {
+      "id": "N03",
+      "text": "模糊手绘笔触削弱矢量锋利边缘"
+    }
+  ],
+  "suitable_for": [
+    "概念海报",
+    "封面",
+    "品牌视觉"
+  ],
+  "weak_for": [
+    "写实风景",
+    "温馨生活照"
+  ],
+  "known_failures": [
+    "极简构图中若加入过多物件，垂直分割的识别度会迅速下降。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0072.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0072.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0102",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "故障饮影",
+  "description": "淡蓝背景上的人物剪影被像素错位和通道分离切碎，数字故障边缘把普通饮料瞬间变成冷静而不安的科技肖像。",
+  "category": "graphic",
+  "tags": [
+    "故障艺术",
+    "像素",
+    "剪影",
+    "冷色调",
+    "高对比",
+    "通道分离",
+    "水平切片"
+  ],
+  "aliases": [
+    "蓝白故障剪影",
+    "冷调像素错位",
+    "glitch silhouette",
+    "chromatic slice art"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以冷蓝白背景、黑色剪影和像素错位边缘表现数字故障不安感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "高反差数字剪影结合水平错位切片与色差偏移，塑造冷静数字故障美学"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "淡蓝冷白洁净底色反衬纯黑主体，断裂边缘渗出极克制的红蓝通道色边"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀扁平高对比明暗，视觉重心聚焦轮廓错位断裂而非三维体积"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "规整像素块、横向扫描细线与轻微模拟信号噪点局部点缀"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "完整清晰的主体大轮廓居中或偏置，故障切口沿水平方向利落截断边缘"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "柔和温润自然主义与传统水彩手绘"
+    },
+    {
+      "id": "N02",
+      "text": "高细节写实背景与丰富复杂光影"
+    },
+    {
+      "id": "N03",
+      "text": "故障切片过宽过碎彻底吞没主体识别轮廓"
+    }
+  ],
+  "suitable_for": [
+    "科技封面",
+    "实验海报",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "古典肖像",
+    "温馨插画"
+  ],
+  "known_failures": [
+    "故障切片过宽会遮住动作和主体，需保留可辨的轮廓与手部关系。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0102.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0102.json"
+  },
+  "replacement_id": null
+}

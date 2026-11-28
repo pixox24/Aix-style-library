@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0150",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "红地长影",
+  "description": "青色树影投向红色地面，孩子在长影中玩耍，扁平互补色把童年黄昏变成带有时间压力的寓言。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "扁平",
+    "撞色",
+    "极简",
+    "色块",
+    "红青互补",
+    "统一长影"
+  ],
+  "aliases": [
+    "红青互补长影海报",
+    "扁平斜向投影矢量",
+    "red cyan long shadow",
+    "complementary flat dusk"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以红色地面、青色树影和孩子剪影表现童年游戏与时光压迫。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简平面矢量色块插画，主体造型高度概括，拉长投影边缘锐利延展"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "饱和暖红与冷冽青色形成高辨识度强互补，纯黑与深青负责压实轮廓重心"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀平涂暮光感，投影完全以纯净平面色块构成而不做写实羽化衰减"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "大尺度低角度长影沿单一斜向整齐拉伸贯穿底面，营造静默流动的时间纵深"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "平滑纯色块面叠加轻微印刷颗粒与纸面微噪，兼具现代几何美与印刷温度"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "多色糖果装饰与杂乱粉彩点缀"
+    },
+    {
+      "id": "N02",
+      "text": "写实立体光影与柔和模糊投影边缘"
+    },
+    {
+      "id": "N03",
+      "text": "投影方向散乱不一破坏斜向韵律"
+    }
+  ],
+  "suitable_for": [
+    "童年主题",
+    "编辑海报",
+    "寓言插画"
+  ],
+  "weak_for": [
+    "复杂室内",
+    "产品展示"
+  ],
+  "known_failures": [
+    "长影方向混乱会削弱时间感，应让主要影子拥有统一消失方向。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0150.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0150.json"
+  },
+  "replacement_id": null
+}

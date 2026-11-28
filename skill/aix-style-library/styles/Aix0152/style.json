@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0152",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "青橙停站",
+  "description": "紫色车辆停在青绿色公路旁，红日和横贯电线把极简几何压成一帧关于旅行停滞的高饱和海报。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "极简",
+    "几何",
+    "撞色",
+    "海报",
+    "青红紫三色",
+    "横向细线"
+  ],
+  "aliases": [
+    "青红紫极简几何海报",
+    "高饱和三色平涂",
+    "teal red purple vector",
+    "tri-color minimalist poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以青绿色背景、红日、紫色车辆和横向电线表现公路旅行中的停滞。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简硬边矢量平涂，所有形态提炼为利落纯粹的几何色块与纤细直线"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "饱和青绿底色、明烈朱红圆点与深紫主块形成主次分明的高纯度三色平衡"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "纯粹平面暮色受光，完全省去复杂渐变过渡、真实投影与光泽反射"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "利落横向细线贯穿极简色面，低位几何主块与高位纯色圆核构成沉静视觉支点"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "纯净无杂色面辅以轻微套印微粒，保持干练复古印刷海报气息"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实商业摄影光泽与精细材质反射"
+    },
+    {
+      "id": "N02",
+      "text": "三色面积均等互相争抢导致主次失衡"
+    },
+    {
+      "id": "N03",
+      "text": "复杂多色渐变与繁琐写实细节"
+    }
+  ],
+  "suitable_for": [
+    "旅行海报",
+    "品牌概念",
+    "编辑插画"
+  ],
+  "weak_for": [
+    "细节丰富的城市图",
+    "柔和肖像"
+  ],
+  "known_failures": [
+    "三种高饱和颜色若面积相等会互相争抢，应让红日和电线承担焦点与秩序。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0152.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0152.json"
+  },
+  "replacement_id": null
+}

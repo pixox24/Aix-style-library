@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0124",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "巨面切柱",
+  "description": "巨大蓝紫面孔被黑色建筑柱切成碎片，顶部微小人物站在其上，橙色天空与极端尺度制造被观察的压迫。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "硬边",
+    "撞色",
+    "海报",
+    "色块",
+    "蓝紫橙",
+    "垂直切割"
+  ],
+  "aliases": [
+    "蓝紫橙切割海报",
+    "巨物尺度平面",
+    "fragmented monolith graphic",
+    "blue orange sliced poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以蓝紫巨面、黑色垂直切柱和橙色天空表现巨物观察者与微小个体。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬边矢量色块结合漫画式轮廓线，分割结构以纯黑剪影呈现"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "冷调蓝紫主色块与暖调橙米底色强烈碰撞，纯黑条带充当刚性骨架"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "利落硬朗的轮廓勾线与齐整垂直切边界定前后层叠关系"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "以平面受光为主并辅以局部柔和色彩过渡，摒弃写实镜面高光与体积暗部"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "等势垂直黑条规律切分硕大背景色面，配合极端大小尺度反差强化压迫张力"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "低密度印刷颗粒叠加于纯净色面，兼具现代平面张力与轻微复古纸感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实皮肤质感与真实材质反光"
+    },
+    {
+      "id": "N02",
+      "text": "碎小元素均匀铺满削弱尺度对比"
+    },
+    {
+      "id": "N03",
+      "text": "切分条带过多导致核心形体难以辨认"
+    }
+  ],
+  "suitable_for": [
+    "概念海报",
+    "奇幻封面",
+    "社会寓言"
+  ],
+  "weak_for": [
+    "温馨生活图",
+    "产品目录"
+  ],
+  "known_failures": [
+    "切柱太多会让巨面不可辨认，应保留一个主眼或主轮廓作为视觉锚点。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0124.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0124.json"
+  },
+  "replacement_id": null
+}

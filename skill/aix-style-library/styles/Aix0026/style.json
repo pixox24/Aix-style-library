@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0026",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "墨绿红线海报",
+  "description": "做旧海报质感的墨绿与鲜红撞色：垂直色条分割画面，黑白主体在高对比中显得冷峻，粗颗粒磨出印刷品的年代感。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "撞色",
+    "高对比",
+    "颗粒",
+    "复古",
+    "墨绿鲜红"
+  ],
+  "aliases": [
+    "墨绿鲜红",
+    "红线分割海报",
+    "deep green red-line poster",
+    "distressed split poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以墨绿背景与鲜红竖条分割、黑白主体高对比表现做旧海报质感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "做旧平涂色块结合粗糙噪点，呈年代感平面海报印刷质感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深沉墨绿底色与锐利鲜红强互补撞色，黑白高对比主体居中突显"
+    },
+    {
+      "id": "F03",
+      "axis": "composition",
+      "tier": "support",
+      "text": "鲜明竖向色条分割画面，上下或左右块面在冷峻秩序中彼此呼应"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "高对比剪影式明暗处理，黑白直接切分而无柔和灰阶过渡"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "做旧纸张纤维与斑驳油墨颗粒肌理，边缘略带印刷磨损感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "光滑无噪点的现代数字渐变"
+    },
+    {
+      "id": "N02",
+      "text": "甜美粉彩配色与柔和淡雅过渡"
+    }
+  ],
+  "suitable_for": [
+    "海报",
+    "封面",
+    "文化主题"
+  ],
+  "weak_for": [
+    "柔和治愈题材"
+  ],
+  "known_failures": [
+    "画面元素过多时撞色会互相抢眼。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0026.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0026.json"
+  },
+  "replacement_id": null
+}

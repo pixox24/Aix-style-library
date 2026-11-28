@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.tmp
+index.*.tmp
+.DS_Store
+.venv/
+
+# Keep this repository focused on the lightweight Skill itself.
+# Large evaluation assets, original reference images, and built ZIP archives
+# belong in external archival storage or GitHub Releases, not Git history.
+/evaluation/
+/releases/
+/web/

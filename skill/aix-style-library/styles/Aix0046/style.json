@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0046",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "紫蓝月夜相依",
+  "description": "月夜下的相依剪影：紫蓝夜色中一轮巨大的暖黄月亮，边缘光勾勒轮廓，日系赛璐璐的柔光把浪漫推向高潮。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "赛璐璐",
+    "剪影",
+    "逆光",
+    "日系",
+    "紫蓝夜色",
+    "浪漫"
+  ],
+  "aliases": [
+    "月夜剪影插画",
+    "紫蓝逆光日系",
+    "moonlit cel silhouette"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以紫蓝夜色与巨大暖黄月亮衬托剪影轮廓的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "日系赛璐璐数字插画，硬边清晰轮廓与平滑色块过渡结合"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深邃紫蓝冷暗基调与高明度暖黄亮区形成经典冷暖对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈背光剪影处理，主体外缘勾勒清亮暖色轮廓光"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "竖幅中心均衡构图，以大比例圆形亮区居中衬托前景主体"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净清透的平滑数字表面，局部亮区附带轻柔辉光"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实摄影光影与复杂表皮纹理"
+    },
+    {
+      "id": "N02",
+      "text": "杂乱零碎的背景元素干扰主剪影"
+    },
+    {
+      "id": "N03",
+      "text": "粗糙暗沉的厚重噪点肌理"
+    }
+  ],
+  "suitable_for": [
+    "情感场景",
+    "封面",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "冷淡题材"
+  ],
+  "known_failures": [
+    "月亮过亮时夜色层次会塌。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0046.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0046.json"
+  },
+  "replacement_id": null
+}

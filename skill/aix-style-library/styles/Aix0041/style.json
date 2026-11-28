@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0041",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "粉紫剪影海报",
+  "description": "鲑鱼粉渐变到深紫的海报式黄昏：人物与城市设施化作深色剪影，大面积留白给渐变做主，安静而有电影感。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "矢量",
+    "剪影",
+    "留白",
+    "电影感",
+    "粉紫渐变"
+  ],
+  "aliases": [
+    "粉紫黄昏海报",
+    "剪影渐变风",
+    "dusk silhouette poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以鲑鱼粉至深紫渐变天色与暗色剪影表现电影感海报的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "矢量平涂剪影与顺滑无痕渐变结合，形体呈极简几何概括"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "鲑鱼粉向深紫平滑过渡的垂直主渐变，搭配纯黑或极暗剪影色块"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈逆光剪影效果，轮廓边缘利落锐利"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "大面积留白交由渐变主导，暗色剪影压低重心营造电影感版式"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净细腻的平滑数字表面，不带明显颗粒与笔触干扰"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实立体细节与繁杂内部纹理"
+    },
+    {
+      "id": "N02",
+      "text": "粗糙颗粒噪点与脏灰暗色"
+    },
+    {
+      "id": "N03",
+      "text": "多光源杂乱照明破坏剪影轮廓"
+    }
+  ],
+  "suitable_for": [
+    "海报",
+    "封面",
+    "氛围视觉"
+  ],
+  "weak_for": [
+    "热闹群像"
+  ],
+  "known_failures": [
+    "渐变方向与剪影需统一光源朝向，否则失真。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0041.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0041.json"
+  },
+  "replacement_id": null
+}

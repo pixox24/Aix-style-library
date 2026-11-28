@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0081",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "冷蓝阴影巨物",
+  "description": "冷蓝灰动画式场景中，微小人物面对被灯光实体化的巨大阴影，清晰线稿与少量红色焦点制造心理恐惧。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "赛璐璐",
+    "线稿",
+    "冷色调",
+    "硬边",
+    "红点聚焦",
+    "压迫感"
+  ],
+  "aliases": [
+    "阴影巨物",
+    "冷蓝赛璐璐",
+    "cold blue shadow",
+    "looming shadow cel"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以冷蓝灰赛璐璐画法、微小人物与实体化巨大阴影表现心理压迫感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "动画式硬边赛璐璐平涂结合利落数字上色，色面干净无杂乱过渡"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "冷蓝灰环境基调搭配纯黑大面积暗影，仅以单点高饱和红色聚焦视线"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "精细清晰闭合线稿勾勒主体轮廓，与实心暗影块面形成虚实对照"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "侧向强定向光将主体或轮廓拉长为夸张实体化硬边投影"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "上方压迫性大尺度暗影与下方极小尺度主体构成极端比例反差"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "平滑赛璐璐色面叠加轻微细密颗粒，保留克制复古动画质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实血腥恐怖与过度生理细节"
+    },
+    {
+      "id": "N02",
+      "text": "暖色明亮日常与轻快糖果配色"
+    },
+    {
+      "id": "N03",
+      "text": "模糊厚涂笔触与松散水彩边缘"
+    }
+  ],
+  "suitable_for": [
+    "动画分镜",
+    "心理概念",
+    "恐怖海报"
+  ],
+  "weak_for": [
+    "温馨亲子",
+    "产品静物"
+  ],
+  "known_failures": [
+    "阴影轮廓过于复杂时会失去实体感，应让巨形边缘一眼可读。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0081.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0081.json"
+  },
+  "replacement_id": null
+}

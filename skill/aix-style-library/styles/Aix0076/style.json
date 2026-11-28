@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0076",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "巨手托屋",
+  "description": "灰绿水面上，一只被橙光照亮的巨手托起倾斜房屋，厚涂概念艺术用巨物与微小人物制造童话般的不安。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "暗调",
+    "超现实",
+    "肌理",
+    "冷色调",
+    "尺度反差",
+    "灰绿橙光"
+  ],
+  "aliases": [
+    "灰绿橙光厚涂",
+    "暗黑童话概念画",
+    "colossal scale concept art"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以灰绿阴郁环境、橙光巨物和微小人类尺度反差表现童话不安感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "粗细笔触交替的数字厚涂，保留奔放概念原画刷痕与层次"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "阴郁低饱和灰绿冷调大环境与局部高饱和橙黄暖光形成唯一焦点"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "中心强暖光聚焦主视觉体，四周渐次沉入压抑阴郁的冷色暗部"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "粗犷厚涂笔触肌理、局部湿润反光与陈旧斑驳质感并存"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "极端尺度反差的居中纵向构图，以庞大主体与微小参照元素拉开宏大纵深"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "平扁无空间深度的纯色平面色块"
+    },
+    {
+      "id": "N02",
+      "text": "可爱明亮的欢快儿童绘本色调"
+    },
+    {
+      "id": "N03",
+      "text": "均匀无重点的多处杂乱亮斑"
+    }
+  ],
+  "suitable_for": [
+    "概念艺术",
+    "奇幻封面",
+    "叙事场景"
+  ],
+  "weak_for": [
+    "极简品牌图标",
+    "温馨日常"
+  ],
+  "known_failures": [
+    "巨物与环境比例失控时，微小人物会失去尺度参照，需保留清楚的地平线。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0076.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0076.json"
+  },
+  "replacement_id": null
+}

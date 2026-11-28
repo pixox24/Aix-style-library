@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0082",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "荒原心火",
+  "description": "深蓝黑荒原里，一个孤独身影走向远方橙红发光体，粗犷厚涂、裂纹地面和单一暖光构成末世般的神秘朝圣。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "暗调",
+    "冷色调",
+    "孤独",
+    "肌理",
+    "冷暖对撞",
+    "末世微光"
+  ],
+  "aliases": [
+    "荒原微光",
+    "末世冷暖厚涂",
+    "wasteland ember",
+    "lone ember painting"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝荒原、中心橙红光源和粗犷厚涂笔触表现末世孤独感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "粗犷数字厚涂，大块干涩刷痕与空气透视层次鲜明"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深蓝黑冷暗基调中嵌入单一高饱和橙红暖光，冷暖冲突强烈"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "集中内发光暖源切开大面积冷暗空间，明暗交界锐利明确"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "龟裂肌理、微尘薄雾与粗糙厚涂笔触强化苍凉粗粝质感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "深远中心透视纵深将小尺度孤立主体引向远方唯一亮源"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮清新日光与柔和粉彩调性"
+    },
+    {
+      "id": "N02",
+      "text": "扁平矢量色块与可爱卡通造型"
+    },
+    {
+      "id": "N03",
+      "text": "过度细腻光滑的商业三维渲染"
+    }
+  ],
+  "suitable_for": [
+    "概念艺术",
+    "科幻封面",
+    "叙事场景"
+  ],
+  "weak_for": [
+    "轻松日常",
+    "室内产品图"
+  ],
+  "known_failures": [
+    "光源过大或地面纹理过密时，孤独行者会失去叙事焦点。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0082.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0082.json"
+  },
+  "replacement_id": null
+}

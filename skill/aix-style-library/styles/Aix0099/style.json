@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0099",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "白立方匿名",
+  "description": "低饱和灰背景中，黑色高领人物的头部被纯白立方体替代，柔和冷光与精确几何阴影把匿名感做成冷峻雕塑。",
+  "category": "3d",
+  "tags": [
+    "3D",
+    "几何",
+    "低饱和",
+    "极简",
+    "冷色调",
+    "冷峻雕塑",
+    "几何置换"
+  ],
+  "aliases": [
+    "冷峻几何雕塑",
+    "黑白极简三维",
+    "minimal cold sculpture",
+    "geometric monolith 3d"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以低饱和灰背景、黑色衣物、白色立方体头部和柔和冷光表现匿名雕塑感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简高精度三维雕塑感渲染，几何转折边界锐利精确且体块纯粹"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和冷灰底调、沉重纯黑暗块与洁净纯白几何亮面构成冷静灰阶"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "克制柔和的冷调侧光在硬朗几何切面上落出清晰规则的明暗投影"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "光滑微冷的石膏或哑光釉面质感，背景隐约带有极轻冷雾漫射"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "居中对称稳固构图，高纯度纯白几何块面成为全画面绝对视觉锚点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "高饱和鲜艳色彩与繁复装饰纹理"
+    },
+    {
+      "id": "N02",
+      "text": "粗糙手绘线条与浓重复古污渍颗粒"
+    },
+    {
+      "id": "N03",
+      "text": "几何块面与主结构割裂成漂浮碎片"
+    }
+  ],
+  "suitable_for": [
+    "概念肖像",
+    "品牌概念",
+    "封面"
+  ],
+  "weak_for": [
+    "热闹叙事场景",
+    "自然风景"
+  ],
+  "known_failures": [
+    "立方体角度和头颈连接若不清楚，会像漂浮道具，需保持雕塑整体性。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0099.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0099.json"
+  },
+  "replacement_id": null
+}

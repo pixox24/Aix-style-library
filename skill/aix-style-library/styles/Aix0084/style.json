@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0084",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "青绿旧科幻",
+  "description": "青绿色统一色调的复古未来室内，旧式设备和窗外城市被清晰线稿框进画中画，冷静、疏离又带一点怀旧。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "线稿",
+    "复古",
+    "冷色调",
+    "克制",
+    "复古未来",
+    "画中画"
+  ],
+  "aliases": [
+    "青绿复古未来",
+    "冷青动画背景",
+    "teal retro future",
+    "retro scifi cel"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以青绿统一色调、旧科技设备和窗框画中画表现复古未来主义的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "清晰线稿配平整数字动画上色，呈现冷静怀旧的赛璐璐背景质感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "青绿与深青灰主导统一冷调，仅以少量淡黄与冷白微光作点缀"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "均细规整的工业制图感轮廓线，配合局部轻微磨损细纹"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "外围冷光与局部扁平柔和冷白亮面共同维持疏离克制的照明"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "规整几何框线形成画中画嵌套结构，分隔前景暗区与远景亮区"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净平滑哑光色面叠加极克制的旧化划痕与轻微颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "高饱和过度刺眼的赛博紫红霓虹"
+    },
+    {
+      "id": "N02",
+      "text": "写实摄影级复杂材质与景深虚化"
+    },
+    {
+      "id": "N03",
+      "text": "粗糙厚重油画笔触与高反差噪点"
+    }
+  ],
+  "suitable_for": [
+    "科幻分镜",
+    "封面",
+    "概念室内"
+  ],
+  "weak_for": [
+    "自然风景",
+    "高动态动作场景"
+  ],
+  "known_failures": [
+    "窗框和设备边缘过多时会让空间变得拥挤，应保留单一视觉窗口。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0084.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0084.json"
+  },
+  "replacement_id": null
+}

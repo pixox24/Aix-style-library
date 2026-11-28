@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0147",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "暗夜守徽",
+  "description": "戴帽风衣人物站在黑暗里，胸口简化徽记成为唯一亮色，粗犷美漫线条把守护与隐秘身份凝成剪影。",
+  "category": "illustration",
+  "tags": [
+    "漫画",
+    "黑白",
+    "剪影",
+    "高对比",
+    "暗调",
+    "粗墨块影",
+    "冷白微光"
+  ],
+  "aliases": [
+    "黑白粗墨美漫剪影",
+    "暗夜硬朗漫画风",
+    "noir ink comic",
+    "monochrome shadow illustration"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以风衣人物剪影、黑白灰美漫线条和简化徽记表现暗夜守护与隐秘身份。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "粗犷硬朗的漫画墨线渲染与大块概括阴影结合，重轮廓气势而轻写实解剖细节"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深黑、冷灰与纯白主导单色冷峻基调，仅于视觉核心点缀一处极简冷白或灰蓝微光"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "厚重果断的黑色轮廓线与大面积纯黑死影块面共同铸就硬派力量感"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "单一锋利侧光精准勾勒外沿轮廓线，不引入浮夸炫目的环境彩光"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "低角度居中构图放大剪影主体体量，四周大片留黑营造深邃隐秘空间"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "粗墨飞白、干脆阴影切块与轻度纸张颗粒保留纸质漫画粗粝质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "现成商业商标或高度雷同的既定IP徽记"
+    },
+    {
+      "id": "N02",
+      "text": "过度写实的肌肉解剖纹理与油腻光泽"
+    },
+    {
+      "id": "N03",
+      "text": "高饱和糖果色彩削弱冷峻暗夜气场"
+    }
+  ],
+  "suitable_for": [
+    "英雄寓言",
+    "漫画封面",
+    "黑色电影"
+  ],
+  "weak_for": [
+    "甜美生活插画",
+    "产品静物"
+  ],
+  "known_failures": [
+    "徽记过于像已有角色会产生串味，应使用抽象几何符号且让剪影成为主角。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0147.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0147.json"
+  },
+  "replacement_id": null
+}

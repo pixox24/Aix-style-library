@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0035",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "青绿水下涂鸦",
+  "description": "水下的涂鸦空间：青绿色调里丁达尔光束自顶部倾泻，朦胧湿画质感让人与涂鸦墙一同漂浮。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "梦幻",
+    "柔光",
+    "冷色调",
+    "肌理",
+    "青绿光束",
+    "湿画法"
+  ],
+  "aliases": [
+    "青绿湿画光束",
+    "丁达尔青绿插画",
+    "teal Tyndall wet-paint",
+    "emerald mist light beams"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以青绿色调与顶部体积光束表现水下涂鸦漂浮感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "数字湿画法晕染插画，笔触松弛柔和、色块边缘自然融散"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "翠绿、深青与墨绿同色系主调，顶部透出清亮黄绿色高光"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "顶部斜射倾泻的体积光束（丁达尔效应），光晕柔和渗透暗部"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "垂直纵深漂浮构图，斜向结构线条引导视线向光源高处延伸"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "流动水晕纹理与斑驳喷绘肌理交叠，通体带有朦胧浸润感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "干燥锐利的硬边矢量轮廓"
+    },
+    {
+      "id": "N02",
+      "text": "高饱和霓虹撞色与生硬写实清晰度"
+    }
+  ],
+  "suitable_for": [
+    "氛围插画",
+    "封面",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "清晰纪实"
+  ],
+  "known_failures": [
+    "水下环境易把细节糊掉，主体轮廓要明确。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0035.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0035.json"
+  },
+  "replacement_id": null
+}

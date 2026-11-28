@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0031",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "暖橙市井街景",
+  "description": "市井生活的暖橙时刻：硬边手绘色块堆叠出密集街区，高饱和冷暖对比与概括性平光让拥挤也有温度。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "暖色调",
+    "硬边",
+    "透视",
+    "色块",
+    "暖橙叠层"
+  ],
+  "aliases": [
+    "暖橙硬边插画",
+    "层叠透视色块",
+    "warm orange block perspective",
+    "layered warm flat art"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以暖橙色块与浅蓝天空对比、层叠街区透视表现市井温度的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "数字手绘硬边色块插画，造型概括利落，兼具手绘温度与几何秩序"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "浓郁暖橙、明黄主调与清透浅蓝冷色区块形成明快饱满的冷暖对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "概括性硬边明暗切分，明快暖亮受光面与简洁清晰的块状投影并置"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "多层次纵深透视构图，密集几何体块由近及远层层堆叠展开"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净平涂色块中保留轻微手绘干笔笔触，避免冰冷机械感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实照片纹理与柔和空气模糊"
+    },
+    {
+      "id": "N02",
+      "text": "暗黑阴郁灰调与压抑低明度配色"
+    }
+  ],
+  "suitable_for": [
+    "城市题材",
+    "编辑插画",
+    "海报"
+  ],
+  "weak_for": [
+    "恐怖暗黑"
+  ],
+  "known_failures": [
+    "细节过密时画面会碎，建议分层概括。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0031.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0031.json"
+  },
+  "replacement_id": null
+}

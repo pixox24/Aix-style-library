@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0012",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "朱日禅意",
+  "description": "日式极简禅意插画：米白墙面大面积留白，朱红大圆如日轮悬于一角，建筑与人物化作深色剪影，细密颗粒带出旧纸般的温润。",
+  "category": "illustration",
+  "tags": [
+    "日系",
+    "极简",
+    "剪影",
+    "留白",
+    "禅意",
+    "朱红圆点"
+  ],
+  "aliases": [
+    "日式红日极简",
+    "日系禅意剪影",
+    "vermilion sun minimal",
+    "japanese zen silhouette"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以米白留白、朱红大圆与深色剪影建筑表现日式极简禅意氛围的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "平涂剪影插画，形体高度概括，色块边缘整体硬朗"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "米白底色、朱红几何主色与深灰黑剪影三色构成，辅以灰蓝暗绿微点缀"
+    },
+    {
+      "id": "F03",
+      "axis": "composition",
+      "tier": "support",
+      "text": "非对称极简布局，大面积留白配一枚醒目的大体量朱红圆形色块"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "简化侧光投下清晰的条状或几何光斑，明暗高度概括"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "support",
+      "text": "中等颗粒噪点覆盖全画，呈现温润的旧纸印刷质感"
+    },
+    {
+      "id": "F06",
+      "axis": "line",
+      "tier": "accent",
+      "text": "轮廓利落无描边，仅以极少量细线交代内部结构"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "照片写实材质与厚重立体肌理"
+    },
+    {
+      "id": "N02",
+      "text": "繁复装饰花纹与高饱和多色堆砌"
+    },
+    {
+      "id": "N03",
+      "text": "满构图拥挤排版与复杂渐变阴影"
+    }
+  ],
+  "suitable_for": [
+    "海报",
+    "封面",
+    "文化视觉",
+    "氛围插画"
+  ],
+  "weak_for": [
+    "写实人像",
+    "繁复热闹场景"
+  ],
+  "known_failures": [
+    "艳丽复杂的题材会被留白与剪影语言简化；大圆元素需要合适落位，否则画面失衡。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0012.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.3.0/Aix0012.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0083",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "红蓝全息巨像",
+  "description": "红蓝交错的废墟场景中，半透明全息巨像高耸于低矮残骸之上，精细环境与自发光数字材质形成反乌托邦奇观。",
+  "category": "3d",
+  "tags": [
+    "3D",
+    "撞色",
+    "高对比",
+    "暗调",
+    "电影感",
+    "全息投影",
+    "自发光"
+  ],
+  "aliases": [
+    "红蓝全息",
+    "全息巨物渲染",
+    "holographic colossus",
+    "red blue hologram 3d"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以红蓝高饱和光源、半透明巨大投影与粗粝废墟环境表现反乌托邦科幻感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "科幻概念三维渲染，半透明全息材质与粗粝实体细节强烈并置"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高饱和冷蓝投影光与浓烈猩红环境光形成极致红蓝互补对撞"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "半透明核心强烈自发光并向周围微尘空气漫射染亮边缘"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "冷硬金属光泽、粗粝哑光质感与细密数字扫描线纹理交错共存"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "低视角大仰角拉伸尺度，巨大发光体凌驾于低矮碎块之上"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "田园柔光与复古手绘水彩风格"
+    },
+    {
+      "id": "N02",
+      "text": "扁平无体积层次的纯平色块"
+    },
+    {
+      "id": "N03",
+      "text": "低对比灰蒙调性与杂乱无轮廓噪点"
+    }
+  ],
+  "suitable_for": [
+    "科幻概念",
+    "游戏场景",
+    "电影海报"
+  ],
+  "weak_for": [
+    "极简生活插画",
+    "儿童绘本"
+  ],
+  "known_failures": [
+    "全息主体细节过碎时会像噪点，应保证轮廓和投影层级清晰。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0083.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0083.json"
+  },
+  "replacement_id": null
+}

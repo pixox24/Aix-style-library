@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0130",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "裂天静坐",
+  "description": "盘腿人物头顶被一道裂缝和闪电刺穿天空，米色留白与蓝黑平涂把禅定的稳定和觉醒的暴烈放在同一条轴上。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "极简",
+    "留白",
+    "禅意",
+    "克制",
+    "米底蓝黑",
+    "锐利裂隙"
+  ],
+  "aliases": [
+    "米白极简禅意海报",
+    "蓝黑裂隙矢量",
+    "minimalist rupture vector",
+    "zen beige graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以盘腿姿态、天空裂缝和米色留白表现静定与突然觉醒的极简海报。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简矢量线条与纯净平涂填色结合，动态裂隙边缘犀利而主形轮廓沉稳"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "温润米色大面积留白、深蓝黑沉稳主块与局部冷蓝微光构成极简克制配色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "弱化立体光影塑造，仅借高对比明暗裂线与硬朗轮廓传达瞬间冲击感"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "严谨的居中垂直轴线串联底部稳固形态与上方锐利裂口，四周大面积留白承担呼吸感"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "细腻平顺纸面底纹配极轻印刷微粒，不掺入写实大气细节"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "繁复写实自然环境细节"
+    },
+    {
+      "id": "N02",
+      "text": "浮夸电影式爆炸粒子与强发光特效"
+    },
+    {
+      "id": "N03",
+      "text": "裂隙过宽导致整幅画面被生硬割裂"
+    }
+  ],
+  "suitable_for": [
+    "冥想海报",
+    "精神主题",
+    "编辑封面"
+  ],
+  "weak_for": [
+    "群像叙事",
+    "写实室内"
+  ],
+  "known_failures": [
+    "裂缝过宽会把画面切断，应保持细长方向和人物中心轴的连续。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0130.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0130.json"
+  },
+  "replacement_id": null
+}

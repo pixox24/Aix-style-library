@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0100",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "雾蓝双影",
+  "description": "雾蓝青绿色空间里，人物与墙上巨大模糊影子保持距离，柔和喷枪和水彩般渐层把孤独画成安静的灵魂回声。",
+  "category": "painting",
+  "tags": [
+    "水彩",
+    "低饱和",
+    "冷色调",
+    "柔和",
+    "孤独",
+    "雾化双影",
+    "柔焦渐层"
+  ],
+  "aliases": [
+    "雾蓝柔焦双影",
+    "冷青雾感晕染",
+    "misty double shadow",
+    "foggy teal watercolor"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以雾蓝青绿色、柔焦人物和巨大模糊影子表现内省孤独感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "柔和数字绘画结合细腻喷枪雾化与水彩湿染边缘，形体边界轻柔晕开"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和雾蓝与灰青单色调配浅灰白薄雾，整体冷清克制无跳脱亮彩"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "朦胧均匀漫射光笼罩空间，放大投影边缘极度柔化且无硬朗切线"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "轻盈雾化渐变、柔焦虚化质感叠加极轻微细密纸纹颗粒"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "精致小尺度清晰实体与后方巨大朦胧虚影拉开距离，构成双重尺度回声"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "锐利硬边矢量海报与高反差剪影"
+    },
+    {
+      "id": "N02",
+      "text": "高饱和赛博霓虹与浓烈暖色冲突"
+    },
+    {
+      "id": "N03",
+      "text": "投影边缘过实过锐喧宾夺主变成第二个实体"
+    }
+  ],
+  "suitable_for": [
+    "情绪插画",
+    "音乐封面",
+    "叙事概念"
+  ],
+  "weak_for": [
+    "信息图",
+    "动作场面"
+  ],
+  "known_failures": [
+    "影子过于具体会变成第二个主体，需保持模糊和略大于现实的关系。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0100.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0100.json"
+  },
+  "replacement_id": null
+}

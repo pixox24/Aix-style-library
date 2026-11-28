@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0032",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "蓝白巨物透视",
+  "description": "双色极限的巨物感：米白背景上深蓝剪影，对角线与夸张比例制造压迫感，纯平光无渐变的矢量海报语言。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "矢量",
+    "透视",
+    "极简",
+    "剪影",
+    "蓝白双色",
+    "巨物比例"
+  ],
+  "aliases": [
+    "蓝白双色透视",
+    "深蓝米白极简",
+    "two-tone indigo giant",
+    "minimal blue-white perspective"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以米白背景与深蓝剪影的夸张大比例表现双色极简海报感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简矢量平涂插画，无外轮廓描边，形体全由锐利硬边色块构成"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "暖米白纯净底色与深钴蓝剪影极简双色构成，偶以浅蓝作投影层次"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "纯粹平光无体积渐变，仅以简洁的浅蓝几何投影交代空间受光方向"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "倾斜对角线与极端近大远小比例构图，营造宏阔而克制的体量压迫感"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "平整无噪点的干净数字平面质感，线条与转折锋利克制"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "多色复杂渐变与高饱和繁杂配色"
+    },
+    {
+      "id": "N02",
+      "text": "写实表面材质、手绘笔触与粗糙颗粒"
+    }
+  ],
+  "suitable_for": [
+    "海报",
+    "品牌视觉",
+    "封面"
+  ],
+  "weak_for": [
+    "柔和题材"
+  ],
+  "known_failures": [
+    "双色限制下复杂主体易糊成块，需简化形体。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0032.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0032.json"
+  },
+  "replacement_id": null
+}

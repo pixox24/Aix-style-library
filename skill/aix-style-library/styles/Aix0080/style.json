@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0080",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "暗室希望光",
+  "description": "深灰暗室里一束金色光柱从高处落下，粗糙墙面和光中浮现的开放景象，把希望做成象征主义海报的唯一叙事。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "暗调",
+    "高对比",
+    "硬光",
+    "电影感",
+    "金色光柱",
+    "象征主义"
+  ],
+  "aliases": [
+    "金色光柱海报",
+    "暗室象征主义",
+    "golden light beam poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以极暗空间、单一金色光柱和光中开放意象表现象征主义希望海报的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "象征主义概念海报式数字绘画，形体高度概括且光影叙事锋利"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "极暗深灰黑冷沉基底与单一高饱和金黄光束形成极端明暗冷暖对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "单一体积光柱斜向穿透漆黑空间，光束覆盖区明度骤然提亮"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "强对角斜向光束贯穿暗部，将视觉重心利落引向高处明亮焦点"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "粗砺斑驳的暗部颗粒表面与光束内悬浮的细微尘埃光点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "多光源繁杂霓虹破坏单一光柱叙事"
+    },
+    {
+      "id": "N02",
+      "text": "通透明亮的欢快商业广告感"
+    },
+    {
+      "id": "N03",
+      "text": "平扁无纵深的纯矢量色块平涂"
+    }
+  ],
+  "suitable_for": [
+    "公益概念海报",
+    "叙事插画",
+    "封面"
+  ],
+  "weak_for": [
+    "欢快商业广告",
+    "纯色图标"
+  ],
+  "known_failures": [
+    "象征物过多会削弱光柱的叙事中心，光中只保留一个明确意象。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0080.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0080.json"
+  },
+  "replacement_id": null
+}

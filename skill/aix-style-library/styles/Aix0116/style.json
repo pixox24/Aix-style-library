@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0116",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "烟发浮思",
+  "description": "淡蓝背景中的侧脸向上长出黑色烟发，柔和渐变将忧郁思绪扩展成无重力的星云形态。",
+  "category": "painting",
+  "tags": [
+    "插画",
+    "低饱和",
+    "冷色调",
+    "柔和",
+    "留白",
+    "轻盈雾流",
+    "诗意渐变"
+  ],
+  "aliases": [
+    "淡蓝轻雾插画",
+    "清冷升腾渐变",
+    "blue mist reverie",
+    "soft monochrome drift"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以淡蓝留白、侧脸和向上飘散的黑色烟发表现思绪无边的诗性插画。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "柔边数字绘画结合纤细克制轮廓线，深色流动形态呈轻盈雾化渐隐而非写实硬物"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "淡天蓝、浅灰白与沉静炭黑构成清爽低饱和冷调单色关系"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀柔和清冷漫射光，暗色流雾边缘以顺滑渐变替代强烈高光"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "细腻薄雾羽化、极轻柔颗粒与大面积清透纸面留白"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "清晰主体轻稳锚定下部，深色半透雾流沿垂直轴线向上飘散拉出呼吸感负空间"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "高饱和霓虹强光与浓烈暖色冲突"
+    },
+    {
+      "id": "N02",
+      "text": "硬朗金属机械质感与粗重版画刻痕"
+    },
+    {
+      "id": "N03",
+      "text": "深色雾流过实过重失去向上消散的轻盈感"
+    }
+  ],
+  "suitable_for": [
+    "诗意封面",
+    "心理插画",
+    "冥想视觉"
+  ],
+  "weak_for": [
+    "热闹动作场面",
+    "产品广告"
+  ],
+  "known_failures": [
+    "烟发过于厚重会像普通头发，应保持透明层次和向上消散的尾部。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0116.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0116.json"
+  },
+  "replacement_id": null
+}

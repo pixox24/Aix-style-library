@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0105",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "赤潮漩涡头",
+  "description": "赤红背景与黄绿色几何纹理卷成漩涡，人物头部被黑色烟团替代，粗线条表现主义把焦虑变成可见的气流。",
+  "category": "painting",
+  "tags": [
+    "手绘",
+    "线稿",
+    "高对比",
+    "撞色",
+    "肌理",
+    "表现主义",
+    "粉笔质感"
+  ],
+  "aliases": [
+    "赤潮漩涡",
+    "赤红表现主义",
+    "red vortex expressionism",
+    "crimson chalk swirl"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以赤红漩涡纹理、黑烟化头部和粗犷线条表现表现主义焦虑感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "粗犷表现主义手绘线条结合粗糙不透明平涂与粉笔炭笔般干擦肌理"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "浓烈赤红橙底色对撞沉重纯黑块面，穿插刺目黄绿不规则纹路制造焦灼冲突"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "粗重顿挫的狂放手绘轮廓线与反复绕转的螺旋线束强化张力"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "扁平强反差色彩对照，摒弃写实光滑体积光影"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "support",
+      "text": "炭笔粉笔干涩摩擦痕迹、颗粒粗糙纸面与刮擦笔痕鲜明外露"
+    },
+    {
+      "id": "F06",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "居中稳固纵向主形被高密度旋转涡流纹样紧紧环绕，动势向核心汇聚"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "光滑精致的商业三维与洁净矢量插画"
+    },
+    {
+      "id": "N02",
+      "text": "低对比柔和粉彩与平静淡雅配色"
+    },
+    {
+      "id": "N03",
+      "text": "旋转线条失控覆盖全画面导致主次混淆"
+    }
+  ],
+  "suitable_for": [
+    "心理海报",
+    "音乐封面",
+    "表现主义插画"
+  ],
+  "weak_for": [
+    "轻松儿童题材",
+    "产品展示"
+  ],
+  "known_failures": [
+    "漩涡线条如果覆盖主体全身会显得混乱，应让头部区域成为唯一高密度中心。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0105.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0105.json"
+  },
+  "replacement_id": null
+}

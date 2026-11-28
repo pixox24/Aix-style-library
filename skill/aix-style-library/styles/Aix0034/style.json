@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0034",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "红蓝淹没时刻",
+  "description": "被工作淹没的红色时刻：大面积鲜红背景里的深蓝与米白主体，屏幕冷光照亮脸庞，压迫感直白而有力。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "厚涂",
+    "撞色",
+    "高对比",
+    "肌理",
+    "红蓝压迫"
+  ],
+  "aliases": [
+    "红蓝压迫厚涂",
+    "赤红撞色插画",
+    "crimson-blue overwhelmed",
+    "intense red-indigo impasto"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以鲜红背景与深蓝主体的强对比表现被淹没感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "厚涂质感数字绘画，笔触厚重外露、情绪张力强烈"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "大面积高饱和鲜红衬底与深靛蓝主体强烈撞色，辅以少量米白冷光提亮"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "冷色局部底光自下而上集中打亮主体受光面，形成剧烈冷暖明暗反差"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "中心向心包围构图，密集层叠的视觉元素从四周向中心挤压收束"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "略显粗粝的刷痕与颗粒肌理，强化焦灼直白的手绘质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "柔和明亮的治愈粉彩色调"
+    },
+    {
+      "id": "N02",
+      "text": "光滑平整的无笔触数字矢量风格"
+    }
+  ],
+  "suitable_for": [
+    "情绪海报",
+    "社媒配图",
+    "编辑插画"
+  ],
+  "weak_for": [
+    "轻松题材"
+  ],
+  "known_failures": [
+    "文件堆细节过多时易崩，建议概括处理。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0034.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0034.json"
+  },
+  "replacement_id": null
+}

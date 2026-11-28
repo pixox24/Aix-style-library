@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0040",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "红绿俯视群像",
+  "description": "俯视人群中的孤独坐标：红绿对比的厚涂笔触铺满画面，密集人海的中心留出一块安静的空白。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "厚涂",
+    "撞色",
+    "孤独",
+    "肌理",
+    "红绿对比",
+    "正俯视"
+  ],
+  "aliases": [
+    "红绿厚涂俯视",
+    "孤独中心俯视",
+    "red-green top-down impasto",
+    "isolated center overhead"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以红绿厚涂笔触与俯视群像表现孤独感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "数字手绘厚涂插画，笔触饱满松弛、色块边缘具自然手工感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深翠绿与墨绿底色配砖红、棕褐与米白点状色块，呈克制红绿互补撞色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀柔和漫射平光，弱化方向性投影，画面层次依赖色相与笔触区分"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "垂直正俯视满铺构图，密集重复的小单元环绕中心留白区域并孤立单一焦点"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "细腻颗粒噪点与可见画笔堆叠肌理，呈现温润画布绘画质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "锋利硬边纯矢量色块与机械规整线条"
+    },
+    {
+      "id": "N02",
+      "text": "强烈戏剧性硬光与锐利深重投影"
+    }
+  ],
+  "suitable_for": [
+    "叙事插画",
+    "编辑插画",
+    "封面"
+  ],
+  "weak_for": [
+    "极简风格"
+  ],
+  "known_failures": [
+    "人群过密时中心主体易淹没，需留白。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0040.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0040.json"
+  },
+  "replacement_id": null
+}

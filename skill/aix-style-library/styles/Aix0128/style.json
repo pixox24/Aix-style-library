@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0128",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "百面阶梯",
+  "description": "人物站在楼梯中央，漂浮的人脸像社会回声包围四周，蓝黑白漫画线条把孤独个体推入无数凝视。",
+  "category": "illustration",
+  "tags": [
+    "漫画",
+    "线稿",
+    "冷色调",
+    "透视",
+    "孤独",
+    "蓝黑白三色",
+    "重复节奏"
+  ],
+  "aliases": [
+    "蓝黑白漫画线条",
+    "重复意象压迫感",
+    "blue monochrome comic",
+    "repetitive graphic perspective"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以蓝黑白楼梯、重复漂浮面孔和孤立人物表现社会压力与个体迷失。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "清晰漫画线稿结合克制平涂块面，重复环绕元素以高度概括的符号化造型呈现"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "冷蓝基底、纯黑重色块与纯白高亮面构成严密有限三色体系"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "稳定而略带手工轻微抖动的黑色勾线清晰界定层级，兼顾秩序与焦虑感"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀冷调平光，不引入戏剧性写实立体阴影破坏漫画平面感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "强烈纵深几何透视线牵引视线，四周密集重复的简化符号环抱中央单一焦点"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "细密纸张颗粒与克制印刷套印微偏强化独立漫画印刷韵味"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "每个重复元素过度写实细描造成视觉过载"
+    },
+    {
+      "id": "N02",
+      "text": "高饱和糖果色与欢快暖色调"
+    },
+    {
+      "id": "N03",
+      "text": "无序堆砌破坏纵深主路径与中心焦点"
+    }
+  ],
+  "suitable_for": [
+    "社会寓言",
+    "心理封面",
+    "漫画概念"
+  ],
+  "weak_for": [
+    "产品静物",
+    "自然风景摄影"
+  ],
+  "known_failures": [
+    "重复脸过多会变成杂乱纹理，应设置清晰层级和一条可读楼梯路径。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0128.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0128.json"
+  },
+  "replacement_id": null
+}

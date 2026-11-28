@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0059",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑白蝶化升腾",
+  "description": "黑白版画中的蝶化升腾：锁链束缚的坐姿之上，头部化为一群飞散的蝴蝶，繁复排线带着哥特式的静穆。",
+  "category": "illustration",
+  "tags": [
+    "版画",
+    "黑白",
+    "排线",
+    "高对比",
+    "哥特",
+    "墨水线稿",
+    "升腾动势"
+  ],
+  "aliases": [
+    "黑白排线版画",
+    "哥特墨水蚀刻",
+    "monochrome ink engraving"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑白排线版画质感与飞散蝶群表现升腾意象的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "黑白钢笔墨水结合传统蚀刻版画质感，线条锋利精致"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "纯粹黑白灰单色体系，依靠黑白面积比例制造极高对比"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "繁复交错的平行排线与细密点刻精确界定形体转折"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈高对比明暗塑造，以黑密白疏的排线密度区分体块受光"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "support",
+      "text": "干涩微粗的版画油墨触感叠合细微纸面颗粒"
+    },
+    {
+      "id": "F06",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "强烈垂直升腾构图，底部厚重凝实而上方渐次轻盈飞散"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "彩色元素与多色渐变渗透"
+    },
+    {
+      "id": "N02",
+      "text": "光滑平扁的无笔触数字色块"
+    },
+    {
+      "id": "N03",
+      "text": "低对比灰蒙蒙的模糊雾感"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "文化主题"
+  ],
+  "weak_for": [
+    "轻快日常"
+  ],
+  "known_failures": [
+    "排线过密时蝴蝶群易糊成团。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0059.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0059.json"
+  },
+  "replacement_id": null
+}

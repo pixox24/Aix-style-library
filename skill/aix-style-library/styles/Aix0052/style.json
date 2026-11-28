@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0052",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "深蓝夜半手机",
+  "description": "夜半的桌面剧场：深蓝暗调里一只手伸向发光的手机，植物盆栽静静陪着一场无人知晓的失眠。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "硬边",
+    "暗调",
+    "冷色调",
+    "孤独",
+    "局部粉光"
+  ],
+  "aliases": [
+    "深蓝局部粉光",
+    "深夜特写插画",
+    "midnight blue glow"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝暗调与手机局部光表现夜半失眠感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "数字平涂结合清晰硬边线稿，造型干净克制"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深蓝冷暗基底搭配柔亮粉色局部受光与炭灰暗色块"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "单一近距局部发光照明，仅提亮焦点边缘并让外围沉入深影"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "近景特写对角线构图，简洁环境元素沿对角节奏有序铺陈"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "平滑色块表面叠加轻微数字暗部噪点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮均匀的多光源白昼照明"
+    },
+    {
+      "id": "N02",
+      "text": "喧闹拥挤的高饱和多彩场景"
+    },
+    {
+      "id": "N03",
+      "text": "厚重油画笔触与粗糙颗粒"
+    }
+  ],
+  "suitable_for": [
+    "氛围插画",
+    "社媒配图",
+    "故事分镜"
+  ],
+  "weak_for": [
+    "明亮题材"
+  ],
+  "known_failures": [
+    "屏幕内容需简化，避免乱码。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0052.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0052.json"
+  },
+  "replacement_id": null
+}

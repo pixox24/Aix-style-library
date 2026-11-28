@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0024",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "美漫动感瞬间",
+  "description": "美式漫画式的高光时刻：厚涂笔触与硬边块面结合，深蓝底色衬托黑白高对比的动势，对角线凝固力量与速度。",
+  "category": "illustration",
+  "tags": [
+    "漫画",
+    "厚涂",
+    "高对比",
+    "硬光",
+    "冷色调",
+    "美漫动势"
+  ],
+  "aliases": [
+    "美漫动势",
+    "高反差美漫厚涂",
+    "american comic motion",
+    "dynamic bold impasto"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝底色与黑白高对比动势表现美漫力量感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "美式漫画风格数字厚涂，以利落硬边块面与劲道笔触塑造体积"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深钴蓝暗底衬托纯粹黑白高对比主体，局部点缀明黄与亮白能量色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "戏剧性强硬光照明，高光锐利集中在受光转折面，暗部压成大块深影"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "倾斜对角线动势构图，拉出强烈的速度张力与力量感"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净利落的干刷块面质感，偶带飞白与动势速写痕迹"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "均匀柔光与细腻光滑的写实过渡"
+    },
+    {
+      "id": "N02",
+      "text": "甜美低对比粉彩与糖果配色"
+    }
+  ],
+  "suitable_for": [
+    "运动海报",
+    "漫画封面",
+    "游戏视觉"
+  ],
+  "weak_for": [
+    "安静日常题材"
+  ],
+  "known_failures": [
+    "动态过大时肢体结构易变形，需在提示中明确姿态。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0024.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0024.json"
+  },
+  "replacement_id": null
+}

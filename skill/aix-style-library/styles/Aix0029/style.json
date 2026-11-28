@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0029",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "紫蓝鱼眼透视",
+  "description": "3D 渲染式的鱼眼透视：紫蓝渐变里夸张的透视把前景推向极致，金属与路面质感写实又冷峻。",
+  "category": "3d",
+  "tags": [
+    "3D",
+    "透视",
+    "冷色调",
+    "逆光",
+    "剪影",
+    "鱼眼镜头",
+    "紫蓝渐变"
+  ],
+  "aliases": [
+    "鱼眼3D渲染",
+    "紫蓝鱼眼渲染",
+    "fisheye 3d render",
+    "purple-blue wide angle"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以紫蓝渐变与鱼眼式夸张透视表现 3D 渲染质感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "写实物理 3D 渲染质感，精确材质反射与光学浅景深虚化"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深邃紫蓝至暮青渐变主调，整体色彩冷峻克制"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈逆光塑造半剪影主体，清晰冷色轮廓光勾勒形体边缘"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "鱼眼广角极端透视畸变，前景体量夸张放大并制造弧形空间张力"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "精细微表面物理肌理，兼具冷冽镜面高光与细腻磨砂粗糙度反差"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "扁平手绘卡通平涂与粗黑描边"
+    },
+    {
+      "id": "N02",
+      "text": "高饱和杂乱霓虹配色与过度糖果色调"
+    }
+  ],
+  "suitable_for": [
+    "概念视觉",
+    "运动海报",
+    "封面"
+  ],
+  "weak_for": [
+    "扁平图形设计"
+  ],
+  "known_failures": [
+    "鱼眼变形过度时主体易迷失。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0029.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0029.json"
+  },
+  "replacement_id": null
+}

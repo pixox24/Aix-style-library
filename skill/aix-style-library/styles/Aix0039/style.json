@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0039",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "灰调镜前自拍",
+  "description": "低饱和灰调下的镜前瞬间：赛璐璐平涂结合轻微噪点纸张质感，硬边光影与镜面反射把日常自拍变成安静的漫画分镜。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "赛璐璐",
+    "低饱和",
+    "纸纹",
+    "克制",
+    "灰调分镜",
+    "框中框"
+  ],
+  "aliases": [
+    "低饱和赛璐璐",
+    "灰调漫画分镜",
+    "muted cel-shaded frame",
+    "desaturated grey manga"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以低饱和灰调与镜面反射表现安静日常分镜感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "赛璐璐清晰线稿平涂结合轻微噪点，呈安静的纸面漫画印刷质感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和冷灰与中性灰阶为主调，局部点缀极克制的淡暖粉与浅杏色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "柔和漫射光配少量利落硬边投影，视觉焦点区域微微提亮且反差克制"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "框中框嵌套分镜构图，利用画框界线将双层对称或反射层次并置"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "细腻微噪点与柔和哑光纸纹肌理，消解数码平涂的生硬感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "高饱和霓虹配色与强烈刺眼高光"
+    },
+    {
+      "id": "N02",
+      "text": "厚重堆叠的写实油画厚涂与粗犷笔触"
+    }
+  ],
+  "suitable_for": [
+    "日常插画",
+    "漫画分镜",
+    "社媒配图"
+  ],
+  "weak_for": [
+    "宏大场景"
+  ],
+  "known_failures": [
+    "镜面反射内容过多时易乱，保持反射简洁。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0039.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0039.json"
+  },
+  "replacement_id": null
+}

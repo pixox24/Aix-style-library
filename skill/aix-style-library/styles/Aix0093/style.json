@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0093",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "彩烟思绪",
+  "description": "暗色背景里，人物头顶的彩色烟雾向上流动成梦境，细腻厚涂把蓝黄橙紫混合成有体积的想象力。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "暗调",
+    "梦幻",
+    "超现实",
+    "撞色",
+    "彩色气雾",
+    "流动体积"
+  ],
+  "aliases": [
+    "暗底彩雾厚涂",
+    "梦境彩流绘画",
+    "colored mist painting",
+    "luminous vapor art"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以暗色背景、人物上方流动彩烟和细腻厚涂体积感表现思绪具象化的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "细腻数字厚涂，半透明流动气雾层次柔润且具清晰牵引方向"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深蓝黑暗底中交融蓝、明黄、暖橙与紫罗兰高饱和鲜亮彩雾"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "彩色流雾内部自带柔和微光，主体暗部则保持低照度沉稳压暗"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "柔润蓬松的半透明体积雾感与细腻可见的数字厚涂笔触并存"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "沉稳主体落于下方，绚丽气雾流沿上方侧向大面积舒展占据视觉重心"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "扁平无体积层次的硬边矢量色块"
+    },
+    {
+      "id": "N02",
+      "text": "明亮白底或苍白乏味的单一背景"
+    },
+    {
+      "id": "N03",
+      "text": "混色发灰发脏或无方向散乱堆砌"
+    }
+  ],
+  "suitable_for": [
+    "概念封面",
+    "音乐视觉",
+    "梦境插画"
+  ],
+  "weak_for": [
+    "技术图表",
+    "写实产品照"
+  ],
+  "known_failures": [
+    "彩烟颜色混合过脏或扩散无方向时，思绪的形态会失去可读性。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0093.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0093.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0025",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "粉蓝流体共生",
+  "description": "超现实的人体与海洋流体共生：青蓝色调中缠绕粉色流体，圆润硬边平涂与极简背景，梦幻而静谧。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "矢量",
+    "超现实",
+    "梦幻",
+    "扁平",
+    "粉蓝流体"
+  ],
+  "aliases": [
+    "流体共生",
+    "粉蓝超现实平涂",
+    "fluid surreal vector",
+    "pastel cyan-pink organic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以青蓝主体与缠绕的粉色流体表现超现实共生意象的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬边矢量平涂插画，形体与曲线轮廓圆润流畅、高度概括"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "青蓝主调配柔和粉色曲线色带，深靛蓝与暖米色作为纯净背景"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "纯净平光处理，省略复杂投影，仅以相邻色块的明度差划分层次"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "框式或侧向近景构图，柔韧流态曲线与主体有机缠绕融合"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "光滑洁净的数字平面质感，局部带极简高光线条呈现液态光泽"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实立体光影与复杂环境反射"
+    },
+    {
+      "id": "N02",
+      "text": "粗糙颗粒噪点与干枯厚涂笔触"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "品牌视觉"
+  ],
+  "weak_for": [
+    "纪实题材"
+  ],
+  "known_failures": [
+    "流体形态易生成杂乱，需明确流线走向。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0025.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0025.json"
+  },
+  "replacement_id": null
+}

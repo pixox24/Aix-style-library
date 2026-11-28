@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0141",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "巨眼紫监",
+  "description": "巨大紫色眼睛占满背景，微小人物站在其前方，线条平涂和黑白高光制造全景监视般的压迫。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "线稿",
+    "色块",
+    "剪影",
+    "高对比",
+    "紫黑白",
+    "巨物尺度"
+  ],
+  "aliases": [
+    "紫黑白巨物线条海报",
+    "极简尺度压迫图形",
+    "violet monochrome graphic",
+    "colossal circle scale poster"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以巨大紫色眼睛、微小人物和黑白线条表现被注视与监视压力。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "利落黑色线稿与大面积平面色块结合，巨幅背景图形边缘清晰而前景主体高度剪影化"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高辨识度紫色主底搭配纯黑重色主体与锐利纯白高光，构成冷峻三色体系"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "平面无影基调配局部纯粹白色高光切块，避免真实湿润反光与立体体积暗部"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "占据画面的巨大圆形几何结构与底部极小尺度剪影并置，建立强烈俯视压迫比例"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "少量印刷颗粒、细腻线稿肌理与平整色面交织出独立海报质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "过度写实的生物湿润反光与微细纹理"
+    },
+    {
+      "id": "N02",
+      "text": "温暖明快的多彩生活化配色"
+    },
+    {
+      "id": "N03",
+      "text": "前景与背景尺度接近削弱巨物压迫感"
+    }
+  ],
+  "suitable_for": [
+    "心理海报",
+    "社会寓言",
+    "奇幻封面"
+  ],
+  "weak_for": [
+    "产品摄影",
+    "轻快日常"
+  ],
+  "known_failures": [
+    "巨眼细节过多会转成恐怖写实，应保留图形化虹膜和清晰人物比例。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0141.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0141.json"
+  },
+  "replacement_id": null
+}

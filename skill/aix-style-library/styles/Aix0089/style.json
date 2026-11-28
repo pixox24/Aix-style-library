@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0089",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "蓝黑光影格",
+  "description": "蓝黑光影实验被收进网格小格：剪影、逆光和发光纹理彼此并置，像一组冷静的神秘视觉样本。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "单色",
+    "冷色调",
+    "剪影",
+    "逆光",
+    "网格分格",
+    "光影实验"
+  ],
+  "aliases": [
+    "蓝黑网格光影",
+    "冷调光影样本",
+    "blue shadow grid",
+    "monochrome light grid"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以蓝黑冷色、网格分镜和极端剪影光效表现神秘光影实验的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "概念平面实验风，将极端剪影、发光肌理与抽象明暗并置呈现"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深邃幽蓝、纯黑与高反差冷白构成高度克制的冷调单色体系"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "融合强烈逆光、窄缝切光与局部微弱发光，形成多元明暗对照"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "规整几何网格划分为独立小格，每格形态各异却共享统一光影语法"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "薄雾漫射、细密胶片颗粒与抽象蚀刻纹理在暗部轻盈叠加"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "暖色糖果配色与欢快高彩度调性"
+    },
+    {
+      "id": "N02",
+      "text": "单一写实连续风景与常规纪实照"
+    },
+    {
+      "id": "N03",
+      "text": "各分格色调失控的杂乱图片拼贴"
+    }
+  ],
+  "suitable_for": [
+    "视觉研究",
+    "封面",
+    "概念板"
+  ],
+  "weak_for": [
+    "单一写实肖像",
+    "信息图"
+  ],
+  "known_failures": [
+    "分格之间若没有统一的蓝黑光影逻辑，会像随机图片拼贴。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0089.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0089.json"
+  },
+  "replacement_id": null
+}

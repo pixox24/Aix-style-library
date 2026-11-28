@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0060",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "青色思绪线条",
+  "description": "思绪具象为发光的线团：深色人群背景前，一团青色乱线勾勒出头部轮廓，孤独又躁动的数字时代画像。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "线稿",
+    "暗调",
+    "霓虹",
+    "孤独",
+    "发光线团",
+    "荧光青"
+  ],
+  "aliases": [
+    "青色发光线团",
+    "暗调光轨插画",
+    "cyan glowing scribbles"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深色背景与青色发光线条表现思绪具象化的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "高明度自发光线条叠加暗调氛围绘画的混合数字技法"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "极暗黑绿基底搭配高饱和亮青色发光线条，色彩高度聚焦"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "细密缠绕的动态游丝光轨勾勒出躁动而鲜明的中心轮廓"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "中心线团呈强烈自发光照明，外围景深背景压暗退后"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "support",
+      "text": "居中聚焦构图，以大幅虚化的深暗背景反衬中心动态光轨"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "柔散霓虹光晕叠合细密暗部胶片微粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮高调的平面卡通平涂"
+    },
+    {
+      "id": "N02",
+      "text": "大面积硬边不透明色块堆积"
+    },
+    {
+      "id": "N03",
+      "text": "清晰锐利抢夺焦点的繁杂背景"
+    }
+  ],
+  "suitable_for": [
+    "概念视觉",
+    "封面",
+    "情绪插画"
+  ],
+  "weak_for": [
+    "温馨日常"
+  ],
+  "known_failures": [
+    "线条过密时轮廓易碎，保持头型可辨。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0060.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0060.json"
+  },
+  "replacement_id": null
+}

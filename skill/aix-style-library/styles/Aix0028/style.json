@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0028",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "荧光绿霓虹夜行",
+  "description": "霓虹夜色里的独行：黑色夜景中荧光绿与紫罗兰的光带铺向远方，雾气与地面反光拉出强纵深。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "霓虹",
+    "暗调",
+    "透视",
+    "赛博朋克",
+    "荧光绿",
+    "雾光"
+  ],
+  "aliases": [
+    "荧光绿霓虹",
+    "霓虹雾光透视",
+    "neon green mist walk",
+    "violet-lime night glow"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑底荧光绿与紫色光带铺陈纵深夜景的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "数字氛围绘画，柔和发光晕染与利落深色剪影有机结合"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深黑暗底衬托高饱和荧光绿与紫罗兰霓虹色带，冷调光感锐利"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "定向长光束穿透低能见度雾气，形成鲜明辉光衰减与逆光边缘"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "强一点透视纵深构图，平行光带引导视线向深处消失点收束"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "湿润镜面反射与柔和雾气颗粒叠加，营造潮湿迷离的光影肌理"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮温暖日光调与均匀平光"
+    },
+    {
+      "id": "N02",
+      "text": "写实纪实街拍质感与清晰白昼细节"
+    }
+  ],
+  "suitable_for": [
+    "夜景海报",
+    "音乐视觉",
+    "科幻题材"
+  ],
+  "weak_for": [
+    "明亮白天场景"
+  ],
+  "known_failures": [
+    "光带过多时画面易糊，需控制光源数量。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0028.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0028.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0127",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "墨升彩涡",
+  "description": "黑色墨滴从人物头顶升向彩色漩涡，蓝绿背景衬托红黄蓝终点，把沉重混乱拉成一条有方向的精神通道。",
+  "category": "graphic",
+  "tags": [
+    "插画",
+    "色块",
+    "硬边",
+    "撞色",
+    "颗粒",
+    "青底彩涡",
+    "垂直通道"
+  ],
+  "aliases": [
+    "黑墨彩涡平面",
+    "冷底三原色旋涡",
+    "ink to vortex graphic",
+    "ascending color spiral"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑色上升墨形、顶部彩色漩涡和蓝绿底色表现混乱通向秩序。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "平面数字图形插画，粗粝硬边墨迹形体与规整圆环彩块形成材质媒介对照"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "冷静青绿大面积底色承托小范围高饱和红黄蓝彩点，纯黑主形贯通冷暖两极"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "纯平面无立体投影光效，依靠高纯度彩色聚焦区而非发光特效牵引视线"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "暗色有机形体自下方收束并垂直向上延展，直抵顶部多层彩色旋涡终点"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "墨形边缘保留微弱手工粗粝感，大块色面平滑洁净并辅以轻柔印刷颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "大面积泛滥的彩虹渐变过渡"
+    },
+    {
+      "id": "N02",
+      "text": "写实三维烟雾与流体摄影质感"
+    },
+    {
+      "id": "N03",
+      "text": "黑色主形与底色明度接近导致轮廓模糊"
+    }
+  ],
+  "suitable_for": [
+    "转化主题",
+    "音乐视觉",
+    "概念海报"
+  ],
+  "weak_for": [
+    "日常写实",
+    "信息图表"
+  ],
+  "known_failures": [
+    "黑色上升物若被背景吞没会失去路径，应保证轮廓和顶部终点有明度差。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0127.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0127.json"
+  },
+  "replacement_id": null
+}

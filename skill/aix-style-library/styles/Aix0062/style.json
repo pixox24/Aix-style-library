@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0062",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "芥末黄面具喷涌",
+  "description": "头部的喷涌生长：芥末黄底色前，黑色制服侧影的头顶像树冠一样涌出灰白人脸，垂直向上的张力带着压抑的爆发。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "矢量",
+    "扁平",
+    "高对比",
+    "硬边",
+    "芥末黄",
+    "向上喷涌"
+  ],
+  "aliases": [
+    "芥末黄硬边插画",
+    "黄黑爆发图形",
+    "mustard burst graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以芥末黄底色与头顶喷涌的面具群表现爆发张力的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬朗平面平涂结合锐利矢量线条，造型具强图形冲击力"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高辨识度芥末黄大底配浓重炭黑主体与冷灰白繁复层次"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "扁平利落的侧向明暗切分，阴影简洁明朗不拖泥带水"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "垂直向上喷涌式构图，底部厚重稳固而上方密集发散延展"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干爽硬朗的哑光色块表面叠加轻微复古颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "逼真写实光影与细腻立体渲染"
+    },
+    {
+      "id": "N02",
+      "text": "柔和低对比粉彩与水彩晕染"
+    },
+    {
+      "id": "N03",
+      "text": "凌乱发散无主轴线的构图布局"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "海报"
+  ],
+  "weak_for": [
+    "写实题材"
+  ],
+  "known_failures": [
+    "喷涌元素密集时需保持轮廓可辨。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0062.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0062.json"
+  },
+  "replacement_id": null
+}

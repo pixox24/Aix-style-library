@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0095",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "星尘祈手",
+  "description": "黑色空间里一只由星尘构成的手向上伸出，强烈顶光穿过指缝，粒子、光束和手势共同制造神圣连接感。",
+  "category": "3d",
+  "tags": [
+    "3D",
+    "暗调",
+    "逆光",
+    "高对比",
+    "颗粒",
+    "发光粒子",
+    "体积光柱"
+  ],
+  "aliases": [
+    "粒子光束三维",
+    "黑底微光粒子",
+    "stardust particle 3d",
+    "divine light beam"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑色背景、星尘化手部和穿过指缝的强光表现神圣宇宙连接感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "三维粒子渲染与数字光效合成，主体形态与边界由密集光点微粒聚散构成"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "纯黑深邃暗底反衬冷白与幽蓝发光粒子，受光外缘带极克制赤红微光"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈顶光与高反差逆光穿透形体间隙，拉出锐利通透的放射状体积光柱"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "细密微光颗粒、漂浮尘点与柔和雾化光晕层层叠加"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "单一垂直向上延伸的居中主体轮廓，配合放射光束营造崇高秩序感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "扁平无光影层次的矢量平涂插画"
+    },
+    {
+      "id": "N02",
+      "text": "明亮复杂浅色背景与平淡均匀照度"
+    },
+    {
+      "id": "N03",
+      "text": "粒子过密糊成一团导致主体轮廓与负空间消失"
+    }
+  ],
+  "suitable_for": [
+    "科幻封面",
+    "精神主题",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "日常生活插画",
+    "食品产品图"
+  ],
+  "known_failures": [
+    "粒子过密会使手势失去结构，必须保留清楚的手指轮廓和负空间。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0095.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0095.json"
+  },
+  "replacement_id": null
+}

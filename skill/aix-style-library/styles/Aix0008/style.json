@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0008",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "霓虹雨夜街拍",
+  "description": "雨夜街头摄影，湿润路面反射霓虹招牌光，青品对比色与夜景颗粒，电影感氛围。",
+  "category": "photographic",
+  "tags": [
+    "摄影",
+    "霓虹",
+    "赛博朋克",
+    "电影感",
+    "夜拍",
+    "雨夜反光",
+    "青品撞色"
+  ],
+  "aliases": [
+    "霓虹夜景",
+    "赛博朋克街拍",
+    "neon rain photography",
+    "cyberpunk night photo"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以雨夜霓虹光、湿地面反光与夜景颗粒表现的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "暗光写实摄影媒介，真实光学成像与高动态暗部细节"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深青蓝暗调与品红、暖橙霓虹高光强冷暖撞色，带潮湿镜面反射色泽"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "局部高饱和人造点光源形成锐利高光与彩色反射，暗部深沉克制"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "高感光暗部颗粒、细微水雾光晕与轻微光学眩光"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "纵深透视引导线构图，暗色剪影与浅景深光斑拉开空间层次"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮均匀的日光平光与淡雅粉彩色调"
+    },
+    {
+      "id": "N02",
+      "text": "塑料感过度HDR与失真磨皮质感"
+    }
+  ],
+  "suitable_for": [
+    "城市夜景",
+    "人物氛围",
+    "商业空间"
+  ],
+  "weak_for": [
+    "明快产品图"
+  ],
+  "known_failures": [
+    "强霓虹色偏可能改变明确指定的品牌色，需排除色偏组件。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0008.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-19",
+    "evidence_ref": "results/0.2.0/Aix0008.json"
+  },
+  "replacement_id": null
+}

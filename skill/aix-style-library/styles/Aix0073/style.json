@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0073",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "红柱滴落边界",
+  "description": "米色留白中一根鲜红高柱向下滴落，极简平涂与异常尺度把孤独、危险和世界尽头压成一条竖直符号。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "矢量",
+    "扁平",
+    "极简",
+    "留白",
+    "米红配色",
+    "滴落形变"
+  ],
+  "aliases": [
+    "米红极简海报",
+    "垂直滴落图形",
+    "minimalist red drip"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以米色留白、鲜红垂直几何体和滴落形变表现极简边界寓言的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简矢量平面平涂，纯净硬边色块零多余笔触"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "大面积暖米色留白底色衬托单一高饱和鲜红主体，辅以微量淡蓝平衡"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "几乎去除立体阴影的极简平光，完全依靠形体比例与留白建立层次"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "中央竖直细长主体贯穿大片留白，以极端尺度孤立感强化纵深张力"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "极度平滑干净的数字表面，局部边缘呈利落滴落融化形变"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "复杂写实背景与繁复表层材质"
+    },
+    {
+      "id": "N02",
+      "text": "多色霓虹光效与三维立体渲染"
+    },
+    {
+      "id": "N03",
+      "text": "粗糙斑驳的复古做旧噪点"
+    }
+  ],
+  "suitable_for": [
+    "极简海报",
+    "概念插画",
+    "编辑视觉"
+  ],
+  "weak_for": [
+    "群像叙事",
+    "写实室内"
+  ],
+  "known_failures": [
+    "主体过细或滴落形变过多时，画面会失去一眼可读的垂直符号。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0073.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0073.json"
+  },
+  "replacement_id": null
+}

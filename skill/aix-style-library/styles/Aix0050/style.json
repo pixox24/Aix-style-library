@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0050",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "粉蓝晨光慵懒",
+  "description": "晨光里的慵懒时刻：淡粉与浅蓝的柔和配色，漫射光落在床单的褶皱上，日系清新插画把松弛感画得很轻。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "日系",
+    "粉彩",
+    "柔光",
+    "柔和",
+    "粉蓝配色",
+    "清新治愈"
+  ],
+  "aliases": [
+    "清新粉蓝日系",
+    "慵懒柔光插画",
+    "pastel morning glow"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以淡粉浅蓝柔光与织物褶皱表现清晨慵懒感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "日系数字平涂结合轻柔厚涂过渡，边缘细腻松弛"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和淡粉、浅蓝与纯净暖白构成的轻盈粉彩配色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "高明度柔和漫射柔光，暗部轻浅通透无压迫感"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "微俯视斜角舒展构图，保留轻盈呼吸感与松弛节奏"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净微颗粒底质搭配细腻柔和的起伏明暗过渡"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "浓重死黑阴影与强对比硬光"
+    },
+    {
+      "id": "N02",
+      "text": "高饱和刺眼撞色与重口味滤镜"
+    },
+    {
+      "id": "N03",
+      "text": "粗糙厚重颗粒与粗犷凌乱笔触"
+    }
+  ],
+  "suitable_for": [
+    "日常插画",
+    "社媒配图",
+    "封面"
+  ],
+  "weak_for": [
+    "暗黑题材"
+  ],
+  "known_failures": [
+    "褶皱细节过密时画面易腻。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0050.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0050.json"
+  },
+  "replacement_id": null
+}

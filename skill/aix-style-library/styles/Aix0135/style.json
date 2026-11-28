@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0135",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "多眼暗影",
+  "description": "角落里的小人物被巨大多眼阴影覆盖，紫蓝空间与黄色眼点把童年恐惧、监视和无力感压成扁平寓言。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "扁平",
+    "暗调",
+    "高对比",
+    "颗粒",
+    "紫黑黄点",
+    "尺度压迫"
+  ],
+  "aliases": [
+    "紫黑扁平压迫寓言",
+    "巨影黄点插画",
+    "violet shadow fable",
+    "flat dark scale contrast"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以紫蓝暗空间、巨大多眼阴影和微小人物表现被监视的内心恐惧。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "现代扁平数字寓言插画，巨大暗影以简洁概括的大块剪影塑形，点状焦点保持纯粹图形化"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深紫蓝空间与纯黑巨影主导低明度基调，少量明黄亮点承担唯一高对比视觉焦点"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "低照度平面光效，明黄焦点仅作平涂高明度图形块而不做写实炫光泛光"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "极小尺度主体退居角落，硕大弧形暗影占据绝大多数画面形成强烈包围与尺度压迫"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "平整哑光色块配以轻微纸张噪点及略带手工感的柔糙轮廓边缘"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "软萌卡通化表情与甜美配色"
+    },
+    {
+      "id": "N02",
+      "text": "过度写实的生物细节与立体皮肤质感"
+    },
+    {
+      "id": "N03",
+      "text": "亮点过多且大小雷同沦为平庸装饰底纹"
+    }
+  ],
+  "suitable_for": [
+    "心理海报",
+    "奇幻封面",
+    "儿童阴影寓言"
+  ],
+  "weak_for": [
+    "明快产品广告",
+    "写实建筑"
+  ],
+  "known_failures": [
+    "眼点过多会变成装饰纹理，应保留少量不同大小的凝视点和清楚的小人比例。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0135.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0135.json"
+  },
+  "replacement_id": null
+}

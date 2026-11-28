@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0088",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "灰蓝流线解构",
+  "description": "灰与淡蓝的双色分区中，侧面人物被流畅线条拆解为烟、水和眼形，轻盈的解构感取代了厚重异化。",
+  "category": "graphic",
+  "tags": [
+    "矢量",
+    "线稿",
+    "冷色调",
+    "极简",
+    "柔和",
+    "双色分区",
+    "流线解构"
+  ],
+  "aliases": [
+    "灰蓝流线",
+    "双色解构图形",
+    "flowing deconstruction",
+    "duotone line flow"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以灰蓝双色分割、流畅抽象线条和侧面轮廓解构表现轻盈心理空间的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "精细流畅矢量线条结合干净平滑色块，边界利落且具轻盈悬浮感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "中性浅灰与清透淡蓝构成利落双色分区，极少量红黑微点作为焦点"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "连贯舒展的弧形流线由主体边缘自然延伸、拆解并半透明弥散"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀柔和平面光，仅以半透明线层交叠构建轻盈空间层次"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "主体稳居双色分界线上，舒展流线沿单一方向向外轻柔扩散"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "洁净细腻数字平面，叠加薄雾般半透明渐隐线层"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "粗糙厚重油画涂抹与强烈粗颗粒"
+    },
+    {
+      "id": "N02",
+      "text": "高饱和杂乱多色背景与沉重暗影"
+    },
+    {
+      "id": "N03",
+      "text": "脱离主体轮廓的无序装饰线噪点"
+    }
+  ],
+  "suitable_for": [
+    "概念肖像",
+    "编辑插画",
+    "封面"
+  ],
+  "weak_for": [
+    "动作场面",
+    "写实建筑"
+  ],
+  "known_failures": [
+    "流线如果没有明确起点和终点，会变成装饰噪声，需保持与主体轮廓的连接。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0088.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0088.json"
+  },
+  "replacement_id": null
+}

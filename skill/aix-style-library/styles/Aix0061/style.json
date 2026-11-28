@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0061",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "蓝白飞鸟升空",
+  "description": "思绪化鸟的静谧释放：天蓝底色中，仰头的人上身渐渐消散为白色飞鸟与流线，轻盈而向上的解离感。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "矢量",
+    "冷色调",
+    "明亮",
+    "留白",
+    "蓝白配色",
+    "解离升腾"
+  ],
+  "aliases": [
+    "蓝白流线解离",
+    "轻盈升腾插画",
+    "sky blue dissolve"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以天蓝底色与白色飞鸟流线表现升空解离感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "细腻数字笔触与流畅矢量流线结合，实形与飞散线条轻重对比鲜明"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "清透天蓝大底配沉稳深蓝主体色块与纯白高亮流线，层次通透"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀柔和的明亮漫射光，上方消散亮白区域自带清澈高光"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "中心向上发散的解离升腾构图，实形由下至上渐次化为轻盈动态流线"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "整体净润平滑，仅在形体转折处保留轻微手绘笔触感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "阴沉暗黑的重压抑暗调"
+    },
+    {
+      "id": "N02",
+      "text": "粗糙脏污的粗重噪点肌理"
+    },
+    {
+      "id": "N03",
+      "text": "杂乱暖色调破坏纯净蓝白气场"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "写实题材"
+  ],
+  "known_failures": [
+    "飞鸟密度失衡时会失去消散感。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0061.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0061.json"
+  },
+  "replacement_id": null
+}

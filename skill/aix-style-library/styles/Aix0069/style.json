@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0069",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "灰白无面手眼",
+  "description": "手与眼的超现实触碰：浅灰背景前，黑色剪影被几只白色的手轻轻遮捧，手背睁着眼睛，荒诞而克制。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "超现实",
+    "低饱和",
+    "克制",
+    "留白",
+    "灰白青调",
+    "荒诞诗意"
+  ],
+  "aliases": [
+    "灰白克制超现实",
+    "清冷概念插画",
+    "muted surreal contrast"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以浅灰背景与覆眼白手表现超现实克制感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "简洁平面平涂结合克制柔和体积塑造，轮廓线条清晰细腻"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "浅灰冷静大底搭配深黑主块面、纯白高亮形体与少量冷青点缀"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀柔和的漫射柔光，明暗衔接细腻克制"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "紧凑近景构图，借交错叠合的局部形体精准引导视线焦点"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "净润平滑的哑光数字肌理，局部留存克制细微笔触"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "浓重粗粝的暗黑颗粒噪点"
+    },
+    {
+      "id": "N02",
+      "text": "写实照片级高精细表层纹理"
+    },
+    {
+      "id": "N03",
+      "text": "高饱和杂乱多色破坏清冷克制感"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "品牌视觉"
+  ],
+  "weak_for": [
+    "写实题材"
+  ],
+  "known_failures": [
+    "多只手叠加时结构易错乱。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0069.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0069.json"
+  },
+  "replacement_id": null
+}

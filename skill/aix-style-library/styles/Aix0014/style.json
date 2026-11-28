@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0014",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑白超现实几何",
+  "description": "黑白灰超现实概念插画：手绘排线笔触与冷硬几何块面两种语言并置，硬朗光线切分形体，秩序与失重的张力在构图中对峙。",
+  "category": "illustration",
+  "tags": [
+    "黑白",
+    "超现实",
+    "几何",
+    "排线",
+    "高对比",
+    "概念艺术"
+  ],
+  "aliases": [
+    "灰阶超现实几何",
+    "黑白排线几何",
+    "grayscale surreal geometry",
+    "conceptual monochrome"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑白灰排线形象与几何块面并置、硬朗光影切分表现超现实概念氛围的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "混合媒介语言，粗粝手绘排线速写与冷硬扁平几何块面同画并置"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "纯粹黑白灰无彩色阶，以高对比明度层次拉开视觉张力"
+    },
+    {
+      "id": "F03",
+      "axis": "composition",
+      "tier": "support",
+      "text": "垂直分层与反重力失衡构图，自由有机形与规整几何网格形成秩序对峙"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "硬朗块面光影，以明暗两色块直接切分立体体积，投影边界清晰"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "support",
+      "text": "粗粝干笔笔触与光滑几何平面形成强烈肌理反差"
+    },
+    {
+      "id": "F06",
+      "axis": "line",
+      "tier": "accent",
+      "text": "速写式自由动态线与排线贯穿局部，保留未完成的草图张力"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "彩色配色与柔和丝滑渐变"
+    },
+    {
+      "id": "N02",
+      "text": "照片写实质感与过度圆润细腻刻画"
+    },
+    {
+      "id": "N03",
+      "text": "装饰性糖果配色与温馨平光氛围"
+    }
+  ],
+  "suitable_for": [
+    "概念海报",
+    "编辑插画",
+    "书籍封面"
+  ],
+  "weak_for": [
+    "温馨日常",
+    "彩色品牌视觉"
+  ],
+  "known_failures": [
+    "精细人像需求不适合（人物呈速写概括）；彩色诉求无法满足。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0014.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.3.0/Aix0014.json"
+  },
+  "replacement_id": null
+}

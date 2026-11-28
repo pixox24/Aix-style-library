@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0013",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "扁平都市街景",
+  "description": "现代都市扁平插画：冷蓝建筑群与暖橙红点缀形成互补撞色，硬边方向光影与几何切面，仰视透视拉开城市的高耸层次。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "扁平",
+    "矢量",
+    "透视",
+    "硬边",
+    "冷暖撞色"
+  ],
+  "aliases": [
+    "城市扁平插画",
+    "冷暖矢量透视",
+    "urban flat cityscape",
+    "vector perspective illustration"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以冷蓝建筑群、暖橙红点缀与仰视透视表现现代都市扁平插画气质的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "数字扁平矢量插画，形体高度概括为利落的几何切面与纯色块"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "冷蓝阶主调（天蓝、宝蓝、深靛）配暖橙红高饱和点缀色，冷暖互补"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "方向性硬边切面光影，阴影边缘锐利且无柔和渐变"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "低角度仰视透视，纵深结构线向上汇聚，营造高耸挺拔的空间层次"
+    },
+    {
+      "id": "F05",
+      "axis": "line",
+      "tier": "support",
+      "text": "局部细节抽象为规整的几何线条与阵列小色块，无繁琐描边"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净均匀的哑光数字质感，无颗粒噪点与纸纹"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "柔和空气渐变与写实光影渲染"
+    },
+    {
+      "id": "N02",
+      "text": "脏乱做旧纹理与厚重手绘笔触"
+    },
+    {
+      "id": "N03",
+      "text": "低饱和灰暗单调配色"
+    }
+  ],
+  "suitable_for": [
+    "城市主题海报",
+    "编辑插画",
+    "界面插图",
+    "导视插画"
+  ],
+  "weak_for": [
+    "古典题材",
+    "柔和梦幻场景"
+  ],
+  "known_failures": [
+    "夜景光效与空气感不适合（无渐变语言）；繁密细节会被色块概括。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0013.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.3.0/Aix0013.json"
+  },
+  "replacement_id": null
+}

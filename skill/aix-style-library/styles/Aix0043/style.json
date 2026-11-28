@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0043",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "粉紫潮流特写",
+  "description": "Y2K 式的潮流特写：粗黑轮廓线与高饱和粉紫撞色，亮黄亮蓝点缀，低角度仰视把自信与活力拉满。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "漫画",
+    "赛璐璐",
+    "撞色",
+    "硬边",
+    "Y2K",
+    "粉紫潮流"
+  ],
+  "aliases": [
+    "潮流撞色漫画",
+    "高饱和潮酷风",
+    "y2k pop illustration"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以粗黑轮廓线与粉紫撞色表现 Y2K 潮流感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "赛璐璐硬边上色结合高张力动漫造型，兼具美漫力量感与日漫精炼度"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高饱和粉紫主调碰撞亮黄与亮蓝点缀，色彩冲击力极强"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "粗黑利落的外轮廓线与锋利结构折线勾勒形体"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "明暗交界锐利的硬边光影，局部带有清亮高光泽反光"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "support",
+      "text": "低角度微仰近景特写构图，大比例主体充满画幅增强视觉活力"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "干净平滑的数字色面叠加轻微复古印刷网点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "低饱和灰闷莫兰迪色调"
+    },
+    {
+      "id": "N02",
+      "text": "写实摄影质感与柔和朦胧过渡"
+    },
+    {
+      "id": "N03",
+      "text": "松散虚弱无力的细线轮廓"
+    }
+  ],
+  "suitable_for": [
+    "潮流海报",
+    "杂志内页",
+    "社媒配图"
+  ],
+  "weak_for": [
+    "安静题材"
+  ],
+  "known_failures": [
+    "高饱和撞色叠加时需控制面积比例。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0043.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0043.json"
+  },
+  "replacement_id": null
+}

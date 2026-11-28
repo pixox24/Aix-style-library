@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0109",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑口凝视",
+  "description": "黑白灰高对比中，蜷缩人物被巨大的嘴形或黑洞弧线包围，无数眼睛和牙齿把焦虑组织成清晰的心理恐怖构图。",
+  "category": "graphic",
+  "tags": [
+    "插画",
+    "线稿",
+    "黑白",
+    "高对比",
+    "哥特",
+    "包围构图",
+    "心理压迫"
+  ],
+  "aliases": [
+    "黑白暗黑包围",
+    "高对比心理线稿",
+    "monochrome dark encirclement",
+    "high contrast dark graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑白灰高对比、巨口弧线和密集眼睛包围微小人物表现心理压迫的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "现代暗黑平面线稿结合高对比实心平涂，轮廓锐利且具强图形张力"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深黑与冷灰构成压抑暗域，密集纯白锐利细点与尖角边缘形成刺目反差"
+    },
+    {
+      "id": "F03",
+      "axis": "line",
+      "tier": "support",
+      "text": "锋利果断的黑色描边勾勒层叠弧线与锯齿节奏，局部线粗富有变化"
+    },
+    {
+      "id": "F04",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "极端扁平高对比明暗，高亮区域严格压缩在细碎焦斑与边缘切线上"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "巨大闭合圆弧形暗块从四周向心合围极小中心主体，营造窒息封闭空间"
+    },
+    {
+      "id": "F06",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "利落洁净平面线稿配暗部少量细腻印刷颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "写实血腥生理伤痛与恶心恐怖细节"
+    },
+    {
+      "id": "N02",
+      "text": "明亮欢快糖果色与温暖日系清新风"
+    },
+    {
+      "id": "N03",
+      "text": "细碎亮斑过密杂乱淹没外围圆弧轮廓"
+    }
+  ],
+  "suitable_for": [
+    "暗黑封面",
+    "心理主题",
+    "概念海报"
+  ],
+  "weak_for": [
+    "轻松日常",
+    "儿童绘本"
+  ],
+  "known_failures": [
+    "眼睛和牙齿过密会吞没中心人物，必须保留可读的包围轮廓与负空间。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0109.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0109.json"
+  },
+  "replacement_id": null
+}

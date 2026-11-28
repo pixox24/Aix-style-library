@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0053",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "浅绿日常侧影",
+  "description": "浅绿瓷砖背景上的日常侧影：干净线稿与赛璐璐硬边阴影，把一个发呆的瞬间画得像漫画里被按下的暂停键。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "漫画",
+    "赛璐璐",
+    "线稿",
+    "硬边",
+    "浅绿清新",
+    "日常感"
+  ],
+  "aliases": [
+    "浅绿赛璐璐漫画",
+    "清新日常定格",
+    "mint cel comic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以浅绿背景与赛璐璐硬边上色表现日常侧影感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "清晰均匀漫画线稿结合利落赛璐璐硬边平涂"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "清新低饱和浅绿大面积主导，配柔和暖米与干净中性色平涂"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀柔和的环境漫射光配合简洁利落的硬边投影"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "克制平稳的侧面居中视角，营造静谧定格般的叙事感"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "洁净轻快的数字平涂表面，仅带极轻微质感起伏"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "浓艳高对比滤镜与强戏剧暗调"
+    },
+    {
+      "id": "N02",
+      "text": "厚重粗糙肌理与重手笔触"
+    },
+    {
+      "id": "N03",
+      "text": "浮夸透视变形与繁复特效光晕"
+    }
+  ],
+  "suitable_for": [
+    "日常漫画",
+    "故事分镜",
+    "社媒配图"
+  ],
+  "weak_for": [
+    "史诗场景"
+  ],
+  "known_failures": [
+    "背景纹理单调时需靠陈设补充信息。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0053.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0053.json"
+  },
+  "replacement_id": null
+}

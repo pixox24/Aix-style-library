@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0132",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "红蓝困室",
+  "description": "红色房间里的瘫坐人物被蓝色窗光切开，粗犷表现主义笔触让安静室内充满焦虑和躁动。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "撞色",
+    "暗调",
+    "高对比",
+    "肌理",
+    "红蓝挤压",
+    "表现主义"
+  ],
+  "aliases": [
+    "红蓝表现主义厚涂",
+    "压抑红蓝撞色画",
+    "red blue expressionist impasto",
+    "crimson cobalt painterly"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以红蓝强对比室内、瘫坐姿态和粗犷笔触表现压抑中的焦虑。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "表现主义粗犷数字厚涂，造型略带情绪化变形而整体结构依然清晰可读"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "浓烈正红主调与冷峻深蓝暗区相互挤压对撞，辅以粗重黑线稳固结构"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "犀利冷色斜切光面与浓重红调空间直接冲突，严控多余杂乱光源"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "粗犷干刷痕迹、颜料堆叠毛边与厚重颗粒放大画面情绪重量"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "紧缩矩形色面围合低重心主体，借由强硬边界切割强化封闭与焦虑张力"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "光滑精致的扁平商业插画质感"
+    },
+    {
+      "id": "N02",
+      "text": "明亮轻快的粉彩与欢快配色"
+    },
+    {
+      "id": "N03",
+      "text": "红蓝冷暖面积失衡退化为单调纯色"
+    }
+  ],
+  "suitable_for": [
+    "心理叙事",
+    "电影感封面",
+    "表现主义海报"
+  ],
+  "weak_for": [
+    "轻盈儿童题材",
+    "纯白产品图"
+  ],
+  "known_failures": [
+    "红蓝面积失衡会变成普通房间，应让两种光色都参与叙事并保留坐姿。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0132.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0132.json"
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0049",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "橙调负空间",
+  "description": "负空间的双重影像：橙色渐变的暮色里，悬崖的轮廓同时是一张巨大侧脸，剪影与留白互相成就的极简巧思。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "矢量",
+    "剪影",
+    "极简",
+    "暖色调",
+    "负空间",
+    "双重影像"
+  ],
+  "aliases": [
+    "双重轮廓海报",
+    "橙调剪影极简",
+    "orange negative space"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以橙色渐变与剪影轮廓构成双重影像巧思的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "无轮廓线的硬边矢量块面概括，造型凝练高度符号化"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "暖橙至浅黄平滑渐变底色搭配纯黑剪影与米白受光面"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "强烈侧向硬光切分明暗块面，投下轮廓利落的清晰投影"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "负空间正负形双关构图，主体边缘与留白互构出双重视觉轮廓"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "细微复古颗粒与浅淡纸纹质感点缀色面"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "繁杂多色堆叠破坏有限色阶"
+    },
+    {
+      "id": "N02",
+      "text": "写实细节刻画削弱正负形巧思"
+    },
+    {
+      "id": "N03",
+      "text": "模糊软边过渡导致双关轮廓失效"
+    }
+  ],
+  "suitable_for": [
+    "海报",
+    "封面",
+    "品牌视觉"
+  ],
+  "weak_for": [
+    "繁复场景"
+  ],
+  "known_failures": [
+    "双关轮廓需精确，主体模糊时巧思会失效。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0049.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0049.json"
+  },
+  "replacement_id": null
+}

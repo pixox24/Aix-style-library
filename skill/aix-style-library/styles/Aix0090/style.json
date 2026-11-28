@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0090",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑场冷几何",
+  "description": "纯黑空间里，冷蓝灰几何体被一束精准聚光切出轮廓，像高科技博物馆的静物研究，克制而神秘。",
+  "category": "3d",
+  "tags": [
+    "3D",
+    "几何",
+    "极简",
+    "暗调",
+    "留白",
+    "精准聚光",
+    "冷峻展陈"
+  ],
+  "aliases": [
+    "黑场几何",
+    "黑色极简展陈",
+    "cold geometry spotlight",
+    "dark minimal 3d"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以纯黑背景、冷蓝灰几何体和单一精准聚光表现极简展陈感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "极简高精度三维数字造型渲染，几何棱角与曲面过渡利落精准"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "绝对纯黑暗场衬托冷蓝灰低饱和主体，严格压制一切多余暖彩"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "单一高束窄角聚光自上方或侧方精准切落，明暗界线与落影清晰"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "冰冷顺滑的哑光陶瓷、微磨砂金属或冷石材表面质感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "小尺度精致几何体静置在广阔纯黑负空间中，以大面积黑场建立秩序"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "暖色复杂生活场景与繁杂道具堆砌"
+    },
+    {
+      "id": "N02",
+      "text": "粗糙手绘笔触与高颗粒复古磨损"
+    },
+    {
+      "id": "N03",
+      "text": "多光源散漫漫射导致黑场发灰失焦"
+    }
+  ],
+  "suitable_for": [
+    "品牌概念",
+    "科技封面",
+    "展览视觉"
+  ],
+  "weak_for": [
+    "自然风景",
+    "热闹群像"
+  ],
+  "known_failures": [
+    "几何体太小或聚光过散时，黑场会变成空白，应保留明确主体轮廓。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0090.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0090.json"
+  },
+  "replacement_id": null
+}

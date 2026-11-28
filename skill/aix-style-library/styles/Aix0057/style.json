@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0057",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "红黑机械分割",
+  "description": "被一分为二的面孔：鲜红与深黑各占半边，机械匣遮住左眼，漫画纸张纹理与分裂构图带着复古印刷的不安。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "漫画",
+    "高对比",
+    "纸纹",
+    "复古",
+    "红黑分割",
+    "对半构图"
+  ],
+  "aliases": [
+    "红黑对半漫画",
+    "复古分裂海报风",
+    "red black split comic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以红黑对半分割与机械元素表现分裂肖像感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "复古漫画硬朗线稿结合印刷纸面套色平涂"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高饱和鲜红与浓重深黑呈极端对半色块分割，视觉冲击强烈"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "左右分立的高反差戏剧性光影，明暗边界锋利切割"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "明显粗糙的复古印刷纸张纹理与粗颗粒网点"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "紧凑近景特写构图，以锐利垂直中轴线将画面划分为强烈对立的两半"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "柔和粉彩与低反差温吞过渡"
+    },
+    {
+      "id": "N02",
+      "text": "写实照片质感与平滑数字渐变"
+    },
+    {
+      "id": "N03",
+      "text": "对称和谐无冲突的常规居中布光"
+    }
+  ],
+  "suitable_for": [
+    "概念肖像",
+    "封面",
+    "海报"
+  ],
+  "weak_for": [
+    "温馨题材"
+  ],
+  "known_failures": [
+    "机械细节过密时易乱，保持主结构清晰。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0057.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0057.json"
+  },
+  "replacement_id": null
+}

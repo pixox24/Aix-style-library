@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0036",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "暗青漩涡升沉",
+  "description": "深渊漩涡中的坠落与浮升：粗犷大笔触与暗调背景衬托青蓝高光，中心轴对称构图里，被漩涡包裹的形体若沉若浮。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "暗调",
+    "厚涂",
+    "颗粒",
+    "冷色调",
+    "漩涡对称",
+    "粗笔触"
+  ],
+  "aliases": [
+    "深渊漩涡",
+    "暗青对称笔触",
+    "abyssal cyan vortex",
+    "dark swirling impasto"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以暗调粗笔触与青蓝高光表现漩涡中升沉意象的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "粗犷大笔触数字绘画结合大块面平涂，色块边缘不规则且富动感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深黑与暗青底色配合沉郁灰绿过渡，局部点缀冷冽青蓝高亮色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "暗调中的局部自发光与块面明暗对比，亮部如冷光般在深色中浮现"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "中心纵轴对称构图，弧形旋涡动势上下呼应，制造浮沉失重感"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "厚重颗粒肌理与粗犷笔触堆叠，保留原始粗糙的手绘力量感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "光滑工整的无笔触纯矢量图形"
+    },
+    {
+      "id": "N02",
+      "text": "明亮轻快的暖色粉彩与均匀平光"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "音乐视觉"
+  ],
+  "weak_for": [
+    "明快题材"
+  ],
+  "known_failures": [
+    "漩涡纹理过密时主体易被吞没。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0036.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0036.json"
+  },
+  "replacement_id": null
+}

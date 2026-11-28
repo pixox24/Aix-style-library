@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0042",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "蓝紫夜读时光",
+  "description": "Lo-Fi 式的深夜室内：蓝紫冷调里一盏暖黄台灯，硬朗线稿配赛璐璐平涂，织物质感与堆叠的杂物把夜拉得很慢。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "赛璐璐",
+    "线稿",
+    "冷色调",
+    "复古",
+    "Lo-Fi",
+    "蓝紫暖光"
+  ],
+  "aliases": [
+    "夜读时光",
+    "Lo-Fi 深夜风",
+    "lofi night illustration"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以蓝紫冷调与暖黄台灯表现 Lo-Fi 深夜室内氛围的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "硬朗清晰线稿结合赛璐璐平涂，带有复古动画美术质感"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "蓝紫冷调作为大面积环境基底，以局部暖黄亮色形成冷暖反差"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "局部暖色主光源集中照亮焦点，外围辅以柔和冷调环境漫反射"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "稳定中心构图，丰富环境细节围绕视觉主体层层铺陈"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "轻微复古胶片噪点叠加柔和哑光表面质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "高饱和刺眼霓虹与赛博光污染"
+    },
+    {
+      "id": "N02",
+      "text": "厚重写实油画笔触与过度立体渲染"
+    },
+    {
+      "id": "N03",
+      "text": "极简空旷无层次背景"
+    }
+  ],
+  "suitable_for": [
+    "日常插画",
+    "氛围图",
+    "音乐封面"
+  ],
+  "weak_for": [
+    "宏大场景"
+  ],
+  "known_failures": [
+    "杂物堆叠过多时主体易混淆。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0042.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0042.json"
+  },
+  "replacement_id": null
+}

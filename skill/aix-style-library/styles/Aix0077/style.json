@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0077",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "赤拱无尽廊",
+  "description": "深红与黑色重复拱门层层套叠，极少量白色灯光引导一个微小身影穿过几何迷宫，压迫感来自重复而非细节。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "矢量",
+    "几何",
+    "透视",
+    "高对比",
+    "深红纯黑",
+    "无尽重复"
+  ],
+  "aliases": [
+    "深红几何迷宫",
+    "赤黑透视长廊",
+    "crimson endless perspective"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深红黑色重复拱形结构和微小灯光人物表现无尽几何廊道的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "利落几何矢量平涂，所有结构切边硬朗精准无杂笔"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深红与纯黑主导高反差双色体系，仅以极少量纯白微光作视觉引点"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "大面积深沉暗部压迫视觉，窄束微光沿中心切出清晰亮暗路径"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "连续重复的对称弧形几何层层套叠，形成强烈一点透视与无限纵深"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "绝对纯净平滑的平面色块，不掺杂写实斑驳材质"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "多彩繁复装饰与柔和粉彩色阶"
+    },
+    {
+      "id": "N02",
+      "text": "写实砖石纹理与繁琐建筑细部"
+    },
+    {
+      "id": "N03",
+      "text": "凌乱散乱破坏一点透视的视觉元素"
+    }
+  ],
+  "suitable_for": [
+    "建筑概念",
+    "海报",
+    "悬疑场景"
+  ],
+  "weak_for": [
+    "自然风景",
+    "轻松生活插画"
+  ],
+  "known_failures": [
+    "拱门数量过多或消失点不统一时，纵深会变成无序重复。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0077.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0077.json"
+  },
+  "replacement_id": null
+}

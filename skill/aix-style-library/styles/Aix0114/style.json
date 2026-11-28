@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0114",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "红月遮面",
+  "description": "捂脸人物沉入深蓝黑暗，发丝烟雾中只留一枚红色弯月般的窥视符号，颗粒暗调制造不可见的恐惧。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "暗调",
+    "颗粒",
+    "冷色调",
+    "高对比",
+    "红弧微光",
+    "压抑氛围"
+  ],
+  "aliases": [
+    "暗蓝红弧厚涂",
+    "黑夜微红焦点",
+    "dark blue red crescent",
+    "grainy dark red focal"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深蓝暗室、捂脸姿态和红色弯月焦点表现不可见恐惧的暗黑肖像。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "深暗数字厚涂结合粗粝复古颗粒，主体核心边缘清晰而外围暗影松散化开"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深蓝黑大面积压暗占绝对主导，仅嵌入一枚极小高饱和赤红细弧打破沉寂"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "极低照度幽暗漫射光，赤红焦点作为全场唯一微光点且不带写实霓虹晕染"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "浓重暗部胶片颗粒、粗犷干擦雾痕与哑光深色画布粗糙质感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "紧凑垂直压缩构图，遮挡层叠暗面将视线死死锁向中央细小赤红焦点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮通透商业布光与高彩度花哨背景"
+    },
+    {
+      "id": "N02",
+      "text": "写实血腥伤痕与过度夸张的霓虹发光"
+    },
+    {
+      "id": "N03",
+      "text": "红色焦点面积过大破坏深暗主体的神秘克制"
+    }
+  ],
+  "suitable_for": [
+    "悬疑封面",
+    "心理海报",
+    "暗黑叙事"
+  ],
+  "weak_for": [
+    "婚礼摄影",
+    "轻松儿童题材"
+  ],
+  "known_failures": [
+    "红色焦点过大就会变成普通月亮，应让黑暗和遮挡保持主导。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0114.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0114.json"
+  },
+  "replacement_id": null
+}

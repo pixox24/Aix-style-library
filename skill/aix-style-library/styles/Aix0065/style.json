@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0065",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "灰绿几何之门",
+  "description": "无首之人的静默坐姿：灰绿天空下，深色制服的身影坐在门框状结构上，颈部是一团空洞的黑，安静而虚无。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "扁平",
+    "几何",
+    "低饱和",
+    "克制",
+    "灰绿冷粉",
+    "虚无静默"
+  ],
+  "aliases": [
+    "灰绿极简框架",
+    "冷淡几何静默风",
+    "muted geometric void"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以灰绿天空与门框结构衬托无首静默身影的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "克制平面平涂结合简洁几何概括，形体冷峻精炼"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和灰绿大底配淡灰粉切面与深炭灰主体，整体静谧克制"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "均匀柔和的漫射平光，无刺眼高光，呈现沉静哑光观感"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "规整几何框架构图，借大面积空白与稳定结构反衬孤立主体"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "柔和哑光无纹理色面叠合极轻微细颗粒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "高饱和浓艳色彩与强视觉刺激"
+    },
+    {
+      "id": "N02",
+      "text": "复杂繁琐的表面肌理与重笔触"
+    },
+    {
+      "id": "N03",
+      "text": "夸张戏剧性强对比光影"
+    }
+  ],
+  "suitable_for": [
+    "概念插画",
+    "封面",
+    "情绪视觉"
+  ],
+  "weak_for": [
+    "热闹题材"
+  ],
+  "known_failures": [
+    "空洞颈部与背景明度接近时易失效。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0065.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0065.json"
+  },
+  "replacement_id": null
+}

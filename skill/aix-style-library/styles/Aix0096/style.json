@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0096",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "彩虹放射虫洞",
+  "description": "黑色中心向外喷射彩虹色碎片和光流，一个微小人物站在原点，狂野厚涂把穿越时空变成放射式奇观。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "撞色",
+    "高对比",
+    "透视",
+    "暗调",
+    "彩虹放射",
+    "能量爆发"
+  ],
+  "aliases": [
+    "彩光放射厚涂",
+    "炫彩爆发透视",
+    "rainbow radial burst",
+    "chromatic vortex painting"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑色中心、彩虹放射光流和微小人物尺度对比表现穿越奇观的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "狂野动感数字厚涂，飞溅色块与拉长笔触沿高速放射路径剧烈运动"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "纯黑深暗底色中高饱和红、翠绿、电蓝与紫红全光谱彩光集中爆发"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "视觉原点释放刺目纯白强光，彩色光晕与能量层次向外缘逐级衰减"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "粗细交错的奔放厚涂刷痕、飞散光粒与半透明光学雾晕共存"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "强烈单点中心透视配合全画幅放射动势，大小极端尺度反差聚焦原点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "静态低饱和单色平涂与工整极简构图"
+    },
+    {
+      "id": "N02",
+      "text": "均匀无中心焦点的常规彩虹渐变"
+    },
+    {
+      "id": "N03",
+      "text": "杂乱无方向色块堆砌吞没视觉原点"
+    }
+  ],
+  "suitable_for": [
+    "科幻海报",
+    "音乐视觉",
+    "概念封面"
+  ],
+  "weak_for": [
+    "极简说明图",
+    "温馨日常"
+  ],
+  "known_failures": [
+    "放射线过多或中心不明确时会变成杂色，必须保留清楚的穿越原点。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0096.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0096.json"
+  },
+  "replacement_id": null
+}

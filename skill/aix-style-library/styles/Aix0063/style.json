@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0063",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "黑红丝网之眼",
+  "description": "黑底上的红与白：一块红色矩形中一只眼睛淌下白色长泪，丝网印刷的粗糙颗粒把恐惧浓缩到极简。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "丝网印刷",
+    "黑白红",
+    "极简",
+    "颗粒",
+    "几何切割"
+  ],
+  "aliases": [
+    "黑红极简丝网",
+    "三色版画海报",
+    "red black screenprint"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以黑红白三色与丝网颗粒表现极简恐惧感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "丝网印刷式套色平涂，色块边缘保留油墨毛糙与套印肌理"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "极度克制的纯黑、高饱和鲜红与纯白三色极简配色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "极端高对比度平面明暗，局部鲜红色块自带醒目视觉发光感"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "明显丝网印刷粗颗粒、细碎飞墨点与哑光油墨质感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "极简居中构图，以大块几何切割与大面积深黑留白聚焦视觉中心"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "柔和多色渐变与丰富色相过渡"
+    },
+    {
+      "id": "N02",
+      "text": "写实立体渲染与繁琐表面细节"
+    },
+    {
+      "id": "N03",
+      "text": "干净无瑕的光滑数码矢量化边缘"
+    }
+  ],
+  "suitable_for": [
+    "概念海报",
+    "封面",
+    "音像视觉"
+  ],
+  "weak_for": [
+    "温馨题材"
+  ],
+  "known_failures": [
+    "简要素材下构图位置偏差会放大。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0063.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0063.json"
+  },
+  "replacement_id": null
+}

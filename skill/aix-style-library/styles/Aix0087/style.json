@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0087",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "赤壁万眼",
+  "description": "鲜红有机纹理铺满画面，密集蓝灰眼睛形成被凝视的墙，中央的深色剪影成为唯一安静锚点。",
+  "category": "graphic",
+  "tags": [
+    "海报",
+    "高对比",
+    "剪影",
+    "肌理",
+    "超现实",
+    "密集纹样",
+    "赤红底色"
+  ],
+  "aliases": [
+    "赤红密集纹样",
+    "红黑剪影海报",
+    "crimson pattern wall",
+    "dense gaze graphic"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以鲜红满版有机纹理、重复蓝灰眼睛和中央暗色剪影表现密集凝视感的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "有机肌理插画结合硬边平面剪影，满版重复纹样与简洁轮廓边界清晰"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "高饱和鲜红铺满底色，配冷调蓝灰密集细纹与纯黑沉稳锚点"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "扁平无体积光影，通过色彩与纹样排布疏密塑造压迫性空间深度"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "粗糙有机纤维颗粒底纹叠加不均匀密度的重复圆弧纹样"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "满版高密度图案四周合围低位简洁暗色剪影，强化封闭视觉边界"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "大面积稀疏留白的轻盈极简风"
+    },
+    {
+      "id": "N02",
+      "text": "明亮写实商业摄影与光滑三维质感"
+    },
+    {
+      "id": "N03",
+      "text": "机械均等排列的装饰性壁纸感"
+    }
+  ],
+  "suitable_for": [
+    "心理海报",
+    "暗黑封面",
+    "概念插画"
+  ],
+  "weak_for": [
+    "儿童主题",
+    "极简产品展示"
+  ],
+  "known_failures": [
+    "眼睛图案排列过于规则会显得装饰化，应保留不均匀密度和一个清晰剪影。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0087.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-28",
+    "evidence_ref": "results/0.5.0/Aix0087.json"
+  },
+  "replacement_id": null
+}

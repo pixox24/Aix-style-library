@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0022",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "暖木深夜",
+  "description": "90 年代动画美术质感的深夜居家场景：暖木色基调里透出一抹冷蓝屏幕光，手绘厚涂笔触塑造慵懒而静谧的日常温度。",
+  "category": "illustration",
+  "tags": [
+    "插画",
+    "厚涂",
+    "暖色调",
+    "手绘",
+    "复古",
+    "冷暖微光",
+    "90s动画"
+  ],
+  "aliases": [
+    "暖光深夜",
+    "90s动画厚涂",
+    "cozy warm impasto",
+    "retro anime gouache"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以暖木色基调与冷蓝屏幕光表现深夜居家氛围的代表图。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "复古手绘动画美术质感厚涂，笔触柔和温润、层次细腻"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "暖木棕、琥珀与米黄为基调，局部点缀一抹克制的冷蓝补色"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "低照度柔和暖光与局部冷色微光交织，明暗过渡温润不生硬"
+    },
+    {
+      "id": "F04",
+      "axis": "composition",
+      "tier": "support",
+      "text": "斜俯视亲密视角，细节层叠环绕主体的充实构图"
+    },
+    {
+      "id": "F05",
+      "axis": "texture",
+      "tier": "accent",
+      "text": "可见的柔和画笔笔触肌理与细腻手绘颗粒，带怀旧胶片温润感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "刺眼高饱和霓虹与生硬强对比光影"
+    },
+    {
+      "id": "N02",
+      "text": "冰冷干净的硬边矢量平涂"
+    }
+  ],
+  "suitable_for": [
+    "日常插画",
+    "氛围图",
+    "故事分镜"
+  ],
+  "weak_for": [
+    "史诗宏大场景"
+  ],
+  "known_failures": [
+    "杂物过多时焦点易散，主要光源要明确。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0022.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-20",
+    "evidence_ref": "results/0.4.0/Aix0022.json"
+  },
+  "replacement_id": null
+}

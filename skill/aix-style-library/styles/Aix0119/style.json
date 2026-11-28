@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0119",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "旋涡藏眼",
+  "description": "思考姿态中的头部化为黑白漩涡，隐藏的眼睛从油画纹理中浮现，灰绿环境把凝视深渊变成心理寓言。",
+  "category": "painting",
+  "tags": [
+    "油画",
+    "厚涂",
+    "低饱和",
+    "肌理",
+    "超现实",
+    "黑白旋涡",
+    "干笔擦痕"
+  ],
+  "aliases": [
+    "灰绿油画旋涡",
+    "厚涂黑白涡流",
+    "vortex impasto art",
+    "muted green oil swirl"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以灰绿背景、黑白漩涡和隐约眼睛表现思考与混乱的心理肖像。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "厚重数字油画笔触结合概括形体，旋转笔法走势清晰有序而非杂乱涂抹"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "低饱和灰绿环境压低整体彩度，纯黑与冷白交织的旋涡核心形成局部高对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "柔和克制侧光仅烘托油画笔触与涡流起伏，回避戏剧化写实镜面高光"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "饱满油画刷痕、粗粝画布颗粒与局部干笔飞白擦痕层次丰富"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "沉稳静态主结构与向内剧烈卷收的圆形旋涡动势形成静动张力，汇聚于中心微光焦点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "平滑洁净的现代商业矢量与平涂色块"
+    },
+    {
+      "id": "N02",
+      "text": "艳丽高饱和多色背景与轻快卡通感"
+    },
+    {
+      "id": "N03",
+      "text": "旋涡失去清晰中心焦点导致画面发脏杂乱"
+    }
+  ],
+  "suitable_for": [
+    "哲思肖像",
+    "悬疑封面",
+    "艺术海报"
+  ],
+  "weak_for": [
+    "儿童绘本",
+    "食品广告"
+  ],
+  "known_failures": [
+    "漩涡若没有明确中心会显得脏乱，应保留一个隐藏但可辨的凝视点。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0119.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0119.json"
+  },
+  "replacement_id": null
+}

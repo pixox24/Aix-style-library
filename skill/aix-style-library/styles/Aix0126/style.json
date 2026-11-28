@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0126",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "赤室孤灯",
+  "description": "深红房间里的人伏在桌前创作，暖黄台灯切开压抑暗部，粗犷手绘笔触把专注变成一场深夜自救。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "暗调",
+    "高对比",
+    "手绘",
+    "肌理",
+    "深红暖黄",
+    "表现主义"
+  ],
+  "aliases": [
+    "深红孤灯厚涂",
+    "表现主义暗红光影",
+    "crimson lamp impasto",
+    "dark red expressive painting"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以深红室内、单盏暖黄台灯和桌前创作姿态表现深夜专注与压抑。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "粗犷手绘感数字厚涂，以豪放概括的笔触塑形，摒弃工整摄影写实"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "浓郁深红基底、沉重黑褐暗部与单一饱和暖黄亮区形成炽热局域对比"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "单一集中暖色点光源切开四周沉暗，严控杂色补光与多光源干扰"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "外露粗刷痕、颜料厚薄交错与轻微粗颗粒保留强烈手工绘画情绪"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "大面积暗部从四周向偏心聚焦亮区收拢，形成包裹感极强的封闭视觉中心"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "明亮洁白的现代商业打光"
+    },
+    {
+      "id": "N02",
+      "text": "多色氛围灯与炫技式光斑"
+    },
+    {
+      "id": "N03",
+      "text": "平滑无笔触的矢量商业画风"
+    }
+  ],
+  "suitable_for": [
+    "创作者主题",
+    "编辑封面",
+    "夜间叙事"
+  ],
+  "weak_for": [
+    "户外全景",
+    "纯产品白底图"
+  ],
+  "known_failures": [
+    "红色过强会淹没创作动作，应保留桌面、手势和台灯三者关系。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0126.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0126.json"
+  },
+  "replacement_id": null
+}

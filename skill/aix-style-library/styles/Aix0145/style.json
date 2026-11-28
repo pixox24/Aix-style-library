@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "Aix0145",
+  "version": "1.1.0",
+  "status": "active",
+  "name": "霓虹雨候",
+  "description": "青蓝雨夜街道被一块红色霓虹切亮，吧台人物和湿地反射构成现代都市等待的冷暖电影画面。",
+  "category": "painting",
+  "tags": [
+    "厚涂",
+    "电影感",
+    "霓虹",
+    "冷色调",
+    "暗调",
+    "青蓝红霓虹",
+    "湿润反光"
+  ],
+  "aliases": [
+    "青蓝红霓虹电影画",
+    "冷暖湿润夜景风",
+    "teal red neon noir",
+    "moody rainy painting"
+  ],
+  "thumbnail": {
+    "path": "thumbnail.webp",
+    "media_type": "image/webp",
+    "alt": "以青蓝雨夜、红色霓虹和湿地反射表现都市孤独与深夜等待。"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "medium",
+      "tier": "core",
+      "text": "氛围感数字绘画与简化硬朗结构结合，保留湿润柔滑反照笔触而不流于摄影写实"
+    },
+    {
+      "id": "F02",
+      "axis": "palette",
+      "tier": "core",
+      "text": "深邃青蓝冷调主导整体空间，以单一高饱和暖红亮区制造强烈冷暖互补焦点"
+    },
+    {
+      "id": "F03",
+      "axis": "lighting",
+      "tier": "support",
+      "text": "唯一暖红自发光色块照亮局部并向冷暗湿润面漫溢，四周严守低照度冷色氛围"
+    },
+    {
+      "id": "F04",
+      "axis": "texture",
+      "tier": "support",
+      "text": "湿润柔滑反光笔触、微朦细颗粒肌理与松弛刷痕营造潮湿空气感"
+    },
+    {
+      "id": "F05",
+      "axis": "composition",
+      "tier": "accent",
+      "text": "清晰纵深透视线将视觉引向偏心暖红高亮区，大面积冷暗底面承接柔和色光反照"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "杂乱多色赛博朋克霓虹铺满全图"
+    },
+    {
+      "id": "N02",
+      "text": "过度锐利的商业摄影写实材质细节"
+    },
+    {
+      "id": "N03",
+      "text": "大面积暖色喧宾夺主削弱青蓝冷峻基调"
+    }
+  ],
+  "suitable_for": [
+    "都市封面",
+    "音乐视觉",
+    "电影叙事"
+  ],
+  "weak_for": [
+    "田园风景",
+    "白底产品图"
+  ],
+  "known_failures": [
+    "霓虹若出现清晰伪文字会破坏证据，应使用抽象色块或不可读符号。"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/Aix0145.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "quality": {
+    "review_status": "passed",
+    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
+    "tested_at": "2026-09-29",
+    "evidence_ref": "results/0.6.0/Aix0145.json"
+  },
+  "replacement_id": null
+}
