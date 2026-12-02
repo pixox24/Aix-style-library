@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T020",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "负空间河流巨构黑",
+  "description": "超粗几何块面构字，利用贯通上下的蜿蜒S形负空间通道巧妙分割笔画，字即图形、极具先锋海报张力。",
+  "category": "geometric_modern",
+  "tags": [
+    "负空间",
+    "巨物感",
+    "构成",
+    "先锋",
+    "海报字",
+    "图形化"
+  ],
+  "aliases": [
+    "负空间路径构成黑",
+    "先锋图形化粗黑",
+    "negative-space path constructivist",
+    "architectural block display"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "上下双字通过蜿蜒S形负空间通道贯通分割的负空间河流巨构黑标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 4
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "超重字重的几何块面构成骨架，单字外轮廓接近坚实矩形印块"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "粗壮黑块内部挖出连贯流畅的S形弯曲负空间通道，以留白路径充当关键撇画与分割线"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "竖向或双字巨型叠构，上下字的负空间曲线首尾相接贯通全场"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "极致黑块体量与灵动留白流线产生强烈图底反转视觉冲击"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "块面边缘对齐处微型嵌入极小号工业感英文标注"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "字数过多导致负空间切分琐碎失去图形整体感"
+    },
+    {
+      "id": "N02",
+      "text": "细碎阴影描边破坏纯粹图底构成关系"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "illustration",
+      "3d",
+      "photographic"
+    ],
+    "affinity_tags": [
+      "海报",
+      "负空间",
+      "高对比",
+      "极简",
+      "几何",
+      "扁平",
+      "先锋",
+      "山野"
+    ],
+    "preferred_layouts": [
+      "type_hero",
+      "depth_interlock",
+      "editorial_frame"
+    ],
+    "clash_tags": [
+      "繁复洛可可",
+      "儿童涂鸦"
+    ]
+  },
+  "suitable_for": [
+    "先锋平面设计海报",
+    "艺术双年展主视觉",
+    "户外探索与地理杂志封面",
+    "品牌核心视觉锤"
+  ],
+  "weak_for": [
+    "超过4字的长句标题"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T020.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

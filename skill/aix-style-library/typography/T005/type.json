@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "T005",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "悬针极简禅书",
+  "description": "竖向单列孤高禅意书体，横折凝练灵动，末笔中竖化作超长垂直悬针细丝直贯画面底部。",
+  "category": "calligraphy",
+  "tags": [
+    "禅意",
+    "竖排",
+    "悬针",
+    "极简",
+    "枯锋",
+    "东方"
+  ],
+  "aliases": [
+    "悬针禅书体",
+    "极简竖排书法",
+    "zen vertical needle-stroke",
+    "minimalist vertical calligraphy"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "竖向排列、末笔化作超长纤细悬针竖线的极简禅书标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 5
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "纵向单轴凝练骨法，字身扁阔紧凑而纵向气势拉长"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "横画短促劲挺，收尾竖笔骤然提锋拉出垂直如丝的超长悬针线"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "严格沿垂直中线单列纵排，四周环绕极致克制的大面积留白"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "上方字组密实聚气，下方一笔悬针破空释放张力"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "悬针末端或字侧微距点缀一粒极小朱砂印记"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "横向拥挤拉宽的多行满版排版"
+    },
+    {
+      "id": "N02",
+      "text": "繁复花哨的边框与多彩波普装饰"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "painting",
+      "photographic",
+      "graphic"
+    ],
+    "affinity_tags": [
+      "极简",
+      "留白",
+      "禅意",
+      "日系",
+      "黑白",
+      "国风",
+      "暗黑"
+    ],
+    "preferred_layouts": [
+      "central_totem",
+      "negative_space"
+    ],
+    "clash_tags": [
+      "波普",
+      "儿童绘本",
+      "像素",
+      "高饱和"
+    ]
+  },
+  "suitable_for": [
+    "禅意美学海报",
+    "独立电影海报",
+    "戏剧演出主视觉",
+    "哲学人文书封"
+  ],
+  "weak_for": [
+    "横幅宽屏长句标题",
+    "热闹促销信息图"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T005.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "T023",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "中轴流线夹心衬线",
+  "description": "修长高挑的优雅流线衬线体，左右双字遥相呼应，中央开阔中缝垂直嵌排宽字距西文字母。",
+  "category": "geometric_modern",
+  "tags": [
+    "中轴",
+    "高挑",
+    "夹心排版",
+    "高定",
+    "艺术展",
+    "对称感"
+  ],
+  "aliases": [
+    "中缝竖排西文衬线字",
+    "高定流线艺术字",
+    "split-axis tall editorial serif",
+    "gallery vertical-inlay display"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "高挑修长双字左右分立、中央垂直嵌排宽距大写西文字母的中轴流线夹心衬线标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 4
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "宽高比约 1:1.8 的高挑修长现代衬线骨架，姿态挺拔矜贵"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "竖笔融入柔和优美的S形流线弧度，起笔带克制锋角而收笔修长舒展"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "双字（或四字分两组）左右对称拉开间距，正中央通道垂直竖排一列宽字距全大写衬线英文或拼音"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "高挑纵向拉伸感与中轴精密排版构成美术馆级展览秩序"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "左右外侧笔画向内微拢形成视觉括号"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "矮胖扁平的挤压变形"
+    },
+    {
+      "id": "N02",
+      "text": "杂乱涂鸦贴纸破坏中轴留白仪式感"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "photographic",
+      "graphic",
+      "painting",
+      "3d"
+    ],
+    "affinity_tags": [
+      "极简",
+      "留白",
+      "高雅",
+      "品牌",
+      "电影感",
+      "建筑",
+      "柔和"
+    ],
+    "preferred_layouts": [
+      "central_totem",
+      "editorial_frame",
+      "negative_space"
+    ],
+    "clash_tags": [
+      "波普",
+      "卡通",
+      "像素",
+      "涂鸦"
+    ]
+  },
+  "suitable_for": [
+    "当代艺术展海报",
+    "高端香氛与家居主视觉",
+    "美学杂志封面",
+    "新中式空间视觉"
+  ],
+  "weak_for": [
+    "奇数长句标题（难以形成对称夹心构图）"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T023.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

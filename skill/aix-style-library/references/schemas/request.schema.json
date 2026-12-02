@@ -4,6 +4,8 @@
   "title": "Aix request",
   "oneOf": [
     { "$ref": "#/$defs/search" },
+    { "$ref": "#/$defs/typeSearch" },
+    { "$ref": "#/$defs/pair" },
     { "$ref": "#/$defs/prepare" }
   ],
   "$defs": {
@@ -12,7 +14,7 @@
       "additionalProperties": false,
       "required": ["id", "reason"],
       "properties": {
-        "id": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1, "maxLength": 64 },
         "reason": { "type": "string", "minLength": 1, "maxLength": 200 }
       }
     },
@@ -37,6 +39,108 @@
         "limit": { "type": "integer", "minimum": 1, "maximum": 5 }
       }
     },
+    "typeSearch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["api_version", "operation", "query", "terms", "category", "limit"],
+      "properties": {
+        "api_version": { "const": "1.0" },
+        "operation": { "const": "type-search" },
+        "query": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "terms": {
+          "type": "array", "minItems": 1, "maxItems": 8, "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 40 }
+        },
+        "category": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "enum": [
+                "calligraphy",
+                "serif_swash",
+                "stone_seal",
+                "geometric_modern",
+                "heavy_display",
+                "pop_ornament"
+              ]
+            }
+          ]
+        },
+        "limit": { "type": "integer", "minimum": 1, "maximum": 5 }
+      }
+    },
+    "pair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["api_version", "operation", "limit"],
+      "properties": {
+        "api_version": { "const": "1.0" },
+        "operation": { "const": "pair" },
+        "style_id": { "type": ["string", "null"], "minLength": 1, "maxLength": 64 },
+        "typography_id": { "type": ["string", "null"], "minLength": 1, "maxLength": 64 },
+        "limit": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "exclude_styles": {
+          "type": "array",
+          "maxItems": 500,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 64 }
+        },
+        "exclude_types": {
+          "type": "array",
+          "maxItems": 500,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 64 }
+        }
+      }
+    },
+    "posterCopy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["headline"],
+      "properties": {
+        "headline": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "subheadline": { "type": ["string", "null"], "minLength": 1, "maxLength": 200 },
+        "kicker": { "type": ["string", "null"], "minLength": 1, "maxLength": 200 },
+        "seal_or_badge": { "type": ["string", "null"], "minLength": 1, "maxLength": 40 }
+      }
+    },
+    "posterSpec": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["typography_id", "copy"],
+      "properties": {
+        "typography_id": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "typography_version": {
+          "oneOf": [
+            { "type": "null" },
+            { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" }
+          ]
+        },
+        "typography_strength": {
+          "oneOf": [
+            { "type": "null" },
+            { "enum": ["light", "balanced", "strong"] }
+          ]
+        },
+        "layout": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "enum": [
+                "negative_space",
+                "depth_interlock",
+                "editorial_frame",
+                "central_totem",
+                "diagonal_impact",
+                "type_hero"
+              ]
+            }
+          ]
+        },
+        "use_specimen_reference": { "type": "boolean" },
+        "copy": { "$ref": "#/$defs/posterCopy" }
+      }
+    },
     "prepare": {
       "type": "object",
       "additionalProperties": false,
@@ -47,7 +151,12 @@
       "properties": {
         "api_version": { "const": "1.0" },
         "operation": { "const": "prepare" },
-        "style_id": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "style_id": {
+          "oneOf": [
+            { "type": "null" },
+            { "type": "string", "minLength": 1, "maxLength": 64 }
+          ]
+        },
         "style_version": {
           "oneOf": [
             { "type": "null" },
@@ -79,6 +188,12 @@
             }
           }
         },
+        "poster": {
+          "oneOf": [
+            { "type": "null" },
+            { "$ref": "#/$defs/posterSpec" }
+          ]
+        },
         "resolution": {
           "type": "object",
           "additionalProperties": false,
@@ -91,10 +206,33 @@
             "exclude_avoid": {
               "type": "array",
               "items": { "$ref": "#/$defs/excludeItem" }
+            },
+            "exclude_type_features": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/excludeItem" }
+            },
+            "exclude_type_avoid": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/excludeItem" }
             }
           }
         }
-      }
+      },
+      "allOf": [
+        {
+          "if": {
+            "not": {
+              "required": ["poster"],
+              "properties": { "poster": { "type": "object" } }
+            }
+          },
+          "then": {
+            "properties": {
+              "style_id": { "type": "string", "minLength": 1, "maxLength": 64 }
+            }
+          }
+        }
+      ]
     }
   }
 }

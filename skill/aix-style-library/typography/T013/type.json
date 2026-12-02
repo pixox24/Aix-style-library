@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T013",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "摩崖斑驳石拓重黑",
+  "description": "雄浑厚重的方正碑刻牌匾骨架，笔画内部布满真实金石拓片斑驳气孔与风化残破肌理。",
+  "category": "stone_seal",
+  "tags": [
+    "碑拓",
+    "拓印",
+    "石刻",
+    "斑驳",
+    "沧桑",
+    "牌匾"
+  ],
+  "aliases": [
+    "金石拓片重黑",
+    "斑驳摩崖石刻体",
+    "weathered stone rubbing display",
+    "inscribed plaque heavy type"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "竖排厚重方正、笔画内布满金石风化斑驳气孔肌理的摩崖斑驳石拓重黑标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 6
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "顶天立地的宽厚方正碑榜块面骨架，横平竖直、体量感极强"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "粗壮笔画边缘呈石刻崩落微缺口，内部饱含金石拓印颗粒、砂眼与岁月风化斑驳感"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "紧密笃定的竖排或横排牌匾式构字，笔画占满字格形成视觉壁垒"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "稳如磐石的静态体块与丰富微观残破肌理形成强烈质感对比"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "边缘伴随轻微宣纸墨拓晕散燥点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "光滑平整毫无肌理的现代数码矢量渐变"
+    },
+    {
+      "id": "N02",
+      "text": "纤弱轻飘的细线花体"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "painting",
+      "illustration"
+    ],
+    "affinity_tags": [
+      "版画",
+      "木刻",
+      "复古",
+      "颗粒",
+      "国风",
+      "暗黑",
+      "厚涂",
+      "历史"
+    ],
+    "preferred_layouts": [
+      "central_totem",
+      "type_hero",
+      "depth_interlock"
+    ],
+    "clash_tags": [
+      "软萌",
+      "未来科幻",
+      "赛璐璐"
+    ]
+  },
+  "suitable_for": [
+    "历史文化展览",
+    "老字号餐饮视觉",
+    "民俗非遗海报",
+    "硬派电影与游戏封面"
+  ],
+  "weak_for": [
+    "轻盈现代极简科技产品"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T013.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

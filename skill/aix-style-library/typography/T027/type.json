@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T027",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "断笔切口赛博矩阵",
+  "description": "宽扁硬朗的未来科幻矩阵重黑，关键笔画连接处做几何斜切消隐断口，工业机甲秩序感极强。",
+  "category": "heavy_display",
+  "tags": [
+    "赛博朋克",
+    "科幻",
+    "断笔",
+    "机甲",
+    "矩阵",
+    "工业风"
+  ],
+  "aliases": [
+    "科幻断笔重黑",
+    "机甲切口矩阵字",
+    "sci-fi stencil-cut heavy",
+    "cyberpunk modular matrix sans"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "宽扁硬朗、笔画交接处带精准几何斜切断口的断笔切口赛博矩阵标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "宽扁稳固的模块化几何矩阵骨架，微倾且顶底切齐如装甲铭牌"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "厚重平直宽条笔画，在横竖交汇或转折处做精准 45° 喷漆模板式（Stencil）几何断笔留白"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "等高紧密水平阵列排布，辅以宽字距微型数字编码或英文角标"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "严谨冷峻的机械模组感，断而不散、视觉识别极快"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "局部笔画外角做利落倒角切边"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "手写软笔连丝与有机自然藤蔓曲线"
+    },
+    {
+      "id": "N02",
+      "text": "断口过多过碎导致汉字支离破碎"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "3d",
+      "graphic",
+      "photographic",
+      "illustration"
+    ],
+    "affinity_tags": [
+      "赛博朋克",
+      "科幻",
+      "故障艺术",
+      "硬边",
+      "3d",
+      "暗黑",
+      "工业"
+    ],
+    "preferred_layouts": [
+      "editorial_frame",
+      "depth_interlock",
+      "diagonal_impact"
+    ],
+    "clash_tags": [
+      "水墨",
+      "儿童绘本",
+      "田园水彩"
+    ]
+  },
+  "suitable_for": [
+    "科幻电影与游戏海报",
+    "硬核硬件数码视觉",
+    "机能服饰Lookbook",
+    "未来城市概念封面"
+  ],
+  "weak_for": [
+    "传统民俗与亲子温暖题材"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T027.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

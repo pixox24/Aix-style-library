@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T019",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "圆环闭环现代等线",
+  "description": "微斜利落的现代几何无衬线体，口部构件正圆跑道化、竖撇末端呈干净圆弧摆尾，清爽户外生活方式感。",
+  "category": "geometric_modern",
+  "tags": [
+    "几何",
+    "等线",
+    "无衬线",
+    "现代",
+    "圆环",
+    "户外"
+  ],
+  "aliases": [
+    "几何圆环黑体",
+    "现代户外等线字",
+    "geometric loop sans",
+    "clean lifestyle display sans"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "微斜几何无衬线骨架、口部呈圆环闭合且竖撇弧形摆尾的圆环闭环现代等线标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 10
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "微向右倾 5° 的干净现代几何无衬线骨架，字面饱满匀称"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "等粗扁平笔画配利落平切端头，口字与日字等封闭部件重构为正圆或跑道圆环，竖撇作优雅四分之一圆弧收尾"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "紧凑横排高识别度标题列，极易搭配简洁无衬线英文或标语短句"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "硬朗直线与几何正圆弧度交替出现，现代感与呼吸感兼备"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "点画可简化为干净利落的几何斜切短矩或圆点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "传统毛笔飞白与做旧腐蚀残边"
+    },
+    {
+      "id": "N02",
+      "text": "繁琐古典衬线花饰"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "photographic",
+      "illustration",
+      "3d"
+    ],
+    "affinity_tags": [
+      "扁平",
+      "几何",
+      "极简",
+      "矢量",
+      "清新",
+      "户外",
+      "现代",
+      "品牌"
+    ],
+    "preferred_layouts": [
+      "editorial_frame",
+      "negative_space",
+      "depth_interlock"
+    ],
+    "clash_tags": [
+      "古风碑拓",
+      "哥特暗黑"
+    ]
+  },
+  "suitable_for": [
+    "户外露营与运动海报",
+    "现代生活方式品牌",
+    "新消费产品主视觉",
+    "城市展览导视"
+  ],
+  "weak_for": [
+    "古典历史剧与传统水墨题材"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T019.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

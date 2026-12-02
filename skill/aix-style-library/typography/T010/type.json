@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T010",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "丝带回环高反差",
+  "description": "厚重竖干与极细丝线形成戏剧性高反差的艺术字，笔画末端化作柔滑8字回环丝带。",
+  "category": "serif_swash",
+  "tags": [
+    "高对比",
+    "丝带",
+    "回环",
+    "时尚",
+    "摩登",
+    "衬线"
+  ],
+  "aliases": [
+    "高反差丝带体",
+    "时尚回环宋黑",
+    "high-contrast ribbon display",
+    "couture loop serif"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "粗竖干与极细回环丝带线强烈对比的丝带回环高反差标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 6
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "极具现代时尚杂志感的高反差微斜骨架，主竖干宽厚如柱而副笔纤若游丝"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "起笔带锐利喇叭切角，撇折笔画连续打弯形成饱满优雅的水滴形丝带回环"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "短词紧凑并列，横向超长起笔横画与底部回环丝带一左一右拉出戏剧张力"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "块面感与线条感在同一字内极致碰撞"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "回环丝带空隙处贴合斜率嵌入极小号精致西文点缀"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "粗细均一缺乏对比的普通圆体或等线体"
+    },
+    {
+      "id": "N02",
+      "text": "粗糙残破的做旧腐蚀边缘"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "photographic",
+      "3d",
+      "illustration"
+    ],
+    "affinity_tags": [
+      "高对比",
+      "时尚",
+      "电影感",
+      "暗黑",
+      "极简",
+      "品牌",
+      "人像"
+    ],
+    "preferred_layouts": [
+      "editorial_frame",
+      "depth_interlock",
+      "type_hero"
+    ],
+    "clash_tags": [
+      "儿童绘本",
+      "像素",
+      "木刻"
+    ]
+  },
+  "suitable_for": [
+    "时尚杂志封面",
+    "高端品牌发布",
+    "剧情片海报",
+    "音乐专辑封面"
+  ],
+  "weak_for": [
+    "多字数密集排印"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T010.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

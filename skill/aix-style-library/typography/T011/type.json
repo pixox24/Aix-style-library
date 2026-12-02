@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "T011",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "银幕字幕连笔细体",
+  "description": "独立电影片名感的纤细手写衬线字组，笔画修长挺拔、字间以克制细丝轻轻勾连，故事感浓郁。",
+  "category": "serif_swash",
+  "tags": [
+    "电影感",
+    "手写宋",
+    "叙事",
+    "纤细",
+    "文艺",
+    "字幕"
+  ],
+  "aliases": [
+    "电影片名细体",
+    "文艺连笔手写宋",
+    "indie cinema title serif",
+    "narrative thin linked type"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "双行修长纤细、笔画带克制连丝并配底部电影感英文的银幕字幕连笔细体标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 4,
+    "max": 10
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "高挑纤瘦的手写感细宋骨架，微微右倾且保持整齐端正的阅读轴线"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "笔画纤细但起收笔顿挫清晰，相邻笔画偶用顺势牵丝连笔赋予手写温度"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "居中双行电影片名式排布，正下方稳重对齐一行无衬线或衬线英文译名"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "内敛安静的叙事节奏，不喧宾夺主而与纪实或插画意境深层共鸣"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "首尾横撇做适度水平舒展拉丝"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "夸张炸裂的街头涂鸦与荧光底托"
+    },
+    {
+      "id": "N02",
+      "text": "粗肥膨胀的卡通泡泡笔画"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "photographic",
+      "illustration",
+      "painting"
+    ],
+    "affinity_tags": [
+      "电影感",
+      "胶片",
+      "叙事",
+      "柔和",
+      "复古",
+      "冷色调",
+      "人像"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "editorial_frame",
+      "central_totem"
+    ],
+    "clash_tags": [
+      "波普",
+      "像素",
+      "潮玩"
+    ]
+  },
+  "suitable_for": [
+    "电影感故事海报",
+    "摄影集封面",
+    "播客与纪录片视觉",
+    "情感专栏头图"
+  ],
+  "weak_for": [
+    "喧闹电商大促海报"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T011.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

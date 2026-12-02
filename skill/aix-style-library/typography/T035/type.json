@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "T035",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "丝带涂鸦露营字组",
+  "description": "跃动倾斜的手写宽笔刷字组，长弧底托飘带串联微缩主题剪影小图标与欢快墨点，节庆氛围拉满。",
+  "category": "pop_ornament",
+  "tags": [
+    "涂鸦字组",
+    "露营",
+    "节庆",
+    "小图标",
+    "手写刷",
+    "活力"
+  ],
+  "aliases": [
+    "露营节庆涂鸦字组",
+    "带微缩图标手写标题",
+    "festival doodle-icon brush lockup",
+    "lively ribbon badge lettering"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "双行跃动手写宽笔刷字配下划长飘带及微缩帐篷小插画的丝带涂鸦露营字组标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 3,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "右上微扬的饱满手写宽软笔骨架，字形富有弹性张力与欢聚热闹感"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "柔韧有力的圆润宽笔刷笔画，起收笔带灵动回锋与长弧连带"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "双行紧凑叠排，行间与字底由柔滑长弧丝带贯穿承托形成稳定三角构图"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "厚实主字与轻巧装饰点线形成丰富好逛的视觉趣味"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "字组右上空缺处巧妙嵌放一枚与海报主题呼应的极简微缩剪影小图标（如帐篷、音符、星月）及飞溅圆点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "冷清寡淡的极细单线"
+    },
+    {
+      "id": "N02",
+      "text": "小图标喧宾夺主遮挡主标题关键笔画"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "graphic",
+      "3d",
+      "photographic"
+    ],
+    "affinity_tags": [
+      "插画",
+      "暖色调",
+      "海报",
+      "扁平",
+      "户外",
+      "音乐",
+      "市井"
+    ],
+    "preferred_layouts": [
+      "diagonal_impact",
+      "negative_space",
+      "depth_interlock"
+    ],
+    "clash_tags": [
+      "极简冷淡黑白",
+      "肃穆宗教古典"
+    ]
+  },
+  "suitable_for": [
+    "露营音乐节与假日活动海报",
+    "美食节与夜市主视觉",
+    "文旅打卡宣发封面",
+    "品牌快闪活动"
+  ],
+  "weak_for": [
+    "极简学术论文或高冷奢侈品大片"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T035.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

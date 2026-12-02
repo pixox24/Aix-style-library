@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "T031",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "高亮涂抹导视斜黑",
+  "description": "醒目粗圆角斜黑体叠印在斜向宽笔刷胶囊高亮色块底托上，配波浪箭头与嵌入短句，行动号召力极强。",
+  "category": "pop_ornament",
+  "tags": [
+    "底托色块",
+    "高亮",
+    "箭头",
+    "波普",
+    "活动宣发",
+    "高转化"
+  ],
+  "aliases": [
+    "马克笔高亮底托黑体",
+    "导视箭头斜黑字组",
+    "highlighter-swipe action lockup",
+    "bold callout banner sans"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "粗圆角斜黑字叠印在斜向宽胶囊底托色块上并配波浪箭头的导视斜黑标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 3,
+    "max": 10
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "饱满醒目的粗圆角斜向重黑体骨架，整体呈 10°～15° 向右上昂扬推进"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "厚实等宽笔画结合柔和内圆角与灵动弯脚，确保在色块底托上笔画清晰分明"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "双行阶梯错位字组背后衬以斜向宽圆头胶囊涂抹色块底托（底托取画面高明度对比强调色），空档处嵌入两行斜体英文短语"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "深浅强反差色块托底使标题在任何复杂画面上都能一秒抓人眼球"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "字组首尾穿插手绘感波浪前进箭头与利落速度下划线"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "底托色与文字色明度相近导致糊成一片"
+    },
+    {
+      "id": "N02",
+      "text": "古典严肃碑刻与凄清哀婉意境"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "illustration",
+      "3d",
+      "photographic"
+    ],
+    "affinity_tags": [
+      "波普",
+      "扁平",
+      "撞色",
+      "高对比",
+      "海报",
+      "矢量",
+      "年轻",
+      "户外"
+    ],
+    "preferred_layouts": [
+      "diagonal_impact",
+      "depth_interlock",
+      "type_hero"
+    ],
+    "clash_tags": [
+      "水墨禅意",
+      "古典油画",
+      "暗黑哥特"
+    ]
+  },
+  "suitable_for": [
+    "小红书爆款封面",
+    "校园与社群招募海报",
+    "旅行出发与运动号召海报",
+    "快闪市集宣发"
+  ],
+  "weak_for": [
+    "庄重肃穆的纪念与传统礼仪海报"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T031.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

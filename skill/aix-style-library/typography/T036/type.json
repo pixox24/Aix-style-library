@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "id": "T036",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "丁达尔射线弥散光影",
+  "description": "锐利高挑衬线字形与定向体积光束交融，笔画边缘向单侧投射柔和光学弥散雾化光晕，梦幻高级。",
+  "category": "pop_ornament",
+  "tags": [
+    "光影字",
+    "弥散光",
+    "丁达尔",
+    "发光",
+    "梦幻",
+    "电影感"
+  ],
+  "aliases": [
+    "体积光射线衬线字",
+    "光学弥散柔焦字效",
+    "tyndall light-ray glow serif",
+    "ethereal optical blur display"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "dark_card",
+    "alt": "暗底上锐利衬线亮字向斜侧投射柔和丁达尔射线光晕的丁达尔射线弥散光影标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 5
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "挺拔修长的现代高对比衬线骨架，字心轮廓保持清晰锐利的高光边界"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "笔画核心明亮凝实，同时沿统一斜向光源拉出半透明渐变雾化的丁达尔体积光束与光学弥散柔焦尾迹"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "克制简短的大字居中或偏上悬浮排布，需要暗调或中低明度纵深背景承载光晕层次"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "实边锐度与虚边流光交织，营造光影穿过尘雾的银幕空间感"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "笔画转折高光点处散发微弱柔和星芒光斑"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "纯白高亮平涂背景导致发光光束彻底消失"
+    },
+    {
+      "id": "N02",
+      "text": "廉价高饱和霓虹灯管塑料描边或全字过度模糊失焦"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "photographic",
+      "3d",
+      "painting",
+      "illustration"
+    ],
+    "affinity_tags": [
+      "暗黑",
+      "电影感",
+      "柔光",
+      "逆光",
+      "梦幻",
+      "超现实",
+      "冷色调",
+      "胶片"
+    ],
+    "preferred_layouts": [
+      "central_totem",
+      "negative_space",
+      "type_hero"
+    ],
+    "clash_tags": [
+      "纯白底产品",
+      "扁平色块无渐变",
+      "木刻版画"
+    ]
+  },
+  "suitable_for": [
+    "悬疑与文艺电影海报",
+    "光影艺术展主视觉",
+    "音乐剧与舞台演出封面",
+    "高端科技概念海报"
+  ],
+  "weak_for": [
+    "纯白底色海报",
+    "超过6字的密集文字"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T036.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

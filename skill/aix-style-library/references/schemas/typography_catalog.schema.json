@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aix-style-library.example/schemas/typography_catalog.schema.json",
+  "title": "Aix typography catalog index",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "library_version", "source_digest", "typographies"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "library_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "source_digest": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "typographies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id", "version", "status", "name", "description", "category",
+          "tags", "aliases", "suitable_for", "recommended_chars",
+          "preferred_layouts", "specimen_path", "specimen_polarity",
+          "specimen_alt", "content_hash"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^T(?:(?!000$)[0-9]{3}|[1-9][0-9]{3,5})$"
+          },
+          "version": {
+            "type": "string",
+            "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+          },
+          "status": { "enum": ["draft", "active", "deprecated"] },
+          "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "description": { "type": "string", "minLength": 1, "maxLength": 240 },
+          "category": {
+            "enum": [
+              "calligraphy",
+              "serif_swash",
+              "stone_seal",
+              "geometric_modern",
+              "heavy_display",
+              "pop_ornament"
+            ]
+          },
+          "tags": {
+            "type": "array", "minItems": 1, "maxItems": 12, "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1, "maxLength": 24 }
+          },
+          "aliases": {
+            "type": "array", "maxItems": 8, "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1, "maxLength": 60 }
+          },
+          "suitable_for": {
+            "type": "array", "minItems": 1, "maxItems": 6, "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1, "maxLength": 80 }
+          },
+          "recommended_chars": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["min", "max"],
+            "properties": {
+              "min": { "type": "integer", "minimum": 1, "maximum": 20 },
+              "max": { "type": "integer", "minimum": 1, "maximum": 30 }
+            }
+          },
+          "preferred_layouts": {
+            "type": "array", "minItems": 1, "maxItems": 6, "uniqueItems": true,
+            "items": {
+              "enum": [
+                "negative_space",
+                "depth_interlock",
+                "editorial_frame",
+                "central_totem",
+                "diagonal_impact",
+                "type_hero"
+              ]
+            }
+          },
+          "specimen_path": {
+            "type": "string",
+            "pattern": "^typography/T(?:(?!000/)[0-9]{3}|[1-9][0-9]{3,5})/specimen\\.webp$"
+          },
+          "specimen_polarity": { "enum": ["light_card", "dark_card"] },
+          "specimen_alt": { "type": "string", "minLength": 1, "maxLength": 180 },
+          "content_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    }
+  }
+}

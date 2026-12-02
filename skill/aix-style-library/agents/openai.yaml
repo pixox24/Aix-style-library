@@ -1,7 +1,7 @@
 interface:
-  display_name: "Aix 图片风格库"
-  short_description: "按 Aix 编号或视觉描述查询图片风格并生成可用提示词"
-  default_prompt: "使用 $aix-style-library 的 0001 风格，画一只坐在窗边的猫，竖版 9:16。"
+  display_name: "Aix 图片风格与海报库"
+  short_description: "查询 Aix 视觉风格与精选标题字体，三轴融合生成端到端海报与提示词"
+  default_prompt: "使用 $aix-style-library 的 Aix0012 风格搭配 T001 苍劲榜书字体，做一张竖版 3:4 海报，主标题「山野秋茶」，副标「AUTUMN TEA」。"
 
 policy:
   allow_implicit_invocation: true

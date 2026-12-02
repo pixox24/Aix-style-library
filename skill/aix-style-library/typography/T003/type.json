@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "T003",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "皴擦水墨散锋",
+  "description": "如山水画山石皴擦般的散锋水墨字，墨色浓淡焦湿层次丰富，对角错落构图空灵悠远。",
+  "category": "calligraphy",
+  "tags": [
+    "水墨",
+    "皴擦",
+    "散锋",
+    "山水",
+    "留白",
+    "写意"
+  ],
+  "aliases": [
+    "山水皴擦书体",
+    "写意水墨字",
+    "ink wash textured calligraphy",
+    "landscape brush lettering"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "浓淡干湿层次分明、对角错落排布的皴擦水墨散锋标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 4
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "写意拙朴的宽博自然骨架，打破方格束缚如山石屹立"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "散锋枯笔皴擦与宿墨晕染并存，同一字内兼具焦墨重笔与淡墨枯丝"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "双字或多字呈对角阶梯式大幅错落排布，留白处嵌极简全大写衬线英文"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "疏可跑马、密不透风的山水画式虚实空间"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "笔锋边缘保留宣纸纤维自然渗化毛边与干擦残墨"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "边缘如矢量刀切般生硬锐利的数码字形"
+    },
+    {
+      "id": "N02",
+      "text": "高饱和霓虹描边与立体塑料光泽"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "painting",
+      "illustration",
+      "photographic"
+    ],
+    "affinity_tags": [
+      "水墨",
+      "国风",
+      "柔和",
+      "禅意",
+      "留白",
+      "水彩",
+      "颗粒"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "type_hero",
+      "central_totem"
+    ],
+    "clash_tags": [
+      "赛博朋克",
+      "像素",
+      "波普",
+      "硬边矢量"
+    ]
+  },
+  "suitable_for": [
+    "艺术展览海报",
+    "人文纪录片",
+    "东方美学书封",
+    "茶器与香道视觉"
+  ],
+  "weak_for": [
+    "5字以上紧凑横排标题",
+    "高密度促销海报"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T003.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

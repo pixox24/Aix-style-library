@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T021",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "禅意单线意象篆构",
+  "description": "极细均匀圆头单线造字，内部构件提炼为水滴、火焰、幽谷等几何意象符号，空灵静谧。",
+  "category": "geometric_modern",
+  "tags": [
+    "单线",
+    "极简",
+    "意象",
+    "禅意",
+    "线构",
+    "高雅"
+  ],
+  "aliases": [
+    "极简意象单线体",
+    "东方几何细线字",
+    "zen monoline ideogram",
+    "minimalist geometric line type"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "以纤细均匀圆头单线将内部部件提炼为几何对称符号的禅意单线意象篆构标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 4
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "宽绰通透的极简几何单线骨架，横平竖直配大圆角转折"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "全字由等粗纤细圆头线条构成，内部繁杂部件抽象为对称水滴、莲瓣或曲水几何图形"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "双字水平舒展并置，留出充足字间与四周空灵负空间"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "外框方正理性、内里曲线灵动，一笔一画皆具现代极简符号美感"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "主竖撇末端自然向下延伸拉出一段优雅缓弧收尾"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "厚重油墨块面与杂乱噪点背景"
+    },
+    {
+      "id": "N02",
+      "text": "花哨立体挤出与多重彩色描边"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "illustration",
+      "photographic"
+    ],
+    "affinity_tags": [
+      "极简",
+      "留白",
+      "线稿",
+      "禅意",
+      "柔和",
+      "日系",
+      "清新"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "central_totem",
+      "editorial_frame"
+    ],
+    "clash_tags": [
+      "赛博朋克",
+      "厚涂撞色",
+      "波普贴纸"
+    ]
+  },
+  "suitable_for": [
+    "高端民宿与茶室海报",
+    "极简设计展视觉",
+    "香氛与疗愈品牌",
+    "东方极简书封"
+  ],
+  "weak_for": [
+    "高信息密度促销海报",
+    "复杂花哨背景"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T021.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

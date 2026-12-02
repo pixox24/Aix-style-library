@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "T008",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "卷草星芒花体宋",
+  "description": "中西合璧的高反差花饰衬线字组，笔画末端延伸出西洋卷草旋涡花线并点缀璀璨四角星芒。",
+  "category": "serif_swash",
+  "tags": [
+    "花体",
+    "星芒",
+    "卷草",
+    "浪漫",
+    "梦幻",
+    "衬线"
+  ],
+  "aliases": [
+    "星芒花饰宋体",
+    "法式卷草衬线字",
+    "starlight flourish serif",
+    "ornamental swash lettering"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "双行微斜衬线字环绕优美卷草游丝曲线与四角星芒的卷草星芒花体宋标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 4,
+    "max": 10
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "融合西文铜版花体韵律的高对比斜切宋黑骨架，曲线柔韧华美"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "主干饱满挺拔，起收笔外延出纤细流畅的大回环卷草花饰曲线（Swash）"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "双行微斜上扬紧凑编排，上下行游丝曲线彼此环抱呼应成椭圆形视觉场"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "厚重核心字块与轻盈外围游丝形成华丽呼吸层次"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "游丝旋涡周围错落点缀数颗锐利四角星芒符号强化梦幻精致感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "冷硬极简的工业几何方块字"
+    },
+    {
+      "id": "N02",
+      "text": "游丝过度缠绕穿过字心破坏文字可读性"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "3d",
+      "painting",
+      "graphic"
+    ],
+    "affinity_tags": [
+      "梦幻",
+      "超现实",
+      "柔和",
+      "音乐",
+      "奇幻",
+      "高对比",
+      "复古"
+    ],
+    "preferred_layouts": [
+      "type_hero",
+      "negative_space",
+      "diagonal_impact"
+    ],
+    "clash_tags": [
+      "极简线稿",
+      "纪实街拍",
+      "木刻版画"
+    ]
+  },
+  "suitable_for": [
+    "音乐节与演出海报",
+    "礼盒包装主视觉",
+    "时尚美妆宣发",
+    "幻想绘本封面"
+  ],
+  "weak_for": [
+    "极简冷淡工业风",
+    "超过12字的长标题"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T008.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

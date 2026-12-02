@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T022",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "丝线贯通水滴对比",
+  "description": "现代几何高对比宋黑骨架，点画化作饱满圆润水滴形，一道纤细S形弧线横穿多字连成一体。",
+  "category": "geometric_modern",
+  "tags": [
+    "连笔",
+    "水滴",
+    "几何宋黑",
+    "现代",
+    "诗意",
+    "构成"
+  ],
+  "aliases": [
+    "水滴贯通美术字",
+    "S线连体现代宋黑",
+    "droplet thread-linked display",
+    "poetic geometric contrast type"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "高对比几何宋黑配饱满水滴点画与贯穿三字的优美S形细弧线的丝线贯通水滴对比标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 6
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "端正硬朗的现代几何宋黑混合骨架，竖画厚实笔直、横画纤劲平直"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "点画提炼为饱满水滴造型，口部化为正圆环，并由一条跨字连续的纤细S形游丝弧线串联各字撇捺"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "单行紧凑并列，跨字弧线在字组上方与底部穿针引线形成完整视觉闭环"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "垂直硬边几何直线与柔美贯穿弧线形成精巧力学平衡"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "弧线首尾渐收为锋利如丝的针尖落点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "粗糙毛糙的手绘蜡笔肌理"
+    },
+    {
+      "id": "N02",
+      "text": "各字孤立散落缺乏弧线呼应"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "graphic",
+      "photographic",
+      "3d"
+    ],
+    "affinity_tags": [
+      "现代",
+      "极简",
+      "梦幻",
+      "冷色调",
+      "矢量",
+      "水彩",
+      "品牌"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "editorial_frame",
+      "type_hero"
+    ],
+    "clash_tags": [
+      "粗犷木刻",
+      "像素",
+      "泥塑"
+    ]
+  },
+  "suitable_for": [
+    "江南烟雨与节气海报",
+    "现代艺术展与音乐会",
+    "护肤与水润感产品视觉",
+    "设计感期刊封面"
+  ],
+  "weak_for": [
+    "超过8字的多行长标题"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T022.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

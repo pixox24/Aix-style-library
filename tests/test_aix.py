@@ -740,7 +740,7 @@ class SchemaAndAssetQualityTest(unittest.TestCase):
                     self.assertEqual(img.format, "WEBP", data["id"])
                     self.assertEqual(max(img.size), 640, data["id"])
                     self.assertGreaterEqual(min(img.size), 320, data["id"])
-            if evaluation.is_dir():
+            if (evaluation / "results").is_dir():
                 record = read_json(evaluation / data["quality"]["evidence_ref"])
                 self.assertEqual(record["style_id"], data["id"])
                 self.assertEqual(record["style_version"], data["version"])

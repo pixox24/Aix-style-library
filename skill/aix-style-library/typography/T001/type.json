@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "id": "T001",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "重墨苍劲榜书",
+  "description": "浓墨重压起笔的大字榜书骨架，字势雄浑外拓、末笔长弧枯丝收尾，配竖排或宽距衬线西文与闲章。",
+  "category": "calligraphy",
+  "tags": [
+    "书法",
+    "榜书",
+    "飞白",
+    "苍劲",
+    "国风",
+    "大气"
+  ],
+  "aliases": [
+    "苍劲榜书",
+    "重墨飞白书体",
+    "bold dry-brush calligraphy",
+    "oriental plaque brush"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "白底黑墨重压起笔、长弧飞白收尾并配竖排西文的苍劲榜书标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 6
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "重按顿挫的宽厚毛笔主干骨架，字势外拓雄浑、重心沉稳"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "起笔方峻饱满，主撇或末笔拉出苍劲有力的长弧干笔飞白丝纹"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "主标题大字错落咬合排列，侧边或下方配小字号高对比衬线英文副标平衡重心"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "上紧下松的呼吸节奏，笔画转折留出飞白气口而不粘连糊团"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "标题起首或收尾留白处点缀一枚微缩传统方章与零星飞墨点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "呆板均匀的电脑印刷黑体与等宽死板方块排列"
+    },
+    {
+      "id": "N02",
+      "text": "笔画过度洇墨粘连成无法辨认结构的死黑墨团"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "painting",
+      "illustration",
+      "photographic",
+      "graphic"
+    ],
+    "affinity_tags": [
+      "国风",
+      "水墨",
+      "禅意",
+      "版画",
+      "山野",
+      "东方",
+      "留白",
+      "胶片"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "central_totem",
+      "type_hero"
+    ],
+    "clash_tags": [
+      "儿童绘本",
+      "像素",
+      "黏土",
+      "软萌"
+    ]
+  },
+  "suitable_for": [
+    "文化海报",
+    "文旅山野",
+    "茶酒品牌",
+    "电影片名",
+    "节气封面"
+  ],
+  "weak_for": [
+    "超过8字的长句口号",
+    "密集小字号说明文"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T001.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

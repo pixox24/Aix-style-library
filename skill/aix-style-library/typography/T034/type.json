@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "T034",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "藤蔓卷曲童趣弹簧",
+  "description": "均匀粗圆线手绘字组，笔画末端俏皮卷曲成螺旋弹簧与嫩芽小叶弧线，充满自然野趣与插画呼吸感。",
+  "category": "pop_ornament",
+  "tags": [
+    "童趣",
+    "藤蔓",
+    "卷曲",
+    "手绘线",
+    "春日",
+    "野趣"
+  ],
+  "aliases": [
+    "春日藤蔓卷曲体",
+    "童趣弹簧圆线字",
+    "playful curly-vine monoline",
+    "whimsical sprout hand-lettering"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "田字错落排布、均匀圆线末端卷曲成螺旋与嫩芽形状的藤蔓卷曲童趣弹簧标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 6
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "松弛欢快的田字格或错落手绘骨架，单字轻微摇摆富有童真生机"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "粗细均匀饱满的圆头马克笔线条，关键撇捺与钩画末端俏皮打卷成螺旋小弯钩"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "双行四字方阵或短词紧凑聚拢，字间留出通透空气感"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "规整笔画与跳跃卷曲末端交错，灵动而不杂乱"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "顶角或字侧自然生长出一两枚极简单线嫩芽小叶或心形线符"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "严肃压抑的纯黑巨块与尖锐刀锋"
+    },
+    {
+      "id": "N02",
+      "text": "每个笔画全部打卷导致画面眼花缭乱"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "painting",
+      "graphic"
+    ],
+    "affinity_tags": [
+      "儿童绘本",
+      "水彩",
+      "柔和",
+      "插画",
+      "清新",
+      "贴纸",
+      "自然"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "editorial_frame",
+      "type_hero"
+    ],
+    "clash_tags": [
+      "赛博朋克",
+      "暗黑写实",
+      "冷峻建筑"
+    ]
+  },
+  "suitable_for": [
+    "春日踏青与亲子农场海报",
+    "儿童绘本与自然教育封面",
+    "生活插画市集",
+    "宠物与花店视觉"
+  ],
+  "weak_for": [
+    "高端商务金融峰会海报"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T034.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

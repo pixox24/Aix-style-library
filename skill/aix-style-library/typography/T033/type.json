@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "T033",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "软糯果冻奶油泡泡",
+  "description": "膨胀圆胖的零尖角软糖泡泡字，笔画圆润Q弹、底部拉出柔滑奶油波浪连笔托底，甜美治愈。",
+  "category": "pop_ornament",
+  "tags": [
+    "泡泡字",
+    "软萌",
+    "甜美",
+    "圆体",
+    "可爱",
+    "果冻感"
+  ],
+  "aliases": [
+    "奶油软糖泡泡字",
+    "Q弹圆胖萌趣体",
+    "chubby jelly bubble type",
+    "kawaii cream rounded display"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "膨胀圆胖零尖角、底部带顺滑波浪连笔托底的软糯果冻奶油泡泡标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 6
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "圆滚憨态的低重心宽胖骨架，中宫收拢而外围笔画饱满膨胀"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "彻底消除一切直角与尖锋，所有起收笔与转折均化作圆润Q弹的水滴球头"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "紧密依偎排列，首字或末字底部笔画顺势拉出一条柔滑宽厚的S形奶油波浪托底弧线"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "蓬松柔软的体积感带来极强亲和力与愉悦感"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "笔肚局部可融入柔和同色系渐变或微高光点缀强化Q弹质感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "锋利冰冷的刀切直线与残破噪点"
+    },
+    {
+      "id": "N02",
+      "text": "笔画膨胀过度堵死所有内部字眼导致认不出字"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "3d",
+      "illustration",
+      "graphic"
+    ],
+    "affinity_tags": [
+      "黏土",
+      "柔和",
+      "软萌",
+      "儿童绘本",
+      "甜美",
+      "3d",
+      "水彩"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "depth_interlock",
+      "type_hero"
+    ],
+    "clash_tags": [
+      "暗黑哥特",
+      "碑刻拓片",
+      "硬核机甲"
+    ]
+  },
+  "suitable_for": [
+    "甜品烘焙与奶茶海报",
+    "母婴亲子绘本封面",
+    "毛绒潮玩与萌宠视觉",
+    "春日少女感社媒封面"
+  ],
+  "weak_for": [
+    "严肃科技与历史厚重题材"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T033.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

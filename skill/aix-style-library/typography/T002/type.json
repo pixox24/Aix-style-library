@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "id": "T002",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "疾风飞白行草",
+  "description": "高速干笔扫掠的行草艺术字，大面积丝状飞白与回环游丝撇捺交织，动势凌厉奔放。",
+  "category": "calligraphy",
+  "tags": [
+    "行草",
+    "狂草",
+    "飞白",
+    "枯笔",
+    "速度感",
+    "武侠"
+  ],
+  "aliases": [
+    "狂草飞白体",
+    "疾风干笔书体",
+    "wild cursive feibai brush",
+    "dynamic dry-brush script"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "高速干笔扫掠、带有大回环丝状飞白笔触的疾风行草标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 5
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "纵横开阖的狂放行草骨架，单字轴线随笔势跌宕倾斜"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "疾速干笔侧锋扫掠，笔画中段与末端呈现密集清晰的丝缕状飞白肌理"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "上下或左右字组通过大弧度回环长撇牵引呼应，气脉贯通"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "粗重主笔与极细挑笔形成强烈快慢节奏反差"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "主笔外围伴随一两道凌厉的弧形破空飞丝与墨点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "横平竖直的静态几何算子化字形"
+    },
+    {
+      "id": "N02",
+      "text": "草法过度缭乱变形导致汉字本字无法识别"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "painting",
+      "graphic",
+      "illustration",
+      "3d"
+    ],
+    "affinity_tags": [
+      "水墨",
+      "高对比",
+      "暗黑",
+      "厚涂",
+      "奇幻",
+      "动作",
+      "国风"
+    ],
+    "preferred_layouts": [
+      "diagonal_impact",
+      "central_totem",
+      "depth_interlock"
+    ],
+    "clash_tags": [
+      "儿童绘本",
+      "扁平",
+      "柔和",
+      "像素"
+    ]
+  },
+  "suitable_for": [
+    "动作游戏海报",
+    "节庆宣发",
+    "演出主视觉",
+    "国潮封面"
+  ],
+  "weak_for": [
+    "长句标题",
+    "严谨科技数据图表"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T002.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

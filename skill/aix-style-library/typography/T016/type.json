@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T016",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "盘长回纹极细篆线",
+  "description": "极细等线圆弧小篆重构，汉字部件化作对称连绵的吉祥盘长回纹几何曲线，极简东方高定礼序。",
+  "category": "stone_seal",
+  "tags": [
+    "篆书",
+    "回纹",
+    "细线",
+    "对称",
+    "吉庆",
+    "极简东方"
+  ],
+  "aliases": [
+    "盘长篆书线构体",
+    "极简吉祥小篆",
+    "auspicious seal-script monoline",
+    "oriental knotwork geometric seal"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "竖排对称、以极细均匀圆弧线将汉字化作盘长回纹的盘长回纹极细篆线标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 4
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "严格左右对称的纵向修长小篆骨架，字形化繁为简如东方图腾纹样"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "全字采用粗细完全一致的极细金属丝级圆弧单线，转折尽化为饱满圆环与回纹连线"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "中轴垂直叠排，四周预留奢侈大面积纯净负空间衬托精致线构"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "密集回环纹路与极简外轮廓形成精妙疏密对比"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "笔画首尾闭合或作如意云头微卷收口"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "粗重涂抹笔触掩盖精微内部回环缝隙"
+    },
+    {
+      "id": "N02",
+      "text": "生僻繁杂长句导致篆化后完全无法辨认文字"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "illustration",
+      "3d"
+    ],
+    "affinity_tags": [
+      "极简",
+      "留白",
+      "国风",
+      "对称",
+      "纸艺",
+      "高雅",
+      "品牌"
+    ],
+    "preferred_layouts": [
+      "central_totem",
+      "type_hero",
+      "negative_space"
+    ],
+    "clash_tags": [
+      "涂鸦",
+      "故障艺术",
+      "厚涂狂草"
+    ]
+  },
+  "suitable_for": [
+    "新中式高端礼盒与节庆海报",
+    "东方珠宝香氛视觉",
+    "建筑与美学馆主视觉",
+    "婚礼喜帖"
+  ],
+  "weak_for": [
+    "5字以上日常口语长句",
+    "远视距快闪促销图"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T016.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

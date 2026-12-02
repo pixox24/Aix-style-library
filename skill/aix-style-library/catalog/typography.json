@@ -1,0 +1,1481 @@
+{
+  "schema_version": "1.0",
+  "library_version": "0.8.0",
+  "source_digest": "99dafc03a608fbb4792d19eb6827f604d3c1e68342ba745f97d3ed0a09a1b3ee",
+  "typographies": [
+    {
+      "id": "T001",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "重墨苍劲榜书",
+      "description": "浓墨重压起笔的大字榜书骨架，字势雄浑外拓、末笔长弧枯丝收尾，配竖排或宽距衬线西文与闲章。",
+      "category": "calligraphy",
+      "tags": [
+        "书法",
+        "榜书",
+        "飞白",
+        "苍劲",
+        "国风",
+        "大气"
+      ],
+      "aliases": [
+        "苍劲榜书",
+        "重墨飞白书体",
+        "bold dry-brush calligraphy",
+        "oriental plaque brush"
+      ],
+      "suitable_for": [
+        "文化海报",
+        "文旅山野",
+        "茶酒品牌",
+        "电影片名",
+        "节气封面"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 6
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "central_totem",
+        "type_hero"
+      ],
+      "specimen_path": "typography/T001/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "白底黑墨重压起笔、长弧飞白收尾并配竖排西文的苍劲榜书标准字样卡。",
+      "content_hash": "f4ebbde47c7a5a3b575743f7c76d1a4f40b6e5f5bce2b3883b2a917700a11637"
+    },
+    {
+      "id": "T002",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "疾风飞白行草",
+      "description": "高速干笔扫掠的行草艺术字，大面积丝状飞白与回环游丝撇捺交织，动势凌厉奔放。",
+      "category": "calligraphy",
+      "tags": [
+        "行草",
+        "狂草",
+        "飞白",
+        "枯笔",
+        "速度感",
+        "武侠"
+      ],
+      "aliases": [
+        "狂草飞白体",
+        "疾风干笔书体",
+        "wild cursive feibai brush",
+        "dynamic dry-brush script"
+      ],
+      "suitable_for": [
+        "动作游戏海报",
+        "节庆宣发",
+        "演出主视觉",
+        "国潮封面"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 5
+      },
+      "preferred_layouts": [
+        "diagonal_impact",
+        "central_totem",
+        "depth_interlock"
+      ],
+      "specimen_path": "typography/T002/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "高速干笔扫掠、带有大回环丝状飞白笔触的疾风行草标准字样卡。",
+      "content_hash": "76a5062abdf19ffb66fd0166c78f8c491c9f6acf73ac717b8495771798241224"
+    },
+    {
+      "id": "T003",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "皴擦水墨散锋",
+      "description": "如山水画山石皴擦般的散锋水墨字，墨色浓淡焦湿层次丰富，对角错落构图空灵悠远。",
+      "category": "calligraphy",
+      "tags": [
+        "水墨",
+        "皴擦",
+        "散锋",
+        "山水",
+        "留白",
+        "写意"
+      ],
+      "aliases": [
+        "山水皴擦书体",
+        "写意水墨字",
+        "ink wash textured calligraphy",
+        "landscape brush lettering"
+      ],
+      "suitable_for": [
+        "艺术展览海报",
+        "人文纪录片",
+        "东方美学书封",
+        "茶器与香道视觉"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 4
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "type_hero",
+        "central_totem"
+      ],
+      "specimen_path": "typography/T003/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "浓淡干湿层次分明、对角错落排布的皴擦水墨散锋标准字样卡。",
+      "content_hash": "7746dc6736a7ea67e6282833025684c037eb96dd92e824126d43d1ac0f13dd52"
+    },
+    {
+      "id": "T004",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "清逸行书手札",
+      "description": "中锋灵动连笔的文人行书手札体，笔画秀润舒展、字距疏朗透气，温和儒雅。",
+      "category": "calligraphy",
+      "tags": [
+        "行书",
+        "手札",
+        "文人",
+        "清雅",
+        "连笔",
+        "毛笔"
+      ],
+      "aliases": [
+        "文人行书体",
+        "清雅毛笔手写",
+        "literati running script",
+        "graceful brush handwriting"
+      ],
+      "suitable_for": [
+        "春日节气海报",
+        "散文诗集封面",
+        "生活美学图文",
+        "清雅餐饮视觉"
+      ],
+      "recommended_chars": {
+        "min": 3,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "editorial_frame",
+        "central_totem"
+      ],
+      "specimen_path": "typography/T004/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "中锋行笔秀润、字距疏朗连贯的清逸行书手札标准字样卡。",
+      "content_hash": "fe1637e95e93e751a04994bf0737b80222a4ce5f4a72e40bb945b4ac72eef8c1"
+    },
+    {
+      "id": "T005",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "悬针极简禅书",
+      "description": "竖向单列孤高禅意书体，横折凝练灵动，末笔中竖化作超长垂直悬针细丝直贯画面底部。",
+      "category": "calligraphy",
+      "tags": [
+        "禅意",
+        "竖排",
+        "悬针",
+        "极简",
+        "枯锋",
+        "东方"
+      ],
+      "aliases": [
+        "悬针禅书体",
+        "极简竖排书法",
+        "zen vertical needle-stroke",
+        "minimalist vertical calligraphy"
+      ],
+      "suitable_for": [
+        "禅意美学海报",
+        "独立电影海报",
+        "戏剧演出主视觉",
+        "哲学人文书封"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 5
+      },
+      "preferred_layouts": [
+        "central_totem",
+        "negative_space"
+      ],
+      "specimen_path": "typography/T005/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "竖向排列、末笔化作超长纤细悬针竖线的极简禅书标准字样卡。",
+      "content_hash": "2de2941989e41fa00028be40a616dc2869f4da64dde00accf1cad2ad9500f68e"
+    },
+    {
+      "id": "T006",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "潇洒流行手写",
+      "description": "现代硬笔结合软笔弹性的潇洒手写标题字，斜向跃动排布，充满青春温度与情绪感染力。",
+      "category": "calligraphy",
+      "tags": [
+        "手写",
+        "潇洒",
+        "青春",
+        "流行",
+        "连笔",
+        "情绪"
+      ],
+      "aliases": [
+        "流行歌名手写体",
+        "潇洒硬笔行书",
+        "expressive modern handwritten",
+        "indie pop brush script"
+      ],
+      "suitable_for": [
+        "音乐单曲封面",
+        "旅行Vlog海报",
+        "青春电影主视觉",
+        "小红书情绪图文"
+      ],
+      "recommended_chars": {
+        "min": 4,
+        "max": 12
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "diagonal_impact",
+        "depth_interlock"
+      ],
+      "specimen_path": "typography/T006/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "双行斜向错落、笔触富有弹性连带的潇洒流行手写标准字样卡。",
+      "content_hash": "05697fe40b5b4f43e0e2be8c6a262fde64161cc3b565420cc170cfa57a9a6919"
+    },
+    {
+      "id": "T007",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "斜切飘带细宋",
+      "description": "微斜秀丽的高对比现代宋体，首尾撇捺化作柔美长弧飘带，优雅托起底部宽字距英文副标。",
+      "category": "serif_swash",
+      "tags": [
+        "宋体",
+        "飘带",
+        "衬线",
+        "优雅",
+        "文艺",
+        "唯美"
+      ],
+      "aliases": [
+        "飘带斜宋",
+        "唯美游丝宋体",
+        "italic ribbon songti",
+        "elegant swash serif"
+      ],
+      "suitable_for": [
+        "旅行目的地海报",
+        "爱情电影封面",
+        "美妆香氛视觉",
+        "文艺书刊封面"
+      ],
+      "recommended_chars": {
+        "min": 3,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "editorial_frame",
+        "depth_interlock"
+      ],
+      "specimen_path": "typography/T007/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "微斜高对比宋体配首尾柔美长弧飘带与底部宽距英文的斜切飘带细宋标准字样卡。",
+      "content_hash": "63235b753ee96e8d381dc065236d8e6e9a16913ad4fd63ffaef143b73f11416a"
+    },
+    {
+      "id": "T008",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "卷草星芒花体宋",
+      "description": "中西合璧的高反差花饰衬线字组，笔画末端延伸出西洋卷草旋涡花线并点缀璀璨四角星芒。",
+      "category": "serif_swash",
+      "tags": [
+        "花体",
+        "星芒",
+        "卷草",
+        "浪漫",
+        "梦幻",
+        "衬线"
+      ],
+      "aliases": [
+        "星芒花饰宋体",
+        "法式卷草衬线字",
+        "starlight flourish serif",
+        "ornamental swash lettering"
+      ],
+      "suitable_for": [
+        "音乐节与演出海报",
+        "礼盒包装主视觉",
+        "时尚美妆宣发",
+        "幻想绘本封面"
+      ],
+      "recommended_chars": {
+        "min": 4,
+        "max": 10
+      },
+      "preferred_layouts": [
+        "type_hero",
+        "negative_space",
+        "diagonal_impact"
+      ],
+      "specimen_path": "typography/T008/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "双行微斜衬线字环绕优美卷草游丝曲线与四角星芒的卷草星芒花体宋标准字样卡。",
+      "content_hash": "6a3f1f6418961c9daaa8760174c0986ff4652ed124d25480b5154ea0c83287fc"
+    },
+    {
+      "id": "T009",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "海风文艺长撇宋",
+      "description": "清冷修长的文艺斜体细宋，标志性超长水平横画与大弧度垂落长撇营造安静辽阔的叙事留白。",
+      "category": "serif_swash",
+      "tags": [
+        "细宋",
+        "文艺",
+        "清冷",
+        "长撇",
+        "书封",
+        "治愈"
+      ],
+      "aliases": [
+        "文艺长撇细宋",
+        "清冷叙事宋体",
+        "poetic long-stroke songti",
+        "airy editorial serif"
+      ],
+      "suitable_for": [
+        "文艺电影海报",
+        "独立书店与文学书封",
+        "摄影展主视觉",
+        "生活方式散文封面"
+      ],
+      "recommended_chars": {
+        "min": 3,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "editorial_frame"
+      ],
+      "specimen_path": "typography/T009/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "修长清秀、带有舒展弧形长撇与精致英文副标的海风文艺长撇宋标准字样卡。",
+      "content_hash": "16ff00d6c56d8958324248ec2c91eb8ccda4baf8f858126b272d67c76563778d"
+    },
+    {
+      "id": "T010",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "丝带回环高反差",
+      "description": "厚重竖干与极细丝线形成戏剧性高反差的艺术字，笔画末端化作柔滑8字回环丝带。",
+      "category": "serif_swash",
+      "tags": [
+        "高对比",
+        "丝带",
+        "回环",
+        "时尚",
+        "摩登",
+        "衬线"
+      ],
+      "aliases": [
+        "高反差丝带体",
+        "时尚回环宋黑",
+        "high-contrast ribbon display",
+        "couture loop serif"
+      ],
+      "suitable_for": [
+        "时尚杂志封面",
+        "高端品牌发布",
+        "剧情片海报",
+        "音乐专辑封面"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 6
+      },
+      "preferred_layouts": [
+        "editorial_frame",
+        "depth_interlock",
+        "type_hero"
+      ],
+      "specimen_path": "typography/T010/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "粗竖干与极细回环丝带线强烈对比的丝带回环高反差标准字样卡。",
+      "content_hash": "d2df7de09a4192fcacd100a6d4b928a61b5eaa240fbaf856184a85b938f6d78a"
+    },
+    {
+      "id": "T011",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "银幕字幕连笔细体",
+      "description": "独立电影片名感的纤细手写衬线字组，笔画修长挺拔、字间以克制细丝轻轻勾连，故事感浓郁。",
+      "category": "serif_swash",
+      "tags": [
+        "电影感",
+        "手写宋",
+        "叙事",
+        "纤细",
+        "文艺",
+        "字幕"
+      ],
+      "aliases": [
+        "电影片名细体",
+        "文艺连笔手写宋",
+        "indie cinema title serif",
+        "narrative thin linked type"
+      ],
+      "suitable_for": [
+        "电影感故事海报",
+        "摄影集封面",
+        "播客与纪录片视觉",
+        "情感专栏头图"
+      ],
+      "recommended_chars": {
+        "min": 4,
+        "max": 10
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "editorial_frame",
+        "central_totem"
+      ],
+      "specimen_path": "typography/T011/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "双行修长纤细、笔画带克制连丝并配底部电影感英文的银幕字幕连笔细体标准字样卡。",
+      "content_hash": "b4ff5693e6e0a6105f6491433e2b96365922fd0e6101d251b8abc8cf419969f0"
+    },
+    {
+      "id": "T012",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "游丝钢笔浪漫手迹",
+      "description": "极细单线钢笔连写手迹，字形轻盈松弛、首尾拉出随风飘扬的大回环曲线，温柔治愈。",
+      "category": "serif_swash",
+      "tags": [
+        "钢笔字",
+        "手写",
+        "游丝",
+        "极细",
+        "浪漫",
+        "松弛"
+      ],
+      "aliases": [
+        "钢笔游丝手写体",
+        "浪漫细线签名字",
+        "fountain-pen airy script",
+        "romantic monoline handwriting"
+      ],
+      "suitable_for": [
+        "婚礼邀请函与明信片",
+        "治愈系插画海报",
+        "独立音乐封面",
+        "心情随笔配图"
+      ],
+      "recommended_chars": {
+        "min": 4,
+        "max": 12
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "editorial_frame"
+      ],
+      "specimen_path": "typography/T012/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "极细单线钢笔连写、首尾带舒展弧形回环曲线的游丝钢笔浪漫手迹标准字样卡。",
+      "content_hash": "e8febb3db1e60be87e86753d1e8a1b1478b4cc0ebd71524bcf4c078cef9911ef"
+    },
+    {
+      "id": "T013",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "摩崖斑驳石拓重黑",
+      "description": "雄浑厚重的方正碑刻牌匾骨架，笔画内部布满真实金石拓片斑驳气孔与风化残破肌理。",
+      "category": "stone_seal",
+      "tags": [
+        "碑拓",
+        "拓印",
+        "石刻",
+        "斑驳",
+        "沧桑",
+        "牌匾"
+      ],
+      "aliases": [
+        "金石拓片重黑",
+        "斑驳摩崖石刻体",
+        "weathered stone rubbing display",
+        "inscribed plaque heavy type"
+      ],
+      "suitable_for": [
+        "历史文化展览",
+        "老字号餐饮视觉",
+        "民俗非遗海报",
+        "硬派电影与游戏封面"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 6
+      },
+      "preferred_layouts": [
+        "central_totem",
+        "type_hero",
+        "depth_interlock"
+      ],
+      "specimen_path": "typography/T013/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "竖排厚重方正、笔画内布满金石风化斑驳气孔肌理的摩崖斑驳石拓重黑标准字样卡。",
+      "content_hash": "e865707f91c4aef9990daf14882fa0c37db1b7e2a8aed9d7cc500f06eaf087b5"
+    },
+    {
+      "id": "T014",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "老字号枯墨招牌隶",
+      "description": "宽博敦厚的民间市井老字号招牌隶楷，浓墨粗笔配糙纸干擦毛刺边缘，地道烟火气十足。",
+      "category": "stone_seal",
+      "tags": [
+        "老字号",
+        "招牌",
+        "枯墨",
+        "隶书",
+        "市井",
+        "烟火气"
+      ],
+      "aliases": [
+        "市井招牌粗书体",
+        "老字号枯笔隶楷",
+        "heritage shopfront brush",
+        "rustic artisanal sign script"
+      ],
+      "suitable_for": [
+        "地方美食与茶酒海报",
+        "市井烟火插画",
+        "手作匠人品牌",
+        "节庆民俗封面"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 6
+      },
+      "preferred_layouts": [
+        "editorial_frame",
+        "central_totem",
+        "negative_space"
+      ],
+      "specimen_path": "typography/T014/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "宽博敦厚、边缘带丰富糙纸枯墨毛刺的老字号枯墨招牌隶标准字样卡。",
+      "content_hash": "a4fabe4bea62043a15b3126173753dbfbbfe9c3c6784acf0d5bc846bb60b3400"
+    },
+    {
+      "id": "T015",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "刀刻木版茶牌竖体",
+      "description": "窄长挺拔的手工木版刀刻楷宋，起收笔带硬朗刻刀切口与木纹微斑驳感，质朴东方手作气质。",
+      "category": "stone_seal",
+      "tags": [
+        "木刻",
+        "刀刻",
+        "茶饮",
+        "手作",
+        "质朴",
+        "古籍"
+      ],
+      "aliases": [
+        "木版雕印字",
+        "手作刀刻楷宋",
+        "woodblock carved serif",
+        "artisanal tea-label type"
+      ],
+      "suitable_for": [
+        "茶空间与农产包装海报",
+        "古籍人文展览",
+        "独立手作市集",
+        "东方风物志封面"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "editorial_frame",
+        "negative_space",
+        "central_totem"
+      ],
+      "specimen_path": "typography/T015/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "窄长挺拔、起收笔带手工刻刀硬朗切口与微斑驳纹理的刀刻木版茶牌竖体标准字样卡。",
+      "content_hash": "433e87f96f5661720f48247443e1489d77da6c221266f44df48dbfbc764b2de2"
+    },
+    {
+      "id": "T016",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "盘长回纹极细篆线",
+      "description": "极细等线圆弧小篆重构，汉字部件化作对称连绵的吉祥盘长回纹几何曲线，极简东方高定礼序。",
+      "category": "stone_seal",
+      "tags": [
+        "篆书",
+        "回纹",
+        "细线",
+        "对称",
+        "吉庆",
+        "极简东方"
+      ],
+      "aliases": [
+        "盘长篆书线构体",
+        "极简吉祥小篆",
+        "auspicious seal-script monoline",
+        "oriental knotwork geometric seal"
+      ],
+      "suitable_for": [
+        "新中式高端礼盒与节庆海报",
+        "东方珠宝香氛视觉",
+        "建筑与美学馆主视觉",
+        "婚礼喜帖"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 4
+      },
+      "preferred_layouts": [
+        "central_totem",
+        "type_hero",
+        "negative_space"
+      ],
+      "specimen_path": "typography/T016/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "竖排对称、以极细均匀圆弧线将汉字化作盘长回纹的盘长回纹极细篆线标准字样卡。",
+      "content_hash": "ac8ab3cc1e728cc05110bf6bdd86e915efb66c1418e2a397ed7da6799d6158f2"
+    },
+    {
+      "id": "T017",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "团花海棠窗格徽章",
+      "description": "传统中式海棠花窗与印章外框包裹错落古雅字组，笔画与边框纹样共生，自带完整东方徽标气场。",
+      "category": "stone_seal",
+      "tags": [
+        "徽章",
+        "花窗",
+        "印章框",
+        "新中式",
+        "古典",
+        "图腾"
+      ],
+      "aliases": [
+        "海棠窗格印章字",
+        "中式徽标字组",
+        "oriental lattice cartouche type",
+        "chinoiserie emblem lockup"
+      ],
+      "suitable_for": [
+        "博物馆文创海报",
+        "国风节庆主视觉",
+        "中式糕点茶礼封面",
+        "文化展览导视"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 4
+      },
+      "preferred_layouts": [
+        "central_totem",
+        "editorial_frame",
+        "negative_space"
+      ],
+      "specimen_path": "typography/T017/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "中式海棠花窗印章边框内嵌错落古雅四字组合成一体的团花海棠窗格徽章标准字样卡。",
+      "content_hash": "f377623cade8c5bcf9507269536d0a020b09b59e50d4cdc05222e3f59dba4f59"
+    },
+    {
+      "id": "T018",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "飞檐碑刻古韵等线",
+      "description": "现代几何等线骨架巧妙融合古典宫殿飞檐翘角与碑刻喇叭饰口，端庄典雅、古今交融。",
+      "category": "stone_seal",
+      "tags": [
+        "新中式",
+        "飞檐",
+        "建筑感",
+        "古韵",
+        "端庄",
+        "现代东方"
+      ],
+      "aliases": [
+        "宫廷飞檐美术字",
+        "新中式碑刻等线",
+        "palace-eave architectural sans",
+        "modern oriental serif-hybrid"
+      ],
+      "suitable_for": [
+        "城市文旅与古建海报",
+        "新中式品牌升级视觉",
+        "国潮产品发布会",
+        "文化纪录片标题"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "central_totem",
+        "editorial_frame",
+        "negative_space"
+      ],
+      "specimen_path": "typography/T018/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "现代几何等线结构融合古典建筑飞檐翘角饰口的飞檐碑刻古韵等线标准字样卡。",
+      "content_hash": "d536bfe8b0f31bfffdf9a9b61fe141af03d74311782fa26773ca5c30b6a7ad21"
+    },
+    {
+      "id": "T019",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "圆环闭环现代等线",
+      "description": "微斜利落的现代几何无衬线体，口部构件正圆跑道化、竖撇末端呈干净圆弧摆尾，清爽户外生活方式感。",
+      "category": "geometric_modern",
+      "tags": [
+        "几何",
+        "等线",
+        "无衬线",
+        "现代",
+        "圆环",
+        "户外"
+      ],
+      "aliases": [
+        "几何圆环黑体",
+        "现代户外等线字",
+        "geometric loop sans",
+        "clean lifestyle display sans"
+      ],
+      "suitable_for": [
+        "户外露营与运动海报",
+        "现代生活方式品牌",
+        "新消费产品主视觉",
+        "城市展览导视"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 10
+      },
+      "preferred_layouts": [
+        "editorial_frame",
+        "negative_space",
+        "depth_interlock"
+      ],
+      "specimen_path": "typography/T019/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "微斜几何无衬线骨架、口部呈圆环闭合且竖撇弧形摆尾的圆环闭环现代等线标准字样卡。",
+      "content_hash": "c7b4143814625c109e888f1530d0d663c1b2e859c2b51bbe7e8dbf84eb158649"
+    },
+    {
+      "id": "T020",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "负空间河流巨构黑",
+      "description": "超粗几何块面构字，利用贯通上下的蜿蜒S形负空间通道巧妙分割笔画，字即图形、极具先锋海报张力。",
+      "category": "geometric_modern",
+      "tags": [
+        "负空间",
+        "巨物感",
+        "构成",
+        "先锋",
+        "海报字",
+        "图形化"
+      ],
+      "aliases": [
+        "负空间路径构成黑",
+        "先锋图形化粗黑",
+        "negative-space path constructivist",
+        "architectural block display"
+      ],
+      "suitable_for": [
+        "先锋平面设计海报",
+        "艺术双年展主视觉",
+        "户外探索与地理杂志封面",
+        "品牌核心视觉锤"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 4
+      },
+      "preferred_layouts": [
+        "type_hero",
+        "depth_interlock",
+        "editorial_frame"
+      ],
+      "specimen_path": "typography/T020/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "上下双字通过蜿蜒S形负空间通道贯通分割的负空间河流巨构黑标准字样卡。",
+      "content_hash": "1b63e486ae126bf3559149ce71314ca0b27589cdc1ed22a461bb80fba77d5b45"
+    },
+    {
+      "id": "T021",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "禅意单线意象篆构",
+      "description": "极细均匀圆头单线造字，内部构件提炼为水滴、火焰、幽谷等几何意象符号，空灵静谧。",
+      "category": "geometric_modern",
+      "tags": [
+        "单线",
+        "极简",
+        "意象",
+        "禅意",
+        "线构",
+        "高雅"
+      ],
+      "aliases": [
+        "极简意象单线体",
+        "东方几何细线字",
+        "zen monoline ideogram",
+        "minimalist geometric line type"
+      ],
+      "suitable_for": [
+        "高端民宿与茶室海报",
+        "极简设计展视觉",
+        "香氛与疗愈品牌",
+        "东方极简书封"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 4
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "central_totem",
+        "editorial_frame"
+      ],
+      "specimen_path": "typography/T021/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "以纤细均匀圆头单线将内部部件提炼为几何对称符号的禅意单线意象篆构标准字样卡。",
+      "content_hash": "3a6788c5c66dfb67eabaf264ec641bb826193a9dcbb372a5cda944828489bc1d"
+    },
+    {
+      "id": "T022",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "丝线贯通水滴对比",
+      "description": "现代几何高对比宋黑骨架，点画化作饱满圆润水滴形，一道纤细S形弧线横穿多字连成一体。",
+      "category": "geometric_modern",
+      "tags": [
+        "连笔",
+        "水滴",
+        "几何宋黑",
+        "现代",
+        "诗意",
+        "构成"
+      ],
+      "aliases": [
+        "水滴贯通美术字",
+        "S线连体现代宋黑",
+        "droplet thread-linked display",
+        "poetic geometric contrast type"
+      ],
+      "suitable_for": [
+        "江南烟雨与节气海报",
+        "现代艺术展与音乐会",
+        "护肤与水润感产品视觉",
+        "设计感期刊封面"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 6
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "editorial_frame",
+        "type_hero"
+      ],
+      "specimen_path": "typography/T022/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "高对比几何宋黑配饱满水滴点画与贯穿三字的优美S形细弧线的丝线贯通水滴对比标准字样卡。",
+      "content_hash": "f96f9dbb662a6809e5bc02a986966ae90405436282b07eccd200b4ebad98cb74"
+    },
+    {
+      "id": "T023",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "中轴流线夹心衬线",
+      "description": "修长高挑的优雅流线衬线体，左右双字遥相呼应，中央开阔中缝垂直嵌排宽字距西文字母。",
+      "category": "geometric_modern",
+      "tags": [
+        "中轴",
+        "高挑",
+        "夹心排版",
+        "高定",
+        "艺术展",
+        "对称感"
+      ],
+      "aliases": [
+        "中缝竖排西文衬线字",
+        "高定流线艺术字",
+        "split-axis tall editorial serif",
+        "gallery vertical-inlay display"
+      ],
+      "suitable_for": [
+        "当代艺术展海报",
+        "高端香氛与家居主视觉",
+        "美学杂志封面",
+        "新中式空间视觉"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 4
+      },
+      "preferred_layouts": [
+        "central_totem",
+        "editorial_frame",
+        "negative_space"
+      ],
+      "specimen_path": "typography/T023/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "高挑修长双字左右分立、中央垂直嵌排宽距大写西文字母的中轴流线夹心衬线标准字样卡。",
+      "content_hash": "e8be95c3ebb96dfe75b199ad5da73262455cd2a576e866d6ef34f85cd444bbc7"
+    },
+    {
+      "id": "T024",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "摩登高瘦窄长线体",
+      "description": "修长窄体圆角几何线体，竖画挺拔密集、撇脚柔和内弯，兼具民国摩登雅韵与当代新茶饮清新感。",
+      "category": "geometric_modern",
+      "tags": [
+        "窄体",
+        "高瘦",
+        "摩登",
+        "清新",
+        "茶饮",
+        "圆角等线"
+      ],
+      "aliases": [
+        "修长摩登细黑",
+        "新式茶饮窄长字",
+        "tall condensed modern monoline",
+        "slender retro-modern sans"
+      ],
+      "suitable_for": [
+        "新式茶饮与咖啡海报",
+        "烘焙甜点与伴手礼视觉",
+        "独立书店活动海报",
+        "文艺市集主视觉"
+      ],
+      "recommended_chars": {
+        "min": 3,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "editorial_frame",
+        "negative_space",
+        "central_totem"
+      ],
+      "specimen_path": "typography/T024/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "字身修长高挑、竖画挺拔匀整且转角柔和的摩登高瘦窄长线体标准字样卡。",
+      "content_hash": "46ce70643d78138191590940fa3ea7820db35e5307c8a3b324854747f790be51"
+    },
+    {
+      "id": "T025",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "刀锋斜切科技重黑",
+      "description": "统一右倾动势的商业级重黑体，粗壮主干配锐利鹰嘴刀锋切角，中英同斜率混排气势如虹。",
+      "category": "heavy_display",
+      "tags": [
+        "重黑",
+        "刀锋",
+        "科技",
+        "峰会",
+        "斜体",
+        "力量感"
+      ],
+      "aliases": [
+        "科技峰会刀锋黑",
+        "斜切商业重黑体",
+        "sharp blade italic heavy",
+        "tech keynote display sans"
+      ],
+      "suitable_for": [
+        "AI与科技大会主视觉",
+        "数码汽车新品发布海报",
+        "商业年度峰会",
+        "电竞赛事封面"
+      ],
+      "recommended_chars": {
+        "min": 4,
+        "max": 12
+      },
+      "preferred_layouts": [
+        "depth_interlock",
+        "diagonal_impact",
+        "editorial_frame"
+      ],
+      "specimen_path": "typography/T025/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "双行统一右倾、粗壮笔画带锐利刀锋切角且中英混排协调的刀锋斜切科技重黑标准字样卡。",
+      "content_hash": "8467ac706f27d402188c38f2e6a5be6de4cf31c3e5a3ee37c587c49d1e555da6"
+    },
+    {
+      "id": "T026",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "闪电折角机能潮玩",
+      "description": "激进斜冲的街头机能重黑字组，笔画向四周迸射尖锐闪电折线与锯齿锋角，潮酷炸裂。",
+      "category": "heavy_display",
+      "tags": [
+        "潮玩",
+        "机能",
+        "闪电",
+        "街头",
+        "电竞",
+        "折角"
+      ],
+      "aliases": [
+        "街头机能闪电黑",
+        "潮玩爆裂标题字",
+        "streetwear cyber-bolt display",
+        "edgy mecha graffiti heavy"
+      ],
+      "suitable_for": [
+        "盲盒潮玩展海报",
+        "电音节与说唱演出",
+        "极限运动与球鞋宣发",
+        "二次元游戏封面"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "diagonal_impact",
+        "depth_interlock",
+        "type_hero"
+      ],
+      "specimen_path": "typography/T026/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "激进斜冲粗黑字组穿插尖锐闪电折线与斜体英文的闪电折角机能潮玩标准字样卡。",
+      "content_hash": "d3b70ba7dc9d330880ddab131c6977e4ff369848ffd472dd33b9fa7f500dcc5d"
+    },
+    {
+      "id": "T027",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "断笔切口赛博矩阵",
+      "description": "宽扁硬朗的未来科幻矩阵重黑，关键笔画连接处做几何斜切消隐断口，工业机甲秩序感极强。",
+      "category": "heavy_display",
+      "tags": [
+        "赛博朋克",
+        "科幻",
+        "断笔",
+        "机甲",
+        "矩阵",
+        "工业风"
+      ],
+      "aliases": [
+        "科幻断笔重黑",
+        "机甲切口矩阵字",
+        "sci-fi stencil-cut heavy",
+        "cyberpunk modular matrix sans"
+      ],
+      "suitable_for": [
+        "科幻电影与游戏海报",
+        "硬核硬件数码视觉",
+        "机能服饰Lookbook",
+        "未来城市概念封面"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "editorial_frame",
+        "depth_interlock",
+        "diagonal_impact"
+      ],
+      "specimen_path": "typography/T027/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "宽扁硬朗、笔画交接处带精准几何斜切断口的断笔切口赛博矩阵标准字样卡。",
+      "content_hash": "346b5bbdca32fe434b5dfce7f40c5567e36215b8d1281019883fbf60919ad7f3"
+    },
+    {
+      "id": "T028",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "摩登流体连绵厚黑",
+      "description": "超粗饱满的美术厚黑融合柔韧S形流体弯钩，转角外圆内方、笔画顺滑牵连，复古摩登而富有张力。",
+      "category": "heavy_display",
+      "tags": [
+        "厚黑",
+        "流体",
+        "摩登",
+        "复古潮流",
+        "美术字",
+        "饱满"
+      ],
+      "aliases": [
+        "复古摩登流体黑",
+        "饱满连绵重美术字",
+        "retro-modern fluid heavy",
+        "bold connected groovy sans"
+      ],
+      "suitable_for": [
+        "品牌焕新与新消费海报",
+        "复古潮流音乐封面",
+        "城市青年文化节",
+        "咖啡精酿包装主视觉"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "depth_interlock",
+        "editorial_frame",
+        "type_hero"
+      ],
+      "specimen_path": "typography/T028/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "超粗饱满、竖撇与弯钩呈顺滑S形流体连绵曲线的摩登流体连绵厚黑标准字样卡。",
+      "content_hash": "5e8d5c53fff907b2184a8111d6c566d4bceb2abc6fc11c080cddd74ebd425c95"
+    },
+    {
+      "id": "T029",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "镂空几何构成美术黑",
+      "description": "包豪斯先锋构成感粗黑美术字，封闭部件作斜切几何块面分割与负空间镂空，平面构成感极强。",
+      "category": "heavy_display",
+      "tags": [
+        "包豪斯",
+        "构成",
+        "几何美术字",
+        "斜切",
+        "平面感",
+        "现代主义"
+      ],
+      "aliases": [
+        "包豪斯几何美术字",
+        "斜切构成粗黑",
+        "bauhaus geometric construct",
+        "avant-garde sliced display"
+      ],
+      "suitable_for": [
+        "建筑与工业设计展海报",
+        "现代主义图形海报",
+        "独立杂志特辑封面",
+        "创意节主视觉"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 6
+      },
+      "preferred_layouts": [
+        "editorial_frame",
+        "type_hero",
+        "diagonal_impact"
+      ],
+      "specimen_path": "typography/T029/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "微斜厚重块面结合锐利对角斜切镂空分割的镂空几何构成美术黑标准字样卡。",
+      "content_hash": "c8f51bdeacb27b0c4a62f16ca388e604fa03856588f8e02e7db19ef92a0f22c6"
+    },
+    {
+      "id": "T030",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "日系温润圆尾人文黑",
+      "description": "宫崎骏动画片名感的厚实人文黑宋，横竖扎实端正、撇捺末端带温润圆珠回勾，温暖治愈且极醒目。",
+      "category": "heavy_display",
+      "tags": [
+        "日系",
+        "治愈",
+        "人文黑宋",
+        "动画感",
+        "温润",
+        "厚实"
+      ],
+      "aliases": [
+        "日系动画标题字",
+        "温润圆尾厚宋黑",
+        "warm japanese cinema heavy",
+        "humanist rounded-tail mincho-sans"
+      ],
+      "suitable_for": [
+        "动画与绘本电影海报",
+        "治愈系生活插画封面",
+        "亲子与教育活动主视觉",
+        "温暖纪实摄影海报"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "depth_interlock",
+        "editorial_frame"
+      ],
+      "specimen_path": "typography/T030/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "厚实端正、撇捺末端带温润圆珠回勾的日系温润圆尾人文黑标准字样卡。",
+      "content_hash": "ddd6b2682286e0eadf8b1795fbf08e5d70090f8d9bc2f33f7c4980f221cc8973"
+    },
+    {
+      "id": "T031",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "高亮涂抹导视斜黑",
+      "description": "醒目粗圆角斜黑体叠印在斜向宽笔刷胶囊高亮色块底托上，配波浪箭头与嵌入短句，行动号召力极强。",
+      "category": "pop_ornament",
+      "tags": [
+        "底托色块",
+        "高亮",
+        "箭头",
+        "波普",
+        "活动宣发",
+        "高转化"
+      ],
+      "aliases": [
+        "马克笔高亮底托黑体",
+        "导视箭头斜黑字组",
+        "highlighter-swipe action lockup",
+        "bold callout banner sans"
+      ],
+      "suitable_for": [
+        "小红书爆款封面",
+        "校园与社群招募海报",
+        "旅行出发与运动号召海报",
+        "快闪市集宣发"
+      ],
+      "recommended_chars": {
+        "min": 3,
+        "max": 10
+      },
+      "preferred_layouts": [
+        "diagonal_impact",
+        "depth_interlock",
+        "type_hero"
+      ],
+      "specimen_path": "typography/T031/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "粗圆角斜黑字叠印在斜向宽胶囊底托色块上并配波浪箭头的导视斜黑标准字样卡。",
+      "content_hash": "03e69b7f010a4a09078d3bcc0c0507ae75ba9c85617b10164d939d21f1a6a7a6"
+    },
+    {
+      "id": "T032",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "双层描边波普贴纸",
+      "description": "大小错落紧咬的元气块面字组，外包厚实轮廓描边贴纸框与微立体投影，潮酷活泼社媒感十足。",
+      "category": "pop_ornament",
+      "tags": [
+        "贴纸字",
+        "描边",
+        "波普",
+        "元气",
+        "卡通",
+        "社媒封面"
+      ],
+      "aliases": [
+        "波普贴纸描边字组",
+        "双层轮廓卡通标题",
+        "die-cut sticker pop type",
+        "outlined comic badge lockup"
+      ],
+      "suitable_for": [
+        "小红书与B站视频封面",
+        "萌宠与零食包装海报",
+        "二次元与游园会宣发",
+        "潮流贴纸周边视觉"
+      ],
+      "recommended_chars": {
+        "min": 3,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "diagonal_impact",
+        "depth_interlock",
+        "editorial_frame"
+      ],
+      "specimen_path": "typography/T032/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "大小错落紧凑咬合、外包双层贴纸轮廓描边线的双层描边波普贴纸标准字样卡。",
+      "content_hash": "72cacfb114edd8766124175dc3ae2debcace8aff5555a397f9bc0a8b08a3d34e"
+    },
+    {
+      "id": "T033",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "软糯果冻奶油泡泡",
+      "description": "膨胀圆胖的零尖角软糖泡泡字，笔画圆润Q弹、底部拉出柔滑奶油波浪连笔托底，甜美治愈。",
+      "category": "pop_ornament",
+      "tags": [
+        "泡泡字",
+        "软萌",
+        "甜美",
+        "圆体",
+        "可爱",
+        "果冻感"
+      ],
+      "aliases": [
+        "奶油软糖泡泡字",
+        "Q弹圆胖萌趣体",
+        "chubby jelly bubble type",
+        "kawaii cream rounded display"
+      ],
+      "suitable_for": [
+        "甜品烘焙与奶茶海报",
+        "母婴亲子绘本封面",
+        "毛绒潮玩与萌宠视觉",
+        "春日少女感社媒封面"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 6
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "depth_interlock",
+        "type_hero"
+      ],
+      "specimen_path": "typography/T033/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "膨胀圆胖零尖角、底部带顺滑波浪连笔托底的软糯果冻奶油泡泡标准字样卡。",
+      "content_hash": "05162400a26dacdd3082aafeeddf486b6e5acdb9e9ac7f80be15ba57b64565fa"
+    },
+    {
+      "id": "T034",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "藤蔓卷曲童趣弹簧",
+      "description": "均匀粗圆线手绘字组，笔画末端俏皮卷曲成螺旋弹簧与嫩芽小叶弧线，充满自然野趣与插画呼吸感。",
+      "category": "pop_ornament",
+      "tags": [
+        "童趣",
+        "藤蔓",
+        "卷曲",
+        "手绘线",
+        "春日",
+        "野趣"
+      ],
+      "aliases": [
+        "春日藤蔓卷曲体",
+        "童趣弹簧圆线字",
+        "playful curly-vine monoline",
+        "whimsical sprout hand-lettering"
+      ],
+      "suitable_for": [
+        "春日踏青与亲子农场海报",
+        "儿童绘本与自然教育封面",
+        "生活插画市集",
+        "宠物与花店视觉"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 6
+      },
+      "preferred_layouts": [
+        "negative_space",
+        "editorial_frame",
+        "type_hero"
+      ],
+      "specimen_path": "typography/T034/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "田字错落排布、均匀圆线末端卷曲成螺旋与嫩芽形状的藤蔓卷曲童趣弹簧标准字样卡。",
+      "content_hash": "c98da5ee1dc5a5ced2f992ce534bd81f120b143e15e250c713559ee2cbc69eb3"
+    },
+    {
+      "id": "T035",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "丝带涂鸦露营字组",
+      "description": "跃动倾斜的手写宽笔刷字组，长弧底托飘带串联微缩主题剪影小图标与欢快墨点，节庆氛围拉满。",
+      "category": "pop_ornament",
+      "tags": [
+        "涂鸦字组",
+        "露营",
+        "节庆",
+        "小图标",
+        "手写刷",
+        "活力"
+      ],
+      "aliases": [
+        "露营节庆涂鸦字组",
+        "带微缩图标手写标题",
+        "festival doodle-icon brush lockup",
+        "lively ribbon badge lettering"
+      ],
+      "suitable_for": [
+        "露营音乐节与假日活动海报",
+        "美食节与夜市主视觉",
+        "文旅打卡宣发封面",
+        "品牌快闪活动"
+      ],
+      "recommended_chars": {
+        "min": 3,
+        "max": 8
+      },
+      "preferred_layouts": [
+        "diagonal_impact",
+        "negative_space",
+        "depth_interlock"
+      ],
+      "specimen_path": "typography/T035/specimen.webp",
+      "specimen_polarity": "light_card",
+      "specimen_alt": "双行跃动手写宽笔刷字配下划长飘带及微缩帐篷小插画的丝带涂鸦露营字组标准字样卡。",
+      "content_hash": "daa269e8f4dd4d3040ac175268a2602178d679d30f479958bdaa33b5e7e519ad"
+    },
+    {
+      "id": "T036",
+      "version": "1.0.0",
+      "status": "active",
+      "name": "丁达尔射线弥散光影",
+      "description": "锐利高挑衬线字形与定向体积光束交融，笔画边缘向单侧投射柔和光学弥散雾化光晕，梦幻高级。",
+      "category": "pop_ornament",
+      "tags": [
+        "光影字",
+        "弥散光",
+        "丁达尔",
+        "发光",
+        "梦幻",
+        "电影感"
+      ],
+      "aliases": [
+        "体积光射线衬线字",
+        "光学弥散柔焦字效",
+        "tyndall light-ray glow serif",
+        "ethereal optical blur display"
+      ],
+      "suitable_for": [
+        "悬疑与文艺电影海报",
+        "光影艺术展主视觉",
+        "音乐剧与舞台演出封面",
+        "高端科技概念海报"
+      ],
+      "recommended_chars": {
+        "min": 2,
+        "max": 5
+      },
+      "preferred_layouts": [
+        "central_totem",
+        "negative_space",
+        "type_hero"
+      ],
+      "specimen_path": "typography/T036/specimen.webp",
+      "specimen_polarity": "dark_card",
+      "specimen_alt": "暗底上锐利衬线亮字向斜侧投射柔和丁达尔射线光晕的丁达尔射线弥散光影标准字样卡。",
+      "content_hash": "b34128048d722933a62638d10d50efe90ae4b32513f6c66096d55b1053d78e19"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T006",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "潇洒流行手写",
+  "description": "现代硬笔结合软笔弹性的潇洒手写标题字，斜向跃动排布，充满青春温度与情绪感染力。",
+  "category": "calligraphy",
+  "tags": [
+    "手写",
+    "潇洒",
+    "青春",
+    "流行",
+    "连笔",
+    "情绪"
+  ],
+  "aliases": [
+    "流行歌名手写体",
+    "潇洒硬笔行书",
+    "expressive modern handwritten",
+    "indie pop brush script"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "双行斜向错落、笔触富有弹性连带的潇洒流行手写标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 4,
+    "max": 12
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "窄高灵动的现代手写行书骨架，整体呈 6°～10° 微仰跃动势态"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "弹性尖锋起收笔，撇捺长舒挺拔、转折连笔利落干脆"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "支持双行阶梯错位编排，主重音字放大突出以打破呆板行距"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "快慢相间的日常书写呼吸感，能够承载较长感性短句而不显拥挤"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "首尾横画自然延伸出纤细牵丝弧线或点缀两三枚飞舞笔触碎点"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "生硬刻板的等宽印刷字体"
+    },
+    {
+      "id": "N02",
+      "text": "过度厚重笨拙的块面涂抹"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "photographic",
+      "illustration",
+      "painting"
+    ],
+    "affinity_tags": [
+      "胶片",
+      "电影感",
+      "柔和",
+      "人像",
+      "水彩",
+      "日系",
+      "治愈"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "diagonal_impact",
+      "depth_interlock"
+    ],
+    "clash_tags": [
+      "机甲",
+      "像素",
+      "低多边形"
+    ]
+  },
+  "suitable_for": [
+    "音乐单曲封面",
+    "旅行Vlog海报",
+    "青春电影主视觉",
+    "小红书情绪图文"
+  ],
+  "weak_for": [
+    "严肃政企公文视觉",
+    "古典碑刻金石题材"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T006.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

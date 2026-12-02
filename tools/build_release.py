@@ -25,9 +25,11 @@ EVIDENCE = PROJECT / "evaluation"
 RUNTIME_FILES = (
     "SKILL.md", "LICENSE.md", "library.json", "agents/openai.yaml",
     "scripts/aix.py", "references/host-tools.md", "references/protocol.md",
-    "references/composition.md", "references/release.md",
-    "references/synonyms.json",
+    "references/composition.md", "references/poster-layouts.md",
+    "references/release.md", "references/synonyms.json",
     "references/schemas/style.schema.json", "references/schemas/catalog.schema.json",
+    "references/schemas/typography.schema.json",
+    "references/schemas/typography_catalog.schema.json",
     "references/schemas/request.schema.json", "references/schemas/response.schema.json",
 )
 
@@ -66,6 +68,14 @@ def stage_package(cli, stage):
             continue
         for name in ("style.json", "thumbnail.webp"):
             copy_runtime_file(cli, stage, "styles/%s/%s" % (sid, name))
+    for tid in cli.typography_directory_ids(SKILL_DIR):
+        path = cli.safe_child(SKILL_DIR, "typography", tid, "type.json")
+        obj = cli.load_json_file(path, code="TYPOGRAPHY_INVALID", limit=cli.STYLE_LIMIT_BYTES)
+        cli.validate_typography_obj(obj, tid)
+        if obj["status"] == "draft":
+            continue
+        for name in ("type.json", "specimen.webp"):
+            copy_runtime_file(cli, stage, "typography/%s/%s" % (tid, name))
     checked_call(cli, stage, ["build-index"])
 
 
@@ -105,6 +115,16 @@ def smoke_archive(cli, archive_path, work, evidence, baseline):
         (["facets"], "facets"),
         (["prepare", "--input", str(prepare_path)], "prepared"),
     ]
+    if cli.typography_directory_ids(root):
+        t_entries = cli.read_typography_index(root)["typographies"]
+        chosen_t = next((e for e in t_entries if e["status"] == "active"), None)
+        if chosen_t is not None:
+            commands.extend([
+                (["type-get", "--id", chosen_t["id"]], "resolved"),
+                (["type-facets"], "facets"),
+                (["pair", "--style", chosen["id"]], "paired"),
+                (["layouts"], "layouts"),
+            ])
     for args, stage in commands:
         result = subprocess.run([sys.executable, "-B", str(script), *args], cwd=work,
                                 capture_output=True, text=True, encoding="utf-8", timeout=30)
@@ -142,7 +162,6 @@ def build(version=None, evidence_root=None, baseline=None):
         with zipfile.ZipFile(archive_path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
             for path in sorted(stage.rglob("*")):
                 if path.is_file():
-                    # Stable timestamps and permissions make same-content builds reproducible.
                     info = zipfile.ZipInfo("aix-style-library/" + path.relative_to(stage).as_posix(),
                                            date_time=(1980, 1, 1, 0, 0, 0))
                     info.compress_type = zipfile.ZIP_DEFLATED
@@ -152,8 +171,6 @@ def build(version=None, evidence_root=None, baseline=None):
         digest = hashlib.sha256(archive_path.read_bytes()).hexdigest()
         checksum_temp = work / checksum.name
         checksum_temp.write_text("%s  %s\n" % (digest, target.name), encoding="utf-8")
-        # Same-filesystem hard links publish atomically and refuse overwrite,
-        # including a competing build that completed after the earlier check.
         published = []
         try:
             for source, destination in ((archive_path, target), (checksum_temp, checksum)):

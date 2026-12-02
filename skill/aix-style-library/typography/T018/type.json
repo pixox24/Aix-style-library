@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T018",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "飞檐碑刻古韵等线",
+  "description": "现代几何等线骨架巧妙融合古典宫殿飞檐翘角与碑刻喇叭饰口，端庄典雅、古今交融。",
+  "category": "stone_seal",
+  "tags": [
+    "新中式",
+    "飞檐",
+    "建筑感",
+    "古韵",
+    "端庄",
+    "现代东方"
+  ],
+  "aliases": [
+    "宫廷飞檐美术字",
+    "新中式碑刻等线",
+    "palace-eave architectural sans",
+    "modern oriental serif-hybrid"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "现代几何等线结构融合古典建筑飞檐翘角饰口的飞檐碑刻古韵等线标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "方正开阔的现代几何等线骨架，重心平稳、中宫宽绰大气"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "横竖粗细均匀干净，但在起收笔与方框转角处提炼出微翘的古建飞檐角与碑刻菱形饰口"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "端正水平等距排列，兼具现代品牌标识的清晰度与古典建筑礼制感"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "直线几何秩序为主、局部翘角点到即止，克制不繁琐"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "宝盖或横折部件可做人字形坡顶意象微变形"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "潦草凌乱的狂草飞白"
+    },
+    {
+      "id": "N02",
+      "text": "每个笔画都堆砌过多繁琐古风花边导致俗套"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "illustration",
+      "3d",
+      "painting"
+    ],
+    "affinity_tags": [
+      "国风",
+      "建筑",
+      "扁平",
+      "矢量",
+      "极简",
+      "品牌",
+      "文化"
+    ],
+    "preferred_layouts": [
+      "central_totem",
+      "editorial_frame",
+      "negative_space"
+    ],
+    "clash_tags": [
+      "涂鸦",
+      "故障艺术",
+      "凌乱手绘"
+    ]
+  },
+  "suitable_for": [
+    "城市文旅与古建海报",
+    "新中式品牌升级视觉",
+    "国潮产品发布会",
+    "文化纪录片标题"
+  ],
+  "weak_for": [
+    "轻松随性的私人手账涂鸦"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T018.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

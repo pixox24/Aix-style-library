@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "T007",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "斜切飘带细宋",
+  "description": "微斜秀丽的高对比现代宋体，首尾撇捺化作柔美长弧飘带，优雅托起底部宽字距英文副标。",
+  "category": "serif_swash",
+  "tags": [
+    "宋体",
+    "飘带",
+    "衬线",
+    "优雅",
+    "文艺",
+    "唯美"
+  ],
+  "aliases": [
+    "飘带斜宋",
+    "唯美游丝宋体",
+    "italic ribbon songti",
+    "elegant swash serif"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "微斜高对比宋体配首尾柔美长弧飘带与底部宽距英文的斜切飘带细宋标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 3,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "微向右倾 8° 的修长现代宋体骨架，竖粗横细对比鲜明、字怀敞亮"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "点画呈精致柳叶水滴状，首字长撇与末字长捺延伸为顺滑优雅的S形丝带尖尾"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "主标题横向舒展对齐，两条延伸长撇在底部自然围合出嵌放宽字距全大写无衬线英文的空间"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "端庄理性的横竖网格与浪漫流动的弧形撇脚刚柔并济"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "飘带尖端收为极细微卷的回勾游丝"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "粗笨无粗细变化的等线圆头黑体"
+    },
+    {
+      "id": "N02",
+      "text": "粗糙脏乱的墨渍飞溅与锯齿毛刺"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "photographic",
+      "illustration",
+      "painting"
+    ],
+    "affinity_tags": [
+      "胶片",
+      "电影感",
+      "柔和",
+      "水彩",
+      "日系",
+      "梦幻",
+      "人像"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "editorial_frame",
+      "depth_interlock"
+    ],
+    "clash_tags": [
+      "像素",
+      "故障艺术",
+      "木刻",
+      "黏土"
+    ]
+  },
+  "suitable_for": [
+    "旅行目的地海报",
+    "爱情电影封面",
+    "美妆香氛视觉",
+    "文艺书刊封面"
+  ],
+  "weak_for": [
+    "硬核街头涂鸦",
+    "极小尺寸图标文字"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T007.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "T017",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "团花海棠窗格徽章",
+  "description": "传统中式海棠花窗与印章外框包裹错落古雅字组，笔画与边框纹样共生，自带完整东方徽标气场。",
+  "category": "stone_seal",
+  "tags": [
+    "徽章",
+    "花窗",
+    "印章框",
+    "新中式",
+    "古典",
+    "图腾"
+  ],
+  "aliases": [
+    "海棠窗格印章字",
+    "中式徽标字组",
+    "oriental lattice cartouche type",
+    "chinoiserie emblem lockup"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "中式海棠花窗印章边框内嵌错落古雅四字组合成一体的团花海棠窗格徽章标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 4
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "古雅温润的篆隶融合骨架，四字或双字按印章章法紧凑分栏咬合"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "圆融微斑驳的传统木刻印泥线条，笔画末端自然贴合外框弧度延展"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "整体封装于对称中式海棠花窗、葫芦印或博古边框之内，形成独立完整的视觉印记"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "框内笔画满密匀称，框外大片留白，一印定乾坤"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "边框四角嵌入传统卷云或缠枝纹缺口细节"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "散乱无章脱离外框边界的长句横排"
+    },
+    {
+      "id": "N02",
+      "text": "现代西式霓虹斜体与塑料立体字效"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "painting",
+      "graphic"
+    ],
+    "affinity_tags": [
+      "国风",
+      "版画",
+      "复古",
+      "拼贴",
+      "纸艺",
+      "文化",
+      "留白"
+    ],
+    "preferred_layouts": [
+      "central_totem",
+      "editorial_frame",
+      "negative_space"
+    ],
+    "clash_tags": [
+      "赛博朋克",
+      "低多边形",
+      "欧美街头"
+    ]
+  },
+  "suitable_for": [
+    "博物馆文创海报",
+    "国风节庆主视觉",
+    "中式糕点茶礼封面",
+    "文化展览导视"
+  ],
+  "weak_for": [
+    "超过4字的长标题（框内会过于拥挤）"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T017.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

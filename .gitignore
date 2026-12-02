@@ -12,4 +12,5 @@ index.*.tmp
 # belong in external archival storage or GitHub Releases, not Git history.
 /evaluation/
 /releases/
+/showcase/
 /web/

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "T025",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "刀锋斜切科技重黑",
+  "description": "统一右倾动势的商业级重黑体，粗壮主干配锐利鹰嘴刀锋切角，中英同斜率混排气势如虹。",
+  "category": "heavy_display",
+  "tags": [
+    "重黑",
+    "刀锋",
+    "科技",
+    "峰会",
+    "斜体",
+    "力量感"
+  ],
+  "aliases": [
+    "科技峰会刀锋黑",
+    "斜切商业重黑体",
+    "sharp blade italic heavy",
+    "tech keynote display sans"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "双行统一右倾、粗壮笔画带锐利刀锋切角且中英混排协调的刀锋斜切科技重黑标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 4,
+    "max": 12
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "统一右倾 8°～10° 的宽博厚重黑体骨架，重心极其稳固、视觉冲击力强"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "超粗等宽笔画起笔带锐利鹰嘴三角刀锋，长撇末端如弯刀破风般利落削尖"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "支持单双行紧密块面矩阵排布，内嵌大写英文字母（如 AI、PRO）保持完全一致的字重与倾斜角"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "严丝合缝的工业级块面密度与统一向前冲刺的速度线秩序"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "部分横画收端做 45° 利落斜切口强化科技锋芒"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "软塌圆钝的童趣手写线条"
+    },
+    {
+      "id": "N02",
+      "text": "古典残破水墨毛边"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "3d",
+      "graphic",
+      "photographic",
+      "illustration"
+    ],
+    "affinity_tags": [
+      "科技",
+      "赛博朋克",
+      "3d",
+      "冷色调",
+      "高对比",
+      "未来感",
+      "品牌",
+      "硬光"
+    ],
+    "preferred_layouts": [
+      "depth_interlock",
+      "diagonal_impact",
+      "editorial_frame"
+    ],
+    "clash_tags": [
+      "水墨山水",
+      "儿童绘本",
+      "复古木刻"
+    ]
+  },
+  "suitable_for": [
+    "AI与科技大会主视觉",
+    "数码汽车新品发布海报",
+    "商业年度峰会",
+    "电竞赛事封面"
+  ],
+  "weak_for": [
+    "温婉古典诗词绘本"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T025.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

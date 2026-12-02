@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "T012",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "游丝钢笔浪漫手迹",
+  "description": "极细单线钢笔连写手迹，字形轻盈松弛、首尾拉出随风飘扬的大回环曲线，温柔治愈。",
+  "category": "serif_swash",
+  "tags": [
+    "钢笔字",
+    "手写",
+    "游丝",
+    "极细",
+    "浪漫",
+    "松弛"
+  ],
+  "aliases": [
+    "钢笔游丝手写体",
+    "浪漫细线签名字",
+    "fountain-pen airy script",
+    "romantic monoline handwriting"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "极细单线钢笔连写、首尾带舒展弧形回环曲线的游丝钢笔浪漫手迹标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 4,
+    "max": 12
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "松弛自由的日常钢笔速写骨架，字形大小错落随性而富有亲密感"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "均匀纤细的 0.5mm 钢笔单线质感，转折圆融连贯、一气呵成"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "双行错位自由排布，以柔软长连线串联相邻字词"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "极高留白占比与极轻视觉重量，如微风拂过纸面"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "句末收笔自然扬起一道飘逸的螺旋小圆环曲线"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "厚重压迫的块面黑体与硬朗直线折角"
+    },
+    {
+      "id": "N02",
+      "text": "在高频杂乱纹理上无反差硬叠细线导致字迹淹没"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "photographic",
+      "painting"
+    ],
+    "affinity_tags": [
+      "水彩",
+      "柔和",
+      "治愈",
+      "留白",
+      "绘本",
+      "线稿",
+      "胶片"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "editorial_frame"
+    ],
+    "clash_tags": [
+      "赛博朋克",
+      "机甲",
+      "高对比硬边"
+    ]
+  },
+  "suitable_for": [
+    "婚礼邀请函与明信片",
+    "治愈系插画海报",
+    "独立音乐封面",
+    "心情随笔配图"
+  ],
+  "weak_for": [
+    "远距离户外巨幅广告牌",
+    "杂乱高饱和背景"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T012.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

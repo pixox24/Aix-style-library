@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "T028",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "摩登流体连绵厚黑",
+  "description": "超粗饱满的美术厚黑融合柔韧S形流体弯钩，转角外圆内方、笔画顺滑牵连，复古摩登而富有张力。",
+  "category": "heavy_display",
+  "tags": [
+    "厚黑",
+    "流体",
+    "摩登",
+    "复古潮流",
+    "美术字",
+    "饱满"
+  ],
+  "aliases": [
+    "复古摩登流体黑",
+    "饱满连绵重美术字",
+    "retro-modern fluid heavy",
+    "bold connected groovy sans"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "超粗饱满、竖撇与弯钩呈顺滑S形流体连绵曲线的摩登流体连绵厚黑标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "低重心宽厚饱满的摩登美术黑骨架，微倾且字间紧密贴合"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "超粗笔道兼具水平直线的力量感与竖弯钩、长撇处的奶油般顺滑S形回弹弧线"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "单双行块面式紧密连排，右下角压脚对齐简洁粗斜体英文副标"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "厚重扎实的体量感中流淌着复古爵士与千禧潮流的律动弹性"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "相邻字底部撇脚顺势微连形成波浪底线韵律"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "干瘪拘谨的细小正文字体"
+    },
+    {
+      "id": "N02",
+      "text": "尖锐刺眼的碎裂折线"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "illustration",
+      "3d",
+      "photographic"
+    ],
+    "affinity_tags": [
+      "复古",
+      "波普",
+      "撞色",
+      "扁平",
+      "丝网印刷",
+      "品牌",
+      "高对比"
+    ],
+    "preferred_layouts": [
+      "depth_interlock",
+      "editorial_frame",
+      "type_hero"
+    ],
+    "clash_tags": [
+      "凄清孤寂水墨",
+      "极细蚀刻线稿"
+    ]
+  },
+  "suitable_for": [
+    "品牌焕新与新消费海报",
+    "复古潮流音乐封面",
+    "城市青年文化节",
+    "咖啡精酿包装主视觉"
+  ],
+  "weak_for": [
+    "古典悲剧或严肃学术报告"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T028.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "id": "T029",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "镂空几何构成美术黑",
+  "description": "包豪斯先锋构成感粗黑美术字，封闭部件作斜切几何块面分割与负空间镂空，平面构成感极强。",
+  "category": "heavy_display",
+  "tags": [
+    "包豪斯",
+    "构成",
+    "几何美术字",
+    "斜切",
+    "平面感",
+    "现代主义"
+  ],
+  "aliases": [
+    "包豪斯几何美术字",
+    "斜切构成粗黑",
+    "bauhaus geometric construct",
+    "avant-garde sliced display"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "微斜厚重块面结合锐利对角斜切镂空分割的镂空几何构成美术黑标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 6
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "紧凑微斜的现代主义几何美术字骨架，字形高度概括为基本几何块面组合"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "宽厚扁平笔条与锐利对角斜切弧线结合，口部与折角通过三角形或月牙形几何负空间精巧切分"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "单行紧凑视觉词牌构图，相邻字笔画斜率严密平行呼应"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "极简几何切面带来明快利落的光影折纸感"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "主撇收尾拉出干净锋利的弯月几何尖角"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "手绘水墨晕染与毛糙纹理"
+    },
+    {
+      "id": "N02",
+      "text": "复杂三维写实高光球体质感"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "illustration",
+      "3d"
+    ],
+    "affinity_tags": [
+      "几何",
+      "扁平",
+      "高对比",
+      "色块",
+      "海报",
+      "矢量",
+      "丝网印刷"
+    ],
+    "preferred_layouts": [
+      "editorial_frame",
+      "type_hero",
+      "diagonal_impact"
+    ],
+    "clash_tags": [
+      "古典写实油画",
+      "传统草书"
+    ]
+  },
+  "suitable_for": [
+    "建筑与工业设计展海报",
+    "现代主义图形海报",
+    "独立杂志特辑封面",
+    "创意节主视觉"
+  ],
+  "weak_for": [
+    "超过8字的长句叙述"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T029.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

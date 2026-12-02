@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "T015",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "刀刻木版茶牌竖体",
+  "description": "窄长挺拔的手工木版刀刻楷宋，起收笔带硬朗刻刀切口与木纹微斑驳感，质朴东方手作气质。",
+  "category": "stone_seal",
+  "tags": [
+    "木刻",
+    "刀刻",
+    "茶饮",
+    "手作",
+    "质朴",
+    "古籍"
+  ],
+  "aliases": [
+    "木版雕印字",
+    "手作刀刻楷宋",
+    "woodblock carved serif",
+    "artisanal tea-label type"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "窄长挺拔、起收笔带手工刻刀硬朗切口与微斑驳纹理的刀刻木版茶牌竖体标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "修长挺拔的宋代雕版印刷楷宋骨架，结构严谨端方、中宫收紧"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "以平刀斜切代替圆滑笔肚，折角方硬利落，笔画表面保留轻微手工木版压印斑驳痕迹"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "等高整齐排布，字距匀净克制，极易与竖排或横排茶帖标签版式融合"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "静谧拙朴的版刻秩序感，耐看而不张扬"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "右上或右下角辅以微缩阳刻小圆章"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "圆滑膨胀的气球感笔画"
+    },
+    {
+      "id": "N02",
+      "text": "狂乱连笔与大幅度倾斜变形"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "graphic",
+      "illustration",
+      "painting"
+    ],
+    "affinity_tags": [
+      "版画",
+      "木刻",
+      "丝网印刷",
+      "复古",
+      "纸纹",
+      "国风",
+      "禅意"
+    ],
+    "preferred_layouts": [
+      "editorial_frame",
+      "negative_space",
+      "central_totem"
+    ],
+    "clash_tags": [
+      "霓虹",
+      "3D立体",
+      "波普贴纸"
+    ]
+  },
+  "suitable_for": [
+    "茶空间与农产包装海报",
+    "古籍人文展览",
+    "独立手作市集",
+    "东方风物志封面"
+  ],
+  "weak_for": [
+    "高速运动竞技海报"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T015.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

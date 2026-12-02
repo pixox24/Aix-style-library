@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "id": "T024",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "摩登高瘦窄长线体",
+  "description": "修长窄体圆角几何线体，竖画挺拔密集、撇脚柔和内弯，兼具民国摩登雅韵与当代新茶饮清新感。",
+  "category": "geometric_modern",
+  "tags": [
+    "窄体",
+    "高瘦",
+    "摩登",
+    "清新",
+    "茶饮",
+    "圆角等线"
+  ],
+  "aliases": [
+    "修长摩登细黑",
+    "新式茶饮窄长字",
+    "tall condensed modern monoline",
+    "slender retro-modern sans"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "字身修长高挑、竖画挺拔匀整且转角柔和的摩登高瘦窄长线体标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 3,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "宽高比约 1:1.9 的高瘦窄长骨架，中宫上提、竖向线条修长密集"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "中等偏细的均匀单线笔画，转折采用温和圆角，下部竖撇同步做优雅内弧收脚"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "紧密整齐的一字横排或竖排牌帖布局，底部可衬纤细无衬线英文小字"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "密集垂直竖线如同竹林琴弦般形成清雅纵向韵律"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "右上角可配极简微缩圆圈字标符号增添现代商业包装感"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "横向拉宽松散的扁平结构"
+    },
+    {
+      "id": "N02",
+      "text": "狂野飞溅墨迹破坏修长干净线条"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "graphic",
+      "photographic"
+    ],
+    "affinity_tags": [
+      "清新",
+      "复古",
+      "柔和",
+      "静物",
+      "产品",
+      "扁平",
+      "水彩"
+    ],
+    "preferred_layouts": [
+      "editorial_frame",
+      "negative_space",
+      "central_totem"
+    ],
+    "clash_tags": [
+      "暗黑重金属",
+      "狂暴机甲"
+    ]
+  },
+  "suitable_for": [
+    "新式茶饮与咖啡海报",
+    "烘焙甜点与伴手礼视觉",
+    "独立书店活动海报",
+    "文艺市集主视觉"
+  ],
+  "weak_for": [
+    "需要极强重量感压场的硬核动作题材"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T024.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

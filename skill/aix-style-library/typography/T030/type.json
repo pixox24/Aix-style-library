@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T030",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "日系温润圆尾人文黑",
+  "description": "宫崎骏动画片名感的厚实人文黑宋，横竖扎实端正、撇捺末端带温润圆珠回勾，温暖治愈且极醒目。",
+  "category": "heavy_display",
+  "tags": [
+    "日系",
+    "治愈",
+    "人文黑宋",
+    "动画感",
+    "温润",
+    "厚实"
+  ],
+  "aliases": [
+    "日系动画标题字",
+    "温润圆尾厚宋黑",
+    "warm japanese cinema heavy",
+    "humanist rounded-tail mincho-sans"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "厚实端正、撇捺末端带温润圆珠回勾的日系温润圆尾人文黑标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "端正敦实的日系人文黑宋混合骨架，字面方中带圆、稳重亲切"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "粗壮扎实的横竖笔画消除一切冰冷尖刺，撇捺与竖钩末端收为饱满温润的圆珠回勾"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "水平稳重居中或居上排列，即使在色彩丰富的插画天空背景上也具备极高远距可读性"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "兼具大黑体的远距醒目度与手工书刻的人文呼吸感"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "句尾可配一枚极小巧的圆形印记符号"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "冰冷锐利的赛博刀锋尖刺"
+    },
+    {
+      "id": "N02",
+      "text": "纤细易碎导致在小尺寸缩略图下看不清的细丝笔画"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "painting",
+      "photographic",
+      "3d"
+    ],
+    "affinity_tags": [
+      "日系",
+      "动漫",
+      "绘本",
+      "水彩",
+      "治愈",
+      "柔和",
+      "黏土",
+      "暖色调"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "depth_interlock",
+      "editorial_frame"
+    ],
+    "clash_tags": [
+      "哥特恐怖",
+      "故障艺术"
+    ]
+  },
+  "suitable_for": [
+    "动画与绘本电影海报",
+    "治愈系生活插画封面",
+    "亲子与教育活动主视觉",
+    "温暖纪实摄影海报"
+  ],
+  "weak_for": [
+    "冷酷重金属与暗黑哥特题材"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T030.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

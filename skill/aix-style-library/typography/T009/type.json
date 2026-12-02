@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "T009",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "海风文艺长撇宋",
+  "description": "清冷修长的文艺斜体细宋，标志性超长水平横画与大弧度垂落长撇营造安静辽阔的叙事留白。",
+  "category": "serif_swash",
+  "tags": [
+    "细宋",
+    "文艺",
+    "清冷",
+    "长撇",
+    "书封",
+    "治愈"
+  ],
+  "aliases": [
+    "文艺长撇细宋",
+    "清冷叙事宋体",
+    "poetic long-stroke songti",
+    "airy editorial serif"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "修长清秀、带有舒展弧形长撇与精致英文副标的海风文艺长撇宋标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 3,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "清瘦修长的现代人文细宋骨架，字怀疏朗、气质克制宁静"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "横画纤细如丝且可向侧方破格拉长，主撇捺作大跨度柔韧弧线延展"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "单行或错位双行排布，弧形长撇下方自然嵌放斜体衬线英文副标与年份小字"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "纤细线条与大面积空气感留白交融，轻盈不压迫画面"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "衬线转角保留精致微小的三角饰角"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "粗重拥挤的促销大黑字与厚描边贴纸"
+    },
+    {
+      "id": "N02",
+      "text": "杂乱背景直接穿透纤细笔画导致字迹模糊不清"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "photographic",
+      "illustration",
+      "painting"
+    ],
+    "affinity_tags": [
+      "胶片",
+      "柔和",
+      "水彩",
+      "极简",
+      "留白",
+      "治愈",
+      "日系"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "editorial_frame"
+    ],
+    "clash_tags": [
+      "赛博朋克",
+      "波普",
+      "涂鸦",
+      "高对比撞色"
+    ]
+  },
+  "suitable_for": [
+    "文艺电影海报",
+    "独立书店与文学书封",
+    "摄影展主视觉",
+    "生活方式散文封面"
+  ],
+  "weak_for": [
+    "背景纹理极度繁杂无留白的画面"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T009.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

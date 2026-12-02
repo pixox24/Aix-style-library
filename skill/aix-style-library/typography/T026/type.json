@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T026",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "闪电折角机能潮玩",
+  "description": "激进斜冲的街头机能重黑字组，笔画向四周迸射尖锐闪电折线与锯齿锋角，潮酷炸裂。",
+  "category": "heavy_display",
+  "tags": [
+    "潮玩",
+    "机能",
+    "闪电",
+    "街头",
+    "电竞",
+    "折角"
+  ],
+  "aliases": [
+    "街头机能闪电黑",
+    "潮玩爆裂标题字",
+    "streetwear cyber-bolt display",
+    "edgy mecha graffiti heavy"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "激进斜冲粗黑字组穿插尖锐闪电折线与斜体英文的闪电折角机能潮玩标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "高张力斜向冲刺的紧凑不规则块面重黑骨架，字高随动势高低错动"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "粗重硬边几何直笔画，转折与撇脚拉出夸张锋利的三角尖刺"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "紧凑咬合字块空隙内嵌入粗斜体无衬线英文短词，形成一体式街头潮牌徽标"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "实心重黑字块与外围细锐折线形成爆炸性能量扩散感"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "字组四周延伸出闪电符号与折线能量框线穿插连接"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "安静温吞的细宋体与对称留白"
+    },
+    {
+      "id": "N02",
+      "text": "柔焦模糊边缘削弱硬核锐度"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "3d",
+      "graphic",
+      "illustration"
+    ],
+    "affinity_tags": [
+      "潮玩",
+      "赛博朋克",
+      "动漫",
+      "撞色",
+      "高对比",
+      "波普",
+      "运动",
+      "故障艺术"
+    ],
+    "preferred_layouts": [
+      "diagonal_impact",
+      "depth_interlock",
+      "type_hero"
+    ],
+    "clash_tags": [
+      "禅意水墨",
+      "古典油画",
+      "柔和水彩"
+    ]
+  },
+  "suitable_for": [
+    "盲盒潮玩展海报",
+    "电音节与说唱演出",
+    "极限运动与球鞋宣发",
+    "二次元游戏封面"
+  ],
+  "weak_for": [
+    "宁静助眠与传统茶道视觉"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T026.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

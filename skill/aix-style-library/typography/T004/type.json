@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "T004",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "清逸行书手札",
+  "description": "中锋灵动连笔的文人行书手札体，笔画秀润舒展、字距疏朗透气，温和儒雅。",
+  "category": "calligraphy",
+  "tags": [
+    "行书",
+    "手札",
+    "文人",
+    "清雅",
+    "连笔",
+    "毛笔"
+  ],
+  "aliases": [
+    "文人行书体",
+    "清雅毛笔手写",
+    "literati running script",
+    "graceful brush handwriting"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "中锋行笔秀润、字距疏朗连贯的清逸行书手札标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 3,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "修长儒雅的文人行书骨架，字态微侧灵动、比例匀称"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "中锋圆润弹性行笔，转折处游丝暗连、收笔轻盈含蓄"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "横向自然流淌排列，字号大小随笔画繁简微幅起伏呼吸"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "字内紧凑而字间疏朗，保留手写书信般的从容停顿感"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "末字底端或侧旁辅以极小号雅致落款或朱文小印"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "过度夸张张扬的剑拔弩张尖刺笔锋"
+    },
+    {
+      "id": "N02",
+      "text": "厚重压抑的块面黑体与涂鸦描边"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "painting",
+      "photographic"
+    ],
+    "affinity_tags": [
+      "水彩",
+      "国风",
+      "日系",
+      "柔和",
+      "留白",
+      "静物",
+      "绘本"
+    ],
+    "preferred_layouts": [
+      "negative_space",
+      "editorial_frame",
+      "central_totem"
+    ],
+    "clash_tags": [
+      "赛博朋克",
+      "故障艺术",
+      "机甲"
+    ]
+  },
+  "suitable_for": [
+    "春日节气海报",
+    "散文诗集封面",
+    "生活美学图文",
+    "清雅餐饮视觉"
+  ],
+  "weak_for": [
+    "重工业与硬核电竞视觉"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T004.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

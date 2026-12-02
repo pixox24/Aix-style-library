@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T014",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "老字号枯墨招牌隶",
+  "description": "宽博敦厚的民间市井老字号招牌隶楷，浓墨粗笔配糙纸干擦毛刺边缘，地道烟火气十足。",
+  "category": "stone_seal",
+  "tags": [
+    "老字号",
+    "招牌",
+    "枯墨",
+    "隶书",
+    "市井",
+    "烟火气"
+  ],
+  "aliases": [
+    "市井招牌粗书体",
+    "老字号枯笔隶楷",
+    "heritage shopfront brush",
+    "rustic artisanal sign script"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "宽博敦厚、边缘带丰富糙纸枯墨毛刺的老字号枯墨招牌隶标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 2,
+    "max": 6
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "扁宽敦实的传统民间招牌隶楷骨架，字形朴拙饱满、亲切稳重"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "大号楂笔蘸浓墨疾书，笔画主体厚实而外缘炸开粗糙质朴的枯墨干擦毛边"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "横向敦实并列如老铺木匾，首尾字略大镇住两端"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "拙中见巧的手工书写韵味，不求几何绝对对称而重气韵憨厚"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "末字角落压盖一枚古朴小印或简短年份字号"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "精致冷漠的现代时尚细衬线"
+    },
+    {
+      "id": "N02",
+      "text": "赛博霓虹发光与金属镜面反光"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "painting",
+      "graphic",
+      "photographic"
+    ],
+    "affinity_tags": [
+      "复古",
+      "暖色调",
+      "版画",
+      "市井",
+      "国风",
+      "颗粒",
+      "厚涂"
+    ],
+    "preferred_layouts": [
+      "editorial_frame",
+      "central_totem",
+      "negative_space"
+    ],
+    "clash_tags": [
+      "赛博朋克",
+      "3d渲染",
+      "未来感"
+    ]
+  },
+  "suitable_for": [
+    "地方美食与茶酒海报",
+    "市井烟火插画",
+    "手作匠人品牌",
+    "节庆民俗封面"
+  ],
+  "weak_for": [
+    "前沿AI科技峰会海报"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T014.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}

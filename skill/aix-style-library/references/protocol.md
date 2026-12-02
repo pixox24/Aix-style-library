@@ -1,129 +1,115 @@
 # Aix 请求、响应与错误协议
 
-仅在需要构造请求、解释机器输出或处理失败时读取本文件。风格数据字段见 `schemas/style.schema.json`。
+仅在需要构造请求、解释机器输出或处理失败时读取本文件。风格字段见 `schemas/style.schema.json`，字体字段见 `schemas/typography.schema.json`。
 
 ## 命令
 
 所有命令使用 Skill 根目录下的脚本绝对路径调用，不假设当前目录：
 
 ```text
-python <skill-root>/scripts/aix.py get --id 0001 [--version 1.1.0]
+# 视觉风格查询与检索（Aix0001..Aix0160）
+python <skill-root>/scripts/aix.py get --id 0001 [--version 1.2.0]
 python <skill-root>/scripts/aix.py search --terms 柔和,水彩 [--query 柔和水彩] [--category illustration] [--limit 3]
 python <skill-root>/scripts/aix.py search --input <request.json | ->
 python <skill-root>/scripts/aix.py list [--category photographic] [--tag 胶片] [--suitable 封面] [--limit 20] [--offset 0]
 python <skill-root>/scripts/aix.py facets
+
+# 标题字体查询与检索（T001..T036）
+python <skill-root>/scripts/aix.py type-get --id T001 [--version 1.0.0]
+python <skill-root>/scripts/aix.py type-search --terms 书法,飞白 [--query 苍劲飞白书法] [--category calligraphy] [--limit 3]
+python <skill-root>/scripts/aix.py type-search --input <request.json | ->
+python <skill-root>/scripts/aix.py type-list [--category calligraphy] [--tag 飞白] [--suitable 海报] [--limit 20] [--offset 0]
+python <skill-root>/scripts/aix.py type-facets
+
+# 海报双向配对、版式原型与提示词编译
+python <skill-root>/scripts/aix.py pair --style 0012 [--limit 3] [--exclude-types T005,T011]
+python <skill-root>/scripts/aix.py pair --type T001 [--limit 3] [--exclude-styles Aix0004,Aix0012]
+python <skill-root>/scripts/aix.py pair --input <request.json | ->
+python <skill-root>/scripts/aix.py layouts
 python <skill-root>/scripts/aix.py prepare --input <request.json | ->
+
+# 校验与索引维护
 python <skill-root>/scripts/aix.py validate --scope all
 python <skill-root>/scripts/aix.py validate --scope release --evidence-root <dir> [--baseline <dir>]
 python <skill-root>/scripts/aix.py build-index
 ```
 
-运行命令（`get`/`search`/`list`/`facets`/`prepare`）只依赖 Python 标准库，不联网、不写入风格库。`search` 与 `prepare` 均支持 `--input -` 直接从 stdin 读取 UTF-8 JSON，无需创建临时请求文件；若使用文件输入，由调用者写入工作目录或临时目录。
+全部运行命令均只依赖 Python 3.11+ 标准库，不联网、不写入库文件。`search`、`type-search`、`pair` 与 `prepare` 均支持 `--input -` 从 stdin 读取 UTF-8 JSON。
 
-## 请求
+## 请求契约
 
-### `get`
-通过 `--id` 直接传编号，`--version` 可选（须为三段版本号 `X.Y.Z`）。
+### `get` 与 `type-get`
+- `get --id <编号>`：支持 `0001`、`1`、`Aix0001`、`aix-0001` 归一化为 `Aix0001`。
+- `type-get --id <编号>`：支持 `T001`、`t1`、`T-001`、`AixT001`、`type-001`、`001` 归一化为 `T001`。
 
-### `search`
-支持两种互斥传参方式：
-1. **快捷参数**：`--terms` 必填（中/英文逗号分隔，1～8 项），可选 `--query`（缺省时由 `terms` 拼接）、`--category`、`--limit`（1～5，默认 3）。
-2. **JSON 输入**（`--input <file>` 或 `--input -`，上限 64 KiB，结构见 `schemas/request.schema.json`）：
+### `search` 与 `type-search`
+支持快捷参数（`--terms` 必填，逗号分隔 1～8 项，可选 `--query`、`--category`、`--limit` 1～5）或 JSON 输入（`operation` 分别为 `"search"` 与 `"type-search"`）。
+- `type-search` 支持的 `category`：`calligraphy`（东方书道）、`serif_swash`（宋韵游丝）、`stone_seal`（碑拓徽章）、`geometric_modern`（几何构成）、`heavy_display`（锋芒重黑）、`pop_ornament`（波普字组）。
 
-```json
-{"api_version":"1.0","operation":"search","query":"适合儿童绘本的柔和水彩",
- "terms":["儿童绘本","柔和","水彩"],"category":null,"limit":3}
-```
+### `pair`（风格 × 字体双向亲和度配对）
+必须且只能指定 `--style <编号>` 或 `--type <编号>` 之一（可选 `--limit` 1～5，默认 3；并支持 `--exclude-styles` / `--exclude-types` 逗号分隔列表或在 JSON 请求中传 `exclude_styles` / `exclude_types` 用于系列图去重）：
+- `style_to_typography`：根据风格的媒介分类、标签、适用题材及字体的 `affinity` / `clash_tags` 评分，过滤排除列表后返回最匹配的字体候选、推荐海报版式 `recommended_layout` 及匹配理由；自动对字体大类做适度多样性均衡。
+- `typography_to_style`：过滤排除列表后反向推荐最契合该字体的视觉风格候选。
 
-- 检索范围覆盖 `name`、`aliases`、`tags`、`suitable_for`、一级分类中英文名及 `description`，并结合 `references/synonyms.json` 进行同义词扩展与复合短语回退切分。
-- 候选必须至少有一项有效命中（≥ 4 分或短语回退命中），且 `score` 与 `matched_terms`、`reason` 严格一致，无黑箱加分。无匹配返回空列表（`status=ok`）。
+### `prepare`（兼容普通画面模式与海报三轴融合模式）
 
-### `list` 与 `facets`
-- `list`：按 ID 数值升序稳定分页列出 `active` 风格。支持 `--category`（合法一级分类）、`--tag`（标签子串匹配）、`--suitable`（适用题材子串匹配）、`--limit`（1～50，默认 20）、`--offset`（≥0，默认 0）。
-- `facets`：不接受额外参数，返回全库 `active` 风格的分类统计、高频标签（至多 40 项）与高频适用题材（至多 30 项），用于先览全貌再筛选。
-
-### `prepare`
-使用 UTF-8 JSON（`--input <file>` 或 `--input -`，上限 64 KiB）：
-
+#### 1. 普通画面模式（不传 `poster` 字段，与 0.7.0 完全一致）
 ```json
 {"api_version":"1.0","operation":"prepare","style_id":"0001","style_version":null,
  "mode":"generate","target":"generic-text-v1","strength":"balanced",
  "intent":{"description":"需要保留的完整画面意图","aspect_ratio":"1:1",
            "text_literals":["春日限定"],"must_preserve":["红色机身"]},
- "resolution":{"exclude_features":[{"id":"F02","reason":"排除原因"}],"exclude_avoid":[]}}
+ "resolution":{"exclude_features":[],"exclude_avoid":[]}}
 ```
 
-- `style_id` 由脚本归一化，可写 `0001`、`1`、`Aix0001`。
-- `mode` 只表达用户意图，脚本不会自行出图。
-- `target` 支持三种目标：
-  - `generic-text-v1`：中文单段落文本，`negative_prompt` 固定为 `null`，避用项内联在「避免出现：」行（100% 向后兼容）；
-  - `structured-v1`：正向 `final_prompt` 不含避用句，全部避用项与护栏统一输出至 `negative_prompt`；
-  - `generic-en-v1`：面向英文优先模型的结构化英文标签提示词，避用项输出至 `negative_prompt`。
-- `strength` 必须显式填写：`light`=core，`balanced`=core+support，`strong`=core+support+accent。
-- **全局防乱码护栏**：当 `intent.text_literals` 为空时，脚本自动在避用/负向中追加通用防伪文字护栏；当 `text_literals` 非空时自动跳过，避免误伤用户画中文字。
-- `intent.description` 及各文本字段拒绝纯空白字符串。`aspect_ratio` 自动约分（`18:32` → `9:16`）。`text_literals` 与 `must_preserve` 去重且逐字保留。
-- `exclude_features` 只能排除当前强度原本会选中的组件，否则 `INVALID_REQUEST`。
-
-## 响应信封
-
-所有命令向 stdout 输出一个 JSON 对象（Schema 见 `schemas/response.schema.json`）：
-
+#### 2. 海报融合模式（传入 `poster` 对象）
 ```json
-{"api_version":"1.0","operation":"get","status":"ok","code":"OK","message":"...",
- "data":{},"warnings":[],"meta":{"library_version":"0.7.0",
- "execution_mode":"script","elapsed_ms":4}}
+{"api_version":"1.0","operation":"prepare","style_id":"0012","style_version":null,
+ "mode":"generate","target":"generic-text-v1","strength":"balanced",
+ "intent":{"description":"粗陶茶碗立于雾气山石之上，远处层峦留白","aspect_ratio":"3:4",
+           "text_literals":[],"must_preserve":["粗陶茶碗"]},
+ "poster":{
+   "typography_id":"T001",
+   "typography_version":null,
+   "typography_strength":"strong",
+   "layout":"negative_space",
+   "use_specimen_reference":false,
+   "copy":{
+     "headline":"山野秋茶",
+     "subheadline":"AUTUMN MOUNTAIN TEA",
+     "kicker":"甲辰秋日 · 寻味山林",
+     "seal_or_badge":"茗"
+   }
+ },
+ "resolution":{
+   "exclude_features":[],
+   "exclude_avoid":[],
+   "exclude_type_features":[],
+   "exclude_type_avoid":[]
+ }}
 ```
 
-- `status` 为 `ok` 或 `error`；失败时 `data` 为 `null`。
-- `execution_mode` 为 `script` 或 `manual_fallback`；人工降级时 `elapsed_ms` 与未计算的摘要为 `null`。
-- stdout 只有一个 JSON 对象；调试信息在 stderr，默认无堆栈。
+- **纯艺术字模式**：当传入 `poster` 时，允许将 `style_id` 设为 `null`，生成不绑定插画/摄影风格的独立艺术字标题提示词。未传入 `poster` 时 `style_id` 仍为必填字符串。
+- **`typography_strength`**：缺省为 `null` 时继承顶层 `strength`；当背景细节极丰富时可单独设为 `light` 或 `balanced` 收起 `accent` 装饰挂件，大留白海报可设为 `strong`。
+- **`layout`**：支持 `negative_space`、`depth_interlock`、`editorial_frame`、`central_totem`、`diagonal_impact`、`type_hero`；缺省为 `null` 时自动取所选字体的首选版式。
+- **`use_specimen_reference`**：默认 `false`；设为 `true` 时在响应 `data.poster.specimen_reference` 中标记启用，并在提示词内追加严格的“仅参考笔画骨架、禁止抄袭样张原词与黑白底色”护栏。
 
-## 错误码与应做的事
+## 错误码与警告码
 
-| 错误码 | 退出码 | Agent 行为 |
+新增字体与海报相关错误码（其余与 0.7.0 一致，详见 `schemas/response.schema.json`）：
+
+| 错误码 | 退出码 | 含义与 Agent 行为 |
 |---|---:|---|
-| `INVALID_REQUEST` | 2 | 修正可确定的格式/参数问题；缺实质意图时澄清 |
-| `INVALID_STYLE_ID` | 2 | 请用户核对编号，不猜号 |
-| `STYLE_NOT_FOUND` | 3 | 明确不存在；有视觉描述时可另做搜索，不自动代用 |
-| `STYLE_NOT_ACTIVE` | 3 | 说明尚未发布，不拿草稿执行 |
-| `STYLE_DEPRECATED` | 3 | 展示 `REPLACEMENT_SUGGESTED` 的替代编号（`get`/`prepare` 均返回），等用户选择 |
-| `STYLE_VERSION_UNAVAILABLE` | 3 | 说明可用版本，不静默替代、不联网下载 |
-| `STYLE_INVALID` | 4 | 停止该风格，指出维护问题 |
-| `ASSET_MISSING` | 4 | 正式流程停止，不声称风格完整可用 |
-| `PATH_OUTSIDE_LIBRARY` | 4 | 停止并报告资源问题 |
-| `SCHEMA_UNSUPPORTED` | 4 | 告知需要匹配版本，不自改数据 |
-| `INDEX_MISSING` / `INDEX_STALE` | 4 | 告知维护者重建；编号调用仍可独立使用 |
-| `DEPENDENCY_MISSING` | 4 | 发布校验缺少开发依赖；由维护者安装，不自动安装 |
-| `RELEASE_NOT_READY` | 4 | 正式发布门槛或证据不完整，保留失败原因，不降为预览绕过 |
-| `STYLE_NOT_APPLICABLE` | 5 | 说明核心冲突，请用户改需求或另选风格 |
-| `TARGET_UNSUPPORTED` | 5 | 回到受支持目标（`generic-text-v1` / `structured-v1` / `generic-en-v1`） |
-| `INTERNAL_ERROR` | 6 | 一次简明报告，不无限重试 |
+| `INVALID_TYPOGRAPHY_ID` | 2 | 字体编号格式非法，请核对 `T001` 等编号，不猜号 |
+| `TYPOGRAPHY_NOT_FOUND` | 3 | 指定字体不存在；可改用 `type-search` 检索候选，不静默替换 |
+| `TYPOGRAPHY_NOT_ACTIVE` / `TYPOGRAPHY_DEPRECATED` | 3 | 草稿或已弃用字体，展示替代建议等用户确认 |
+| `TYPOGRAPHY_VERSION_UNAVAILABLE` | 3 | 指定字体版本不在当前包内 |
+| `TYPOGRAPHY_INVALID` | 4 | 字体 JSON 结构或规则不合法 |
+| `TYPOGRAPHY_NOT_APPLICABLE` | 5 | 所选字体的全部 `core` 骨架组件均被排除 |
 
-## 警告码
-
-脚本只产生自己有证据的警告；宿主能力相关警告由 Agent 交接层补充。
-
-| 警告码 | 含义 |
-|---|---|
-| `STYLE_ADJUSTED` | 为保留明确要求而省略了风格组件 |
-| `NEGATIVE_ADJUSTED` | 为保留用户要求而省略了避用建议 |
-| `WEAK_FIT` | 题材落在 `weak_for`，由 Agent 判断并说明 |
-| `IMAGE_NOT_VIEWED` | 仅使用文本/alt，未实际打开缩略图 |
-| `UNVERIFIED_FALLBACK` | 无脚本，未完成 Schema、摘要等确定性检查 |
-| `GENERATION_UNAVAILABLE` | 用户要求出图但无可用工具 |
-| `RATIO_APPROXIMATED` | 工具只能近似尺寸，实际比例不同 |
-| `REPLACEMENT_SUGGESTED` | 弃用风格给出已登记替代，仍需用户确认 |
-| `PREVIEW_ONLY` | 仅通过预览发布校验，未认证真实出图或正式质量 |
-
-警告不能掩盖应返回 error 的情况。维护命令细节见 `release.md`。坏库元数据返回 `SCHEMA_UNSUPPORTED` 且 `meta.library_version` 为 `null`；未知子命令在响应中使用 `operation="unknown"`。
-
-## 降级
-
-| 环境问题 | 允许行为 | 禁止声称 |
-|---|---|---|
-| 无 Python/禁止脚本 | 按规范 ID 直接读取 `styles/<ID>/style.json`，按合成规则处理；标记 `manual_fallback`，`content_hash=null`，附 `UNVERIFIED_FALLBACK` | 已执行 Schema、hash 或完整路径校验 |
-| 无视觉工具 | 使用名称、description、alt、features | 已观看缩略图 |
-| 无图像生成工具 | 返回提示词与 `GENERATION_UNAVAILABLE` | 已生成图片 |
-| 图片无法显示 | 提供可访问路径与文字描述 | 图片已成功展示 |
-| 缩略图缺失 | 脚本失败；人工模式只说明数据不完整 | 完整可用风格、视觉验证通过 |
-| 资源不可读取 | 明确说明不能访问，停在事实层 | 根据编号凭空猜风格 |
+新增海报警告码：
+- `TYPOGRAPHY_ADJUSTED` / `TYPOGRAPHY_NEGATIVE_ADJUSTED`：因用户明确要求省略了字体组件或字体避用项。
+- `HEADLINE_LENGTH_WARNING`：`poster.copy.headline` 有效字词数超出该字体 `recommended_chars.max`，提醒精炼主标题防粘连。
+- `STYLE_TYPE_CLASH`：所选视觉风格触发了字体的 `clash_tags` 调性冲突提醒。
+- `SPECIMEN_REFERENCE_ENABLED`：已开启黑白标准字样卡参考，提醒交接层遵守仅参考字形骨架规则。
+- `RATIO_APPROXIMATED`：`intent.aspect_ratio` 不在常规 7 种宿主原生比例（`1:1`、`2:3`、`3:2`、`3:4`、`4:3`、`9:16`、`16:9`）内，提示最接近映射比例及安全留白裁切建议。

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "T032",
+  "version": "1.0.0",
+  "status": "active",
+  "name": "双层描边波普贴纸",
+  "description": "大小错落紧咬的元气块面字组，外包厚实轮廓描边贴纸框与微立体投影，潮酷活泼社媒感十足。",
+  "category": "pop_ornament",
+  "tags": [
+    "贴纸字",
+    "描边",
+    "波普",
+    "元气",
+    "卡通",
+    "社媒封面"
+  ],
+  "aliases": [
+    "波普贴纸描边字组",
+    "双层轮廓卡通标题",
+    "die-cut sticker pop type",
+    "outlined comic badge lockup"
+  ],
+  "specimen": {
+    "path": "specimen.webp",
+    "media_type": "image/webp",
+    "polarity": "light_card",
+    "alt": "大小错落紧凑咬合、外包双层贴纸轮廓描边线的双层描边波普贴纸标准字样卡。"
+  },
+  "recommended_chars": {
+    "min": 3,
+    "max": 8
+  },
+  "features": [
+    {
+      "id": "F01",
+      "axis": "skeleton",
+      "tier": "core",
+      "text": "活泼微倾的紧凑块面卡通黑体骨架，单字随节奏轻微旋转放大咬合"
+    },
+    {
+      "id": "F02",
+      "axis": "stroke",
+      "tier": "core",
+      "text": "饱满厚实的块面笔画，字块外围包裹一层硬边偏置阴影与一整圈连贯模切贴纸外轮廓线"
+    },
+    {
+      "id": "F03",
+      "axis": "lockup",
+      "tier": "support",
+      "text": "整体收束为一个高内聚的不规则贴纸徽章块，底部轮廓内嵌小号圆润英文副标"
+    },
+    {
+      "id": "F04",
+      "axis": "rhythm",
+      "tier": "support",
+      "text": "错落弹跳的字高节奏与平滑整体外包轮廓形成俏皮反差"
+    },
+    {
+      "id": "F05",
+      "axis": "ornament",
+      "tier": "accent",
+      "text": "贴纸外框顶角甩出两滴动感水花弧线点缀"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "N01",
+      "text": "纤细松散无外框支撑的细宋线条"
+    },
+    {
+      "id": "N02",
+      "text": "描边层数超过三层导致五彩斑斓廉价电商感"
+    }
+  ],
+  "affinity": {
+    "preferred_style_categories": [
+      "illustration",
+      "3d",
+      "graphic"
+    ],
+    "affinity_tags": [
+      "动漫",
+      "波普",
+      "拼贴",
+      "黏土",
+      "撞色",
+      "可爱",
+      "软萌",
+      "矢量"
+    ],
+    "preferred_layouts": [
+      "diagonal_impact",
+      "depth_interlock",
+      "editorial_frame"
+    ],
+    "clash_tags": [
+      "古典水墨",
+      "极简黑白摄影",
+      "碑拓"
+    ]
+  },
+  "suitable_for": [
+    "小红书与B站视频封面",
+    "萌宠与零食包装海报",
+    "二次元与游园会宣发",
+    "潮流贴纸周边视觉"
+  ],
+  "weak_for": [
+    "高端奢品与严肃财经报告"
+  ],
+  "provenance": {
+    "source_type": "original",
+    "source_ref": "evaluation/rights/typography/T032.md",
+    "license_ref": "LICENSE.md",
+    "commercial_use": "allowed",
+    "attribution": null
+  },
+  "replacement_id": null
+}
