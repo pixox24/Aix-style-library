@@ -1,34 +1,43 @@
 {
   "schema_version": "1.0",
   "library_version": "0.8.0",
-  "source_digest": "195b108fb1645ee6d7bd9f85ec6e68436fcd29ae7c692c5ee7bba1d0c93929c7",
+  "source_digest": "5c3117395d067dc93db528fc57fa7b5d9c48c927d23c4119aae3e7a39709b46f",
   "styles": [
     {
       "id": "Aix0001",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "status": "active",
       "name": "雾青胶片人像",
-      "description": "摄影式胶片表现，低饱和雾青底色配暖色局部对比，柔和侧逆光与细腻颗粒。",
+      "description": "35mm 唯美电影感青橙色调胶片摄影：丝绒般深邃雾青与孔雀青冷调暗部，邂逅温润炽热的落日暖橙与琥珀金光，叠加黑柔滤镜光晕与细腻有机胶片颗粒，呈现通透自然肤质与舒展诗意景深。",
       "category": "photographic",
       "tags": [
         "摄影",
         "胶片感",
-        "低饱和",
+        "唯美电影感",
+        "青橙色调",
+        "雾青",
+        "落日金光",
+        "黑柔光晕",
         "柔光",
-        "人像",
-        "雾青"
+        "冷暖撞色",
+        "人像"
       ],
       "aliases": [
         "雾青胶片",
         "胶片柔光摄影",
         "misty cyan film",
-        "muted cyan analog photo"
+        "muted cyan analog photo",
+        "暮青落日胶片",
+        "青橙唯美胶片",
+        "dusk-teal sunset film",
+        "golden-hour teal analog portrait"
       ],
       "thumbnail_path": "styles/Aix0001/thumbnail.webp",
-      "thumbnail_alt": "以低饱和雾青为底、暖色局部光与胶片颗粒表现的代表图。",
-      "content_hash": "948b4f73eaf377f6d265246f1354e7a1227f7227546f302b13cfe07d535c8a24",
+      "thumbnail_alt": "落日车窗唯美电影胶片特写：深邃孔雀青暮空与窗外暖橙绯红散景衬托下，温润落日金光轻吻自然通透肤质与微风拂动发丝，呈现黑柔滤镜光晕与细腻 35mm 胶片质感。",
+      "content_hash": "e9f98c8ded1aca9acb98c9c5a6e6494f279d2b80e51e23b187fe028620d3a9df",
       "suitable_for": [
         "人物",
+        "电影剧照",
         "静物",
         "城市街景"
       ]
@@ -56,7 +65,7 @@
       ],
       "thumbnail_path": "styles/Aix0002/thumbnail.webp",
       "thumbnail_alt": "以奶油色水彩晕染和松弛铅笔轮廓表现的代表图。",
-      "content_hash": "add927cbcbf53bb43a850a8454953e088d62d576d50521cfc074af9fbf882132",
+      "content_hash": "3f38d806c530615e91c81b0f789e89dbfc37a6b4c75aa29c852b6a280fd46e56",
       "suitable_for": [
         "儿童绘本",
         "角色设定",
@@ -117,7 +126,7 @@
       ],
       "thumbnail_path": "styles/Aix0004/thumbnail.webp",
       "thumbnail_alt": "以墨色晕染、宣纸质感与大面积留白表现的代表图。",
-      "content_hash": "67640699334c3655de0e47b6042160b8bfe0d0b5638487b86cee4ec84edaace7",
+      "content_hash": "ce813a6cef841af0dc56d1cd68ca574e300d721a65c873bfe6c47b617f77f82e",
       "suitable_for": [
         "山水",
         "花鸟",
@@ -147,7 +156,7 @@
       ],
       "thumbnail_path": "styles/Aix0005/thumbnail.webp",
       "thumbnail_alt": "以厚涂笔触、画布纹理与温暖室内光表现的代表图。",
-      "content_hash": "d4f8b8740af62e148a57796e2c4ae74bc7ef66c194a62cb27496f4266e45f10a",
+      "content_hash": "211560020c2e2f2baa480662b034241b3d4fe6eb38d547bdf5e8c7d161bf4825",
       "suitable_for": [
         "静物",
         "人物肖像",
@@ -178,7 +187,7 @@
       ],
       "thumbnail_path": "styles/Aix0006/thumbnail.webp",
       "thumbnail_alt": "以黏土质感的圆润造型、指痕与柔光棚拍表现的代表图。",
-      "content_hash": "88bedb4080235a0a4622920e81e7824cce2279d8ae685380d29de9857661b6b9",
+      "content_hash": "1c03d819fdebb34cf09fbc4833f9f7a8d30a84b3c38cdc1f4f8ff6d654e43c97",
       "suitable_for": [
         "角色",
         "产品展示",
@@ -208,7 +217,7 @@
       ],
       "thumbnail_path": "styles/Aix0007/thumbnail.webp",
       "thumbnail_alt": "以几何切面、纯净环境色与平行光表现的代表图。",
-      "content_hash": "b3b72460086d3a3fe0d7f49613f4bc03dd05a6d330aff1a2ffc6ca20aade6619",
+      "content_hash": "729f0f5f29ec526e97833e38635deda009ff4ad4e2ed78fe4654654c56c48c21",
       "suitable_for": [
         "风景概念",
         "图标插画",
@@ -269,7 +278,7 @@
       ],
       "thumbnail_path": "styles/Aix0009/thumbnail.webp",
       "thumbnail_alt": "以精细墨线、装饰排线与留白表现的代表图。",
-      "content_hash": "1ed33ede53f659b9c049ae98616f238a982cf7b83d0c9b42bdc5bc2b76475345",
+      "content_hash": "d20114e5fec0f4ca676b2afcc3c08f5d099b3e7e9f42f93f22f28f045c2f146a",
       "suitable_for": [
         "场景插画",
         "出版物插画",
@@ -299,7 +308,7 @@
       ],
       "thumbnail_path": "styles/Aix0010/thumbnail.webp",
       "thumbnail_alt": "以专色平涂、半调网点与套印错位表现的代表图。",
-      "content_hash": "b5afd48c7ad936d7f305f448d1aaab207985e2a1d2ed1fdec9cd07eb37d9e449",
+      "content_hash": "1d0b22f11eb95c16717baabdd96907464c01c4077e9d901b95e2b8cb44940e4c",
       "suitable_for": [
         "海报",
         "品牌图形",

@@ -456,14 +456,14 @@ class PrepareTest(unittest.TestCase):
         return aix.run(["prepare", "--input", str(request)], root=self.root)
 
     def test_balanced_selects_core_and_support(self):
-        envelope, code = self.prepare()
+        envelope, code = self.prepare(style_id="0002")
         self.assertEqual(code, 0)
         self.assertEqual(envelope["data"]["applied_feature_ids"], ["F01", "F02", "F03", "F04"])
 
     def test_light_and_strong(self):
-        envelope, _ = self.prepare(strength="light")
+        envelope, _ = self.prepare(style_id="0002", strength="light")
         self.assertEqual(envelope["data"]["applied_feature_ids"], ["F01", "F02"])
-        envelope, _ = self.prepare(strength="strong")
+        envelope, _ = self.prepare(style_id="0002", strength="strong")
         self.assertEqual(envelope["data"]["applied_feature_ids"], ["F01", "F02", "F03", "F04", "F05"])
 
     def test_exclude_feature_records_warning(self):
@@ -479,7 +479,7 @@ class PrepareTest(unittest.TestCase):
 
     def test_exclude_not_selected_is_invalid(self):
         request = base_prepare(strength="light")
-        request["resolution"]["exclude_features"] = [{"id": "F03", "reason": "r"}]
+        request["resolution"]["exclude_features"] = [{"id": "F04", "reason": "r"}]
         path = write_request(self.root, request)
         envelope, code = aix.run(["prepare", "--input", str(path)], root=self.root)
         self.assertEqual(code, 2)
@@ -488,7 +488,7 @@ class PrepareTest(unittest.TestCase):
     def test_all_core_excluded_not_applicable(self):
         request = base_prepare(strength="light")
         request["resolution"]["exclude_features"] = [
-            {"id": "F01", "reason": "r"}, {"id": "F02", "reason": "r"}
+            {"id": "F01", "reason": "r"}, {"id": "F02", "reason": "r"}, {"id": "F03", "reason": "r"}
         ]
         path = write_request(self.root, request)
         envelope, code = aix.run(["prepare", "--input", str(path)], root=self.root)
@@ -559,7 +559,7 @@ class PrepareTest(unittest.TestCase):
         path = write_request(self.root, request)
         envelope, _ = aix.run(["prepare", "--input", str(path)], root=self.root)
         self.assertEqual(envelope["warnings"][0]["code"], "NEGATIVE_ADJUSTED")
-        self.assertNotIn("过度荧光饱和", envelope["data"]["final_prompt"])
+        self.assertNotIn("整体发灰发白", envelope["data"]["final_prompt"])
 
     def test_target_unsupported(self):
         request = base_prepare(target="flux-v1")

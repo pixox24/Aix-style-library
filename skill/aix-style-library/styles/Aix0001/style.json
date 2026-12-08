@@ -1,82 +1,97 @@
 {
   "schema_version": "1.0",
   "id": "Aix0001",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "status": "active",
   "name": "雾青胶片人像",
-  "description": "摄影式胶片表现，低饱和雾青底色配暖色局部对比，柔和侧逆光与细腻颗粒。",
+  "description": "35mm 唯美电影感青橙色调胶片摄影：丝绒般深邃雾青与孔雀青冷调暗部，邂逅温润炽热的落日暖橙与琥珀金光，叠加黑柔滤镜光晕与细腻有机胶片颗粒，呈现通透自然肤质与舒展诗意景深。",
   "category": "photographic",
   "tags": [
     "摄影",
     "胶片感",
-    "低饱和",
+    "唯美电影感",
+    "青橙色调",
+    "雾青",
+    "落日金光",
+    "黑柔光晕",
     "柔光",
-    "人像",
-    "雾青"
+    "冷暖撞色",
+    "人像"
   ],
   "aliases": [
     "雾青胶片",
     "胶片柔光摄影",
     "misty cyan film",
-    "muted cyan analog photo"
+    "muted cyan analog photo",
+    "暮青落日胶片",
+    "青橙唯美胶片",
+    "dusk-teal sunset film",
+    "golden-hour teal analog portrait"
   ],
   "thumbnail": {
     "path": "thumbnail.webp",
     "media_type": "image/webp",
-    "alt": "以低饱和雾青为底、暖色局部光与胶片颗粒表现的代表图。"
+    "alt": "落日车窗唯美电影胶片特写：深邃孔雀青暮空与窗外暖橙绯红散景衬托下，温润落日金光轻吻自然通透肤质与微风拂动发丝，呈现黑柔滤镜光晕与细腻 35mm 胶片质感。"
   },
   "features": [
     {
       "id": "F01",
       "axis": "medium",
       "tier": "core",
-      "text": "摄影式胶片画面，真实材质与自然形体"
+      "text": "35mm 电影胶片实拍画面，真实光学镜头景深与自然原生材质形体"
     },
     {
       "id": "F02",
       "axis": "palette",
       "tier": "core",
-      "text": "低饱和雾青底色与暖色局部对比"
+      "text": "丝绒般深邃雾青与孔雀青蓝冷调环境与暗部，与温润炽热的落日暖橙、琥珀金光形成纯正高级的电影青橙冷暖对撞，过渡柔润通透"
     },
     {
       "id": "F03",
       "axis": "lighting",
-      "tier": "support",
-      "text": "柔和侧逆光与克制的暗部层次"
+      "tier": "core",
+      "text": "黄金时刻诗意暖色主光精准勾勒受光面与发丝金边，冷暖层次柔润通透，兼容车窗落日侧光、窄束光缝、斜射窗光与暮色逆光等多种唯美电影布光"
     },
     {
       "id": "F04",
       "axis": "texture",
       "tier": "support",
-      "text": "细腻胶片颗粒与轻微光学柔化"
+      "text": "细腻有机 35mm 胶片颗粒与黑柔滤镜（Black Pro-Mist 1/4）高光柔光晕染（halation），呈现通透带暖光次表面透亮感的自然好肤质与微风拂动发丝"
     },
     {
       "id": "F05",
       "axis": "composition",
-      "tier": "accent",
-      "text": "大面积负空间与浅景深"
+      "tier": "support",
+      "text": "舒展诗意的近景或中近景电影构图、浅景深奶油虚化与干净负空间留白，辅以柔和暖色散景光斑或诗意墙面柔影"
     }
   ],
   "avoid": [
     {
       "id": "N01",
-      "text": "过度荧光饱和与塑料磨皮质感"
+      "text": "整体发灰发白、雾霾蒙灰感、低对比平光、粗糙起斑与暗沉脏感"
     },
     {
       "id": "N02",
-      "text": "硬边数字描边与高对比色块"
+      "text": "塑料网红磨皮质感、蜡像假脸、过度锐化数码微反差与失真过曝 HDR"
+    },
+    {
+      "id": "N03",
+      "text": "过度荧光饱和、生硬色块插画感、硬边数字描边与憋闷死黑前景压迫"
     }
   ],
   "suitable_for": [
     "人物",
+    "电影剧照",
     "静物",
     "城市街景"
   ],
   "weak_for": [
-    "严格单色线稿"
+    "严格单色线稿",
+    "高调纯白电商图"
   ],
   "known_failures": [
-    "强青色可能改变用户明确指定的服装颜色，需排除色偏组件。"
+    "浓郁雾青暗部与落日暖金高光会显著染色环境与浅色织物，若需严格还原特定品牌色需排除色偏组件。",
+    "若画面缺少明确冷暖光影分区或柔光晕染，容易退化为普通偏黄夕阳照，建议保留冷调环境底色与暖光主受光面的呼应。"
   ],
   "provenance": {
     "source_type": "original",
@@ -87,8 +102,8 @@
   },
   "quality": {
     "review_status": "passed",
-    "tested_tool": "gpt-image-2 via change2pro OpenAI-compatible Images API",
-    "tested_at": "2026-09-19",
+    "tested_tool": "gemini-3.1-flash-image",
+    "tested_at": "2026-12-09",
     "evidence_ref": "results/0.2.0/Aix0001.json"
   },
   "replacement_id": null
