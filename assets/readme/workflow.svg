@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">Aix 三轴海报编译流程</title>
+  <desc id="wf-desc">需求输入 → 风格与字体检索配对 → 选定版式与编译护栏 → 宿主图像工具生成海报。</desc>
+
+  <rect width="1200" height="236" rx="16" fill="#0a0b0d"/>
+  <rect x="1" y="1" width="1198" height="234" rx="15" fill="none" stroke="#242923" stroke-width="1.5"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+    <text x="36" y="42" fill="#ccff33" font-size="18" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">WORKFLOW · END-TO-END COMPILATION</text>
+
+    <g transform="translate(36 66)">
+      <rect width="254" height="134" rx="12" fill="#13161a" stroke="#2a3029" stroke-width="1.5"/>
+      <text x="20" y="34" fill="#ccff33" font-size="18" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">01 · BRIEF</text>
+      <text x="20" y="70" fill="#f3f5f2" font-size="24" font-weight="700">输入海报意图</text>
+      <text x="20" y="102" fill="#a3aba3" font-size="18">画面主体 · 主副标题 · 画幅</text>
+    </g>
+
+    <path d="M 298 133 H 320" stroke="#ccff33" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="318,126 328,133 318,140" fill="#ccff33"/>
+
+    <g transform="translate(332 66)">
+      <rect width="254" height="134" rx="12" fill="#13161a" stroke="#2a3029" stroke-width="1.5"/>
+      <text x="20" y="34" fill="#ccff33" font-size="18" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">02 · PAIR</text>
+      <text x="20" y="70" fill="#f3f5f2" font-size="24" font-weight="700">检索与双向配对</text>
+      <text x="20" y="102" fill="#a3aba3" font-size="18">search / type-search / pair</text>
+    </g>
+
+    <path d="M 594 133 H 616" stroke="#ccff33" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="614,126 624,133 614,140" fill="#ccff33"/>
+
+    <g transform="translate(628 66)">
+      <rect width="254" height="134" rx="12" fill="#13161a" stroke="#2a3029" stroke-width="1.5"/>
+      <text x="20" y="34" fill="#ccff33" font-size="18" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">03 · PREPARE</text>
+      <text x="20" y="70" fill="#f3f5f2" font-size="24" font-weight="700">三轴编译与护栏</text>
+      <text x="20" y="102" fill="#a3aba3" font-size="18">6 套版式 · 白名单 · 防冲突</text>
+    </g>
+
+    <path d="M 890 133 H 912" stroke="#ccff33" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="910,126 920,133 910,140" fill="#ccff33"/>
+
+    <g transform="translate(924 66)">
+      <rect width="240" height="134" rx="12" fill="#171f13" stroke="#536b24" stroke-width="1.5"/>
+      <text x="20" y="34" fill="#ccff33" font-size="18" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">04 · RENDER</text>
+      <text x="20" y="70" fill="#f3f5f2" font-size="24" font-weight="700">宿主图像生成</text>
+      <text x="20" y="102" fill="#c7cdc7" font-size="18">挂载 specimen 字样卡</text>
+    </g>
+  </g>
+</svg>

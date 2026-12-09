@@ -1,19 +1,17 @@
 # README visual sources
 
-- Audience: creators choosing a visual direction and developers integrating the Skill.
-- Value: select a stable style ID, then apply its visual components while preserving the requested scene.
-- Proof: actual style thumbnails from the Skill package and a pre-rendered cross-subject showcase (`cross-subject.webp`).
-- First action: inspect a style with `get --id 0001`, or copy a natural-language invocation.
-- Theme: a dark editorial gallery, `#0a0b0d` background, `#f3f5f2` text, `#ccff33` accent.
+- Audience: creators choosing a visual direction or poster typography lockup, and developers integrating the Skill.
+- Value: select a stable style ID (`Aix0001–Aix0160`) and display type ID (`T001–T036`), then compile three-axis poster prompts while preserving the requested subject and copy.
+- Proof: real finished posters (`poster-showcase.webp`, `poster-commercial.webp`), three-axis fusion pairs (`triad-anatomy.webp`), real style thumbnails (`style-spectrum.webp`), cross-subject consistency (`cross-subject.webp`), and display type specimens (`typography-spectrum.webp`).
+- First action: browse the online gallery (`https://aix-style.vercel.app`), inspect a style with `get --id 0012`, or copy a natural-language invocation.
+- Theme: dark studio gallery (`#0a0b0d` background, `#13161a` surface, `#f3f5f2` ink, `#ccff33` accent, `#a3aba3` muted).
 
-`hero.svg` is a deterministic title, with no scripts, fonts, or external image dependencies. The five images in `style-spectrum.webp` are the library's original thumbnail files, ordered Aix0001 / Aix0012 / Aix0003 / Aix0111 / Aix0006. IDs, names and categories remain selectable text in the README. The gallery makes no cross-model quality claim.
-
-Rebuild the title and thumbnail gallery from the repository root:
+Rebuild deterministic SVG modules and thumbnail/specimen/poster boards from the repository root:
 
 ```bash
-python tools/build_readme_assets.py
+uv run --with pillow python3 tools/build_readme_assets.py
 ```
 
-Pass `--evaluation-root <path>` only when rebuilding `cross-subject.webp` from an external evaluation archive.
+`poster-showcase.webp`, `poster-commercial.webp`, and `triad-anatomy.webp` are built when local `showcase/` and `commercial_20/` directories are present. Pass `--evaluation-root <path>` only when rebuilding `cross-subject.webp` from an external evaluation archive.
 
-Keep essential copy in Markdown. Preview at a 900 px content width and a 360 px mobile viewport, on both light and dark page backgrounds. These assets have opaque backgrounds and work in either GitHub theme.
+Keep essential copy, commands, and links in Markdown. Preview at a `900px` desktop content width and a `360px` mobile viewport on both light and dark GitHub themes.
